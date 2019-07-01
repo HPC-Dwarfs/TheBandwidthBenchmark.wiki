@@ -59,40 +59,41 @@ likwid-pin -c S0:0-3 ./striad 1 800
 
 Example output for threaded execution and the VERBOSE define enabled:
 ```
--------------------------------------------------------------
 [pthread wrapper] 
-[pthread wrapper] MAIN -> 0
-[pthread wrapper] PIN_MASK: 0->1  1->2  2->3  
+[1;34m[pthread wrapper] MAIN -> 0
+[1;34m[pthread wrapper] PIN_MASK: 0->1  1->2  2->3
 [pthread wrapper] SKIP MASK: 0x0
-        threadid 140271463495424 -> core 1 - OK
-        threadid 140271455102720 -> core 2 - OK
-        threadid 140271446710016 -> core 3 - OK
+	threadid 22655864395520 -> core 1 - OK
+	threadid 22655862294272 -> core 2 - OK
+	threadid 22655860193024 -> core 3 - OK
+----------------------------------------------------------------------------
+Total allocated datasize:    25.60 KB
+----------------------------------------------------------------------------
 OpenMP enabled, running with 4 threads
+	Thread 0 running on processor 0
+	Thread 2 running on processor 2
+	Thread 1 running on processor 1
+	Thread 3 running on processor 3
+Timer resolution 1.00e-09 Ticks used 9e+03
+Using 544110 iterations 
 ----------------------------------------------------------------------------
 Function      Rate(MB/s)  Rate(MFlop/s)  Avg time     Min time     Max time
-Init:          22111.53    -             0.0148       0.0145       0.0165
-Sum:           46808.59    46808.59      0.0077       0.0068       0.0140
-Copy:          30983.06    -             0.0207       0.0207       0.0208
-Update:        43778.69    21889.34      0.0147       0.0146       0.0148
-Triad:         34476.64    22984.43      0.0282       0.0278       0.0305
-Daxpy:         45908.82    30605.88      0.0214       0.0209       0.0242
-STriad:        37502.37    18751.18      0.0349       0.0341       0.0388
-SDaxpy:        46822.63    23411.32      0.0281       0.0273       0.0325
+striad_tp   275172.94    17198.31      0.2027       0.2025       0.2028
+Flops 3.482304e+09
 ----------------------------------------------------------------------------
-Solution Validates
 ```
 
 ## Benchmarking skript
 
-A perl wrapper script (bench.pl) is also provided to scan ranges of thread counts and determine the absolute highest sustained main memory bandwidth. In order to use it `likwid-pin` has to be in your path. The script has three required and one optional command line arguments:
+A perl wrapper script (bench.pl) is also provided to scan data set sizes. In order to use it `likwid-pin` has to be in your path. The script has three required arguments:
 ```
-$./bench.pl <executable> <thread count range>  <repetitions> [<SMT setting>] 
+$./bench.pl <numcores> <seq|tp|ws> <SMT>
 ```
 Example usage:
 ```
-$./bench.pl ./bwbench-GCC 2-8 6
+$./bench.pl 2  tp 2
 ```
-The script will always use physical cores only, where two SMT threads is the default. For different SMT thread counts use the 4th command line argument. Example for a processor without SMT:
+The script will always use physical cores only. Example for a processor without SMT:
 ```
-$./bench.pl ./bwbench-GCC 14-24  10  1
+$./bench.pl 2 tp 1
 ```
