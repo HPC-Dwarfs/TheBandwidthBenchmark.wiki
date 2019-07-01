@@ -1,70 +1,63 @@
 ## Overview
 
-This is a minimal benchmark for measuring the bandwidth for the Schoenauer Triade (
+This is a minimal benchmark for measuring the bandwidth for the schoenauer triad (`a = b + c * d`) across the complete memory hierarchy. The application offers three variants:
+* Sequential
+* Throughput - OpenMP threaded but without work sharing
+* Worksharing - OpenMP threaded with work sharing
 
 ## Build
 
-1. Configure the toolchain and additional options in `config.mk`:
+1. Configure the toolchain and additional options in the `Makefile`:
 ```
-# Supported: GCC, CLANG, ICC
-TAG ?= GCC
-ENABLE_OPENMP ?= false
-
-OPTIONS  =  -DSIZE=40000000ull
-OPTIONS +=  -DNTIMES=10
-OPTIONS +=  -DARRAY_ALIGNMENT=64
-#OPTIONS +=  -DVERBOSE_AFFINITY
-#OPTIONS +=  -DVERBOSE_DATASIZE
-#OPTIONS +=  -DVERBOSE_TIMER
+#CONFIGURE TOOL CHAIN
+CC  = gcc
+OPENMP   = -fopenmp
+#CFLAGS   = -O3 -xHost -qopt-zmm-usage=high -std=c99 $(OPENMP)
+CFLAGS   = -O3 -std=c99 $(OPENMP)
+LFLAGS   = $(OPENMP)
+DEFINES  = -D_GNU_SOURCE
+#DEFINES += -DVERBOSE
+#DEFINES += -DLIKWID_PERFMON
+DEFINES += -DNTIMES=5
+DEFINES += -DARRAY_ALIGNMENT=64
 ```
-
-The verbosity options enable detailed output about affinity settings, allocation sizes and timer resolution.
 
 2. Build with:
 ```
 make
 ```
 
-You can build multiple toolchains in the same directory, but notice that the Makefile is only acting on the one currently set. Intermediate build results are located in the `<TOOLCHAIN>` directory.
-
-To output the executed commands use:
-```
-make Q=
-```
-
 3. Clean up with:
 ```
 make clean
 ```
-to clean intermediate build results.
-
-```
-make distclean
-```
-to clean intermediate build results and binary.
 
 4. (Optional) Generate assembler:
 ```
 make asm
 ```
-The assembler files will also be located in the `<TOOLCHAIN>` directory.
+The assembler files will also be located in the `./build` directory.
 
 ## Usage
 
 To run the benchmark call:
 ```
-./bwBench-<TOOLCHAIN>
+./striad  <test type>  <N>
+Test types: 0 - sequential, 1 - OpenMP throughput, 2 - OpenMP worksharing
 ```
+Test type may be:
+* 0 - sequential
+* 1 - OpenMP throughput
+* 2 - OpenMP worksharing
 
-The benchmark will output the results similar to the stream benchmark. Results are validated.
-For threaded execution it is recommended to control thread affinity.
+and `N` is the length of the vectors.
 
 We recommend to use likwid-pin for benchmarking:
 ```
-likwid-pin -c 0-3 ./bwbench-GCC  
+likwid-pin -c S0:0-3 ./striad 1 800  
 ```
 
-Example output for threaded execution:
+Example output for threaded execution and the VERBOSE define enabled:
 ```
 -------------------------------------------------------------
 [pthread wrapper] 
