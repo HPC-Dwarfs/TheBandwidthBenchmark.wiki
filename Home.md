@@ -1,4 +1,4 @@
 Welcome to the TheBandwidthBenchmark wiki!
 
-* MainMemory
-* MemoryHierarchy
+* [[MainMemory|MainMemory]]
+* [[MemoryHierarchy|MemoryHierarchy]]
