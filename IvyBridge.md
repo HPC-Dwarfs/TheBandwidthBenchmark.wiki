@@ -37,3 +37,4 @@ With turbo mode enabled:
 
 # Scaling
 
+![Main memory bandwidth scaling IvyBridge without turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/emmy-noturbo.png)
