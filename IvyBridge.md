@@ -37,4 +37,10 @@ With turbo mode enabled:
 
 # Scaling
 
+Memory bandwidth scaling within memory domain.
+
+Without turbo mode and fixed base frequency (2.2 GHz):
 ![Main memory bandwidth scaling IvyBridge without turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/emmy-noturbo.png)
+
+With turbo mode enabled:
+![Main memory bandwidth scaling IvyBridge with turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/emmy-turbo.png)
