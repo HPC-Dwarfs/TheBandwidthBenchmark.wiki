@@ -1,4 +1,10 @@
-# System specification
+# System
+
+* **Processor:** Intel(R) Xeon(R) CPU E5-2660 v2
+* **Base frequency:** 2.2 GHz
+* **Number of sockets:** 2
+* **Number of cores per socket:** 10
+* **Number of HWThreads per core:** 2
 
 # Tool chain
 
