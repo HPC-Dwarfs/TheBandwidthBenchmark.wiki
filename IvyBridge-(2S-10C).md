@@ -3,6 +3,7 @@
 * **Processor:** Intel(R) Xeon(R) CPU E5-2660 v2
 * **Base frequency:** 2.2 GHz
 * **Number of sockets:** 2
+* **Number of memory domains per socket:* 1
 * **Number of cores per socket:** 10
 * **Number of HWThreads per core:** 2
 
