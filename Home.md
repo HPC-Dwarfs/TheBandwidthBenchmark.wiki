@@ -3,7 +3,7 @@
 The following results are created to the best of our knowledge. This is not a competitive list of what absolute best bandwidth a system can achieve, but should give an overview about what memory bandwidth you can expect from a certain architecture.
 
 Intel processors:
-
-* [[IvyBridge 2S 20C|IvyBridge-(2S-10C)]]
+* [[SandyBridge 2S 8C|SandyBridge-(2S-8C)]]
+* [[IvyBridge 2S 10C|IvyBridge-(2S-10C)]]
 * [[CascadeLake 2S 20C|CascadeLake-(2S-20C)]]
 
