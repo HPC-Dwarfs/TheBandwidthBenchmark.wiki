@@ -1,5 +1,17 @@
 # System specification
 
+# Tool chain
+
+```
++----------+-----------+
+| Compiler | Intel icc |
+|----------|-----------|
+| Version  |  19.0.5   |
++----------+-----------+
+```
+
+Optimizing flags: ```-Ofast -xHost -qopt-streaming-stores=always -std=c99 -ffreestanding -qopenmp```
+
 # Results
 
 All results are in ```GB/s```.
