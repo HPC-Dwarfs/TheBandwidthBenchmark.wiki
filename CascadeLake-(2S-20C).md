@@ -53,4 +53,4 @@ Without turbo mode and fixed base frequency (2.5 GHz):
 Memory bandwidth scaling within memory domain.
 
 Without turbo mode and fixed base frequency (2.5 GHz):
-![Main memory bandwidth scaling IvyBridge without turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/emmy-noturbo.png)
+![Main memory bandwidth scaling IvyBridge without turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/cascadeLake_2S20C-noturbo.png)
