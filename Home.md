@@ -4,6 +4,6 @@ The following results are created to the best of our knowledge. This is not a co
 
 Intel processors:
 
-* [[IvyBridge 2S 10C|IvyBridge-(2S-10C)]]
-* [[CascadeLake 2S 20C|IvyBridge-(2S-20C)]]
+* [[IvyBridge 2S 10C]]
+* [[CascadeLake 2S 20C]]
 
