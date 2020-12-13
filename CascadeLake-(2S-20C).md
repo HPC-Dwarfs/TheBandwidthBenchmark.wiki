@@ -21,7 +21,7 @@ Optimizing flags: ```-fast -xHost -qopt-streaming-stores=always -std=c99 -ffrees
 
 # Results
 
-All results are in ```GB/s```.
+All results are in ```GB/s```. The table contains the scaling inside a memory domain (nt 1-20) and then one measurement for the complete system (nt 40).
 Without turbo mode and fixed base frequency (2.5 GHz):
 ```
 #nt	Init	Sum 	Copy	Update	Triad	Daxpy	STriad	SDaxpy
