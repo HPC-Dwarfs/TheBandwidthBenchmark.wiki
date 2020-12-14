@@ -1,0 +1,1428 @@
+{
+    "MachineState": {
+        "Extended": false,
+        "Anonymous": false,
+        "Version": "0.3",
+        "SchemaVersion": "v1",
+        "Timestamp": "Sun Dec 13 09:58:29 2020"
+    },
+    "HostInfo": {
+        "Hostname": "phinally"
+    },
+    "CpuInfo": {
+        "Vendor": "GenuineIntel",
+        "Name": "Intel(R) Xeon(R) CPU E5-2680 0 @ 2.70GHz",
+        "Family": 6,
+        "Model": 45,
+        "Stepping": 7,
+        "SMT": true,
+        "MachineType": "x86_64"
+    },
+    "OperatingSystemInfo": {
+        "Name": "Ubuntu",
+        "Version": "18.04.5 LTS (Bionic Beaver)",
+        "Type": "Linux"
+    },
+    "KernelInfo": {
+        "KernelSchedInfo": {
+            "RealtimeBandwidthReservationUs": 950000,
+            "TargetedPreemptionLatencyNs": 24000000,
+            "MinimalPreemptionGranularityNs": 3000000,
+            "WakeupLatencyNs": 4000000,
+            "RuntimePoolTransferUs": 5000,
+            "ChildRunsFirst": false,
+            "CacheHotTimeNs": 500000
+        },
+        "rcu_sched": {
+            "Affinity": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30,
+                31
+            ]
+        },
+        "rcu_bh": {
+            "Affinity": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30,
+                31
+            ]
+        },
+        "rcu_tasks_kthre": {
+            "Affinity": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30,
+                31
+            ]
+        },
+        "Version": "4.15.0-124-generic",
+        "CmdLine": "BOOT_IMAGE=/boot/vmlinuz-4.15.0-124-generic root=UUID=53bb11e2-da1a-448c-a4d0-24c9f3d213ee ro biosdevname=0 net.ifnames=0 intel_pstate=disable quiet splash vt.handoff=1",
+        "ASLR": 2,
+        "ThreadsMax": 514742,
+        "NMIWatchdog": false,
+        "Watchdog": true,
+        "HungTaskCheckCount": 4194304,
+        "VMstatPolling": 1
+    },
+    "Uptime": {
+        "Uptime": 500190.3,
+        "UptimeReadable": "Thu Nov 26 21:02:01 2020"
+    },
+    "CpuTopology": {
+        "Cpu0": {
+            "CoreId": 0,
+            "PackageId": 0,
+            "HWThread": 0,
+            "ThreadId": 0
+        },
+        "Cpu1": {
+            "CoreId": 1,
+            "PackageId": 0,
+            "HWThread": 1,
+            "ThreadId": 0
+        },
+        "Cpu2": {
+            "CoreId": 2,
+            "PackageId": 0,
+            "HWThread": 2,
+            "ThreadId": 0
+        },
+        "Cpu3": {
+            "CoreId": 3,
+            "PackageId": 0,
+            "HWThread": 3,
+            "ThreadId": 0
+        },
+        "Cpu4": {
+            "CoreId": 4,
+            "PackageId": 0,
+            "HWThread": 4,
+            "ThreadId": 0
+        },
+        "Cpu5": {
+            "CoreId": 5,
+            "PackageId": 0,
+            "HWThread": 5,
+            "ThreadId": 0
+        },
+        "Cpu6": {
+            "CoreId": 6,
+            "PackageId": 0,
+            "HWThread": 6,
+            "ThreadId": 0
+        },
+        "Cpu7": {
+            "CoreId": 7,
+            "PackageId": 0,
+            "HWThread": 7,
+            "ThreadId": 0
+        },
+        "Cpu8": {
+            "CoreId": 0,
+            "PackageId": 1,
+            "HWThread": 8,
+            "ThreadId": 0
+        },
+        "Cpu9": {
+            "CoreId": 1,
+            "PackageId": 1,
+            "HWThread": 9,
+            "ThreadId": 0
+        },
+        "Cpu10": {
+            "CoreId": 2,
+            "PackageId": 1,
+            "HWThread": 10,
+            "ThreadId": 0
+        },
+        "Cpu11": {
+            "CoreId": 3,
+            "PackageId": 1,
+            "HWThread": 11,
+            "ThreadId": 0
+        },
+        "Cpu12": {
+            "CoreId": 4,
+            "PackageId": 1,
+            "HWThread": 12,
+            "ThreadId": 0
+        },
+        "Cpu13": {
+            "CoreId": 5,
+            "PackageId": 1,
+            "HWThread": 13,
+            "ThreadId": 0
+        },
+        "Cpu14": {
+            "CoreId": 6,
+            "PackageId": 1,
+            "HWThread": 14,
+            "ThreadId": 0
+        },
+        "Cpu15": {
+            "CoreId": 7,
+            "PackageId": 1,
+            "HWThread": 15,
+            "ThreadId": 0
+        },
+        "Cpu16": {
+            "CoreId": 0,
+            "PackageId": 0,
+            "HWThread": 16,
+            "ThreadId": 1
+        },
+        "Cpu17": {
+            "CoreId": 1,
+            "PackageId": 0,
+            "HWThread": 17,
+            "ThreadId": 1
+        },
+        "Cpu18": {
+            "CoreId": 2,
+            "PackageId": 0,
+            "HWThread": 18,
+            "ThreadId": 1
+        },
+        "Cpu19": {
+            "CoreId": 3,
+            "PackageId": 0,
+            "HWThread": 19,
+            "ThreadId": 1
+        },
+        "Cpu20": {
+            "CoreId": 4,
+            "PackageId": 0,
+            "HWThread": 20,
+            "ThreadId": 1
+        },
+        "Cpu21": {
+            "CoreId": 5,
+            "PackageId": 0,
+            "HWThread": 21,
+            "ThreadId": 1
+        },
+        "Cpu22": {
+            "CoreId": 6,
+            "PackageId": 0,
+            "HWThread": 22,
+            "ThreadId": 1
+        },
+        "Cpu23": {
+            "CoreId": 7,
+            "PackageId": 0,
+            "HWThread": 23,
+            "ThreadId": 1
+        },
+        "Cpu24": {
+            "CoreId": 0,
+            "PackageId": 1,
+            "HWThread": 24,
+            "ThreadId": 1
+        },
+        "Cpu25": {
+            "CoreId": 1,
+            "PackageId": 1,
+            "HWThread": 25,
+            "ThreadId": 1
+        },
+        "Cpu26": {
+            "CoreId": 2,
+            "PackageId": 1,
+            "HWThread": 26,
+            "ThreadId": 1
+        },
+        "Cpu27": {
+            "CoreId": 3,
+            "PackageId": 1,
+            "HWThread": 27,
+            "ThreadId": 1
+        },
+        "Cpu28": {
+            "CoreId": 4,
+            "PackageId": 1,
+            "HWThread": 28,
+            "ThreadId": 1
+        },
+        "Cpu29": {
+            "CoreId": 5,
+            "PackageId": 1,
+            "HWThread": 29,
+            "ThreadId": 1
+        },
+        "Cpu30": {
+            "CoreId": 6,
+            "PackageId": 1,
+            "HWThread": 30,
+            "ThreadId": 1
+        },
+        "Cpu31": {
+            "CoreId": 7,
+            "PackageId": 1,
+            "HWThread": 31,
+            "ThreadId": 1
+        },
+        "NumHWThreads": 32,
+        "NumNUMANodes": 2,
+        "SMTWidth": 2,
+        "NumSockets": 2,
+        "NumCores": 16
+    },
+    "NumaBalancing": {
+        "Enabled": false
+    },
+    "LoadAvg": {
+        "LoadAvg1m": 0.13,
+        "LoadAvg5m": 0.04,
+        "LoadAvg15m": 0.01
+    },
+    "MemInfo": {
+        "MemTotal": 67514925056,
+        "MemAvailable": 66498981888,
+        "MemFree": 66740129792,
+        "SwapTotal": 32766947328,
+        "SwapFree": 32766947328
+    },
+    "Cgroups": {
+        "CPUs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+        ],
+        "Mems": [
+            0,
+            1
+        ]
+    },
+    "WritebackWorkqueue": {
+        "CPUmask": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+        ],
+        "MaxActive": 256,
+        "NUMA": 1
+    },
+    "CpuFrequency": {
+        "Cpu0": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu1": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu2": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu3": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu4": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu5": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu6": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu7": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu8": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu9": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu10": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu11": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu12": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu13": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu14": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu15": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu16": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu17": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu18": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu19": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu20": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu21": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu22": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu23": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu24": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu25": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu26": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu27": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu28": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu29": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu30": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Cpu31": {
+            "MaxFreq": 2701000000,
+            "MinFreq": 1200000000,
+            "Governor": "ondemand"
+        },
+        "Driver": "acpi-cpufreq"
+    },
+    "NumaInfo": {
+        "NumaNode0": {
+            "Hugepages-1048576kB": {
+                "Count": 0,
+                "Free": 0
+            },
+            "Hugepages-2048kB": {
+                "Count": 0,
+                "Free": 0
+            },
+            "MemTotal": 33695641600,
+            "MemFree": 33332617216,
+            "MemUsed": 363024384,
+            "Distances": [
+                10,
+                21
+            ],
+            "CpuList": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23
+            ]
+        },
+        "NumaNode1": {
+            "Hugepages-1048576kB": {
+                "Count": 0,
+                "Free": 0
+            },
+            "Hugepages-2048kB": {
+                "Count": 0,
+                "Free": 0
+            },
+            "MemTotal": 33819283456,
+            "MemFree": 33407512576,
+            "MemUsed": 411770880,
+            "Distances": [
+                21,
+                10
+            ],
+            "CpuList": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30,
+                31
+            ]
+        }
+    },
+    "CacheTopology": {
+        "L1D": {
+            "Size": 32768,
+            "Level": 1,
+            "Type": "Data",
+            "CpuList": [
+                [
+                    0,
+                    16
+                ],
+                [
+                    1,
+                    17
+                ],
+                [
+                    2,
+                    18
+                ],
+                [
+                    3,
+                    19
+                ],
+                [
+                    4,
+                    20
+                ],
+                [
+                    5,
+                    21
+                ],
+                [
+                    6,
+                    22
+                ],
+                [
+                    7,
+                    23
+                ],
+                [
+                    8,
+                    24
+                ],
+                [
+                    9,
+                    25
+                ],
+                [
+                    10,
+                    26
+                ],
+                [
+                    11,
+                    27
+                ],
+                [
+                    12,
+                    28
+                ],
+                [
+                    13,
+                    29
+                ],
+                [
+                    14,
+                    30
+                ],
+                [
+                    15,
+                    31
+                ]
+            ]
+        },
+        "L1I": {
+            "Size": 32768,
+            "Level": 1,
+            "Type": "Instruction",
+            "CpuList": [
+                [
+                    0,
+                    16
+                ],
+                [
+                    1,
+                    17
+                ],
+                [
+                    2,
+                    18
+                ],
+                [
+                    3,
+                    19
+                ],
+                [
+                    4,
+                    20
+                ],
+                [
+                    5,
+                    21
+                ],
+                [
+                    6,
+                    22
+                ],
+                [
+                    7,
+                    23
+                ],
+                [
+                    8,
+                    24
+                ],
+                [
+                    9,
+                    25
+                ],
+                [
+                    10,
+                    26
+                ],
+                [
+                    11,
+                    27
+                ],
+                [
+                    12,
+                    28
+                ],
+                [
+                    13,
+                    29
+                ],
+                [
+                    14,
+                    30
+                ],
+                [
+                    15,
+                    31
+                ]
+            ]
+        },
+        "L2": {
+            "Size": 262144,
+            "Level": 2,
+            "Type": "Unified",
+            "CpuList": [
+                [
+                    0,
+                    16
+                ],
+                [
+                    1,
+                    17
+                ],
+                [
+                    2,
+                    18
+                ],
+                [
+                    3,
+                    19
+                ],
+                [
+                    4,
+                    20
+                ],
+                [
+                    5,
+                    21
+                ],
+                [
+                    6,
+                    22
+                ],
+                [
+                    7,
+                    23
+                ],
+                [
+                    8,
+                    24
+                ],
+                [
+                    9,
+                    25
+                ],
+                [
+                    10,
+                    26
+                ],
+                [
+                    11,
+                    27
+                ],
+                [
+                    12,
+                    28
+                ],
+                [
+                    13,
+                    29
+                ],
+                [
+                    14,
+                    30
+                ],
+                [
+                    15,
+                    31
+                ]
+            ]
+        },
+        "L3": {
+            "Size": 20971520,
+            "Level": 3,
+            "Type": "Unified",
+            "CpuList": [
+                [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20,
+                    21,
+                    22,
+                    23
+                ],
+                [
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    24,
+                    25,
+                    26,
+                    27,
+                    28,
+                    29,
+                    30,
+                    31
+                ]
+            ]
+        }
+    },
+    "TransparentHugepages": {
+        "State": "always",
+        "UseZeroPage": true
+    },
+    "PowercapInfo": {
+        "Package-0": {
+            "Core": {
+                "Constraint0": {
+                    "PowerLimitUw": null,
+                    "TimeWindowUs": null
+                },
+                "Enabled": false
+            },
+            "Dram": {
+                "Constraint0": {
+                    "PowerLimitUw": null,
+                    "TimeWindowUs": null
+                },
+                "Enabled": false
+            },
+            "Package": {
+                "Constraint0": {
+                    "PowerLimitUw": null,
+                    "TimeWindowUs": null
+                },
+                "Constraint1": {
+                    "PowerLimitUw": null,
+                    "TimeWindowUs": null
+                },
+                "Enabled": true
+            }
+        },
+        "Package-1": {
+            "Core": {
+                "Constraint0": {
+                    "PowerLimitUw": null,
+                    "TimeWindowUs": null
+                },
+                "Enabled": false
+            },
+            "Dram": {
+                "Constraint0": {
+                    "PowerLimitUw": null,
+                    "TimeWindowUs": null
+                },
+                "Enabled": false
+            },
+            "Package": {
+                "Constraint0": {
+                    "PowerLimitUw": null,
+                    "TimeWindowUs": null
+                },
+                "Constraint1": {
+                    "PowerLimitUw": null,
+                    "TimeWindowUs": null
+                },
+                "Enabled": true
+            }
+        }
+    },
+    "Hugepages": {
+        "Hugepages-1048576kB": {
+            "Count": 0,
+            "Free": 0,
+            "Reserved": 0
+        },
+        "Hugepages-2048kB": {
+            "Count": 0,
+            "Free": 0,
+            "Reserved": 0
+        }
+    },
+    "CompilerInfo": {
+        "C": {
+            "gcc": {
+                "Version": "7.5.0",
+                "Path": "/usr/bin/gcc"
+            },
+            "icc": {
+                "Version": "19.0.5",
+                "Path": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/bin/intel64/icc"
+            }
+        },
+        "C++": {
+            "g++": {
+                "Version": "7.5.0",
+                "Path": "/usr/bin/g++"
+            },
+            "icpc": {
+                "Version": "19.0.5",
+                "Path": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/bin/intel64/icpc"
+            }
+        },
+        "Fortran": {
+            "gfortran": {
+                "Version": "7.5.0",
+                "Path": "/usr/bin/gfortran"
+            },
+            "ifort": {
+                "Version": "19.0.5",
+                "Path": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/bin/intel64/ifort"
+            }
+        }
+    },
+    "MpiInfo": {
+        "mpiexec": {
+            "Version": null,
+            "Implementor": "IntelMPI",
+            "Path": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi/intel64/bin/mpiexec"
+        },
+        "mpiexec.hydra": {
+            "Version": null,
+            "Implementor": "IntelMPI",
+            "Path": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi/rrze-bin-intel/mpiexec.hydra"
+        },
+        "mpirun": {
+            "Version": null,
+            "Implementor": "IntelMPI",
+            "Path": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi/intel64/bin/mpirun"
+        },
+        "srun": {
+            "Version": "20.02.3",
+            "Implementor": "Slurm",
+            "Path": "/usr/bin/srun"
+        }
+    },
+    "ShellEnvironment": {
+        "SLURM_MPI_TYPE": "pmi2",
+        "LC_ALL": "en_US.UTF-8",
+        "LD_LIBRARY_PATH": "/mnt/opt/likwid-5.1.0/lib:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7:/apps/intel/ComposerXE2019/debugger_2019/libipt/intel64/lib:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/lib:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi/intel64/lib/release:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi/intel64/lib",
+        "SRUN_DEBUG": "3",
+        "SLURM_STEP_ID": "0",
+        "_fzf_orig_completion_cat": "complete -F %s cat #_longopt",
+        "SLURM_NODEID": "0",
+        "SLURM_TASK_PID": "3745",
+        "MKL_INC": "-I/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/include",
+        "SSH_CONNECTION": "131.188.3.39 50002 192.168.80.235 22",
+        "INCLUDE": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/include",
+        "MKL_SHLIB": "-L/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin -lmkl_intel_lp64 -lmkl_sequential -lmkl_core -lpthread -lm",
+        "SLURM_PRIO_PROCESS": "0",
+        "SLURM_CPU_BIND_VERBOSE": "quiet",
+        "LANG": "en_US.UTF-8",
+        "SLURM_SUBMIT_DIR": "/home/hpc/unrz/unrz254",
+        "LIKWID_LIBDIR": "/mnt/opt/likwid-5.1.0/lib",
+        "IPPROOT": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/ipp",
+        "MPICHHOME": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi/intel64",
+        "I_MPI_SLURM_EXT": "1",
+        "RRZECLUSTER": "TESTCLUSTER",
+        "SLURM_STEPID": "0",
+        "SLURM_SRUN_COMM_HOST": "192.168.80.238",
+        "_fzf_orig_completion_uniq": "complete -F %s uniq #_longopt",
+        "EDITOR": "vim",
+        "_fzf_orig_completion_cd": "complete -o nospace -F %s cd #_cd",
+        "PATH_modshare": "/home/hpc/unrz/unrz254/local/go/bin:1:/home/hpc/unrz/unrz254/perl5/bin:1:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi/intel64/bin:1:/usr/bin:1:/mnt/opt/likwid-5.1.0/bin:1:/usr/local/bin:1:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/bin/intel64:1:/home/hpc/unrz/unrz254/.fzf/bin:1:/mnt/opt/likwid-5.1.0/sbin:1:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi/rrze-bin-intel:1:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/bin:1:/bin:1:/snap/bin:1:/home/hpc/unrz/unrz254/.local/bin:1:/sbin:1:/home/hpc/unrz/unrz254/local/bin:1:/usr/sbin:1:/usr/games:1:/usr/local/sbin:1:/usr/local/games:1",
+        "MPIHOME": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi/intel64",
+        "HPCVAULT": "/home/vault/unrz/unrz254",
+        "LOADEDMODULES_modshare": "intelmpi/2019up05-intel:1:likwid/5.1.0:1:mkl/2019up05:1:intel64/19.0up05:1",
+        "_fzf_orig_completion_cp": "complete -F %s cp #_longopt",
+        "FPATH": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/include",
+        "PERL_MB_OPT": "--install_base \"/home/hpc/unrz/unrz254/perl5\"",
+        "FPATH_modshare": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/include:1",
+        "INTEL_F_HOME": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/compiler",
+        "CPATH_modshare": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/pstl/include:1:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/tbb/include:1:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/include:1:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/ipp/include:1:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/daal/include:1",
+        "SLURM_PROCID": "0",
+        "SLURM_JOB_GID": "12000",
+        "WOODYHOME": "/home/woody/unrz/unrz254",
+        "_fzf_orig_completion_sort": "complete -F %s sort #_longopt",
+        "I_MPI_HYDRA_BOOTSTRAP": "slurm",
+        "SLURM_CPU_BIND": "quiet,mask_cpu:0xFFFFFFFF",
+        "SLURMD_NODENAME": "phinally",
+        "LIKWID_FORCE": "1",
+        "I_MPI_HYDRA_JMI_LIBRARY": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi/intel64/lib/libjmi_slurm.so",
+        "FI_PROVIDER_PATH": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/lib/prov",
+        "_fzf_orig_completion_grep": "complete -F %s grep #_longopt",
+        "SLURM_TASKS_PER_NODE": "1",
+        "INTEL_PYTHONHOME": "/apps/intel/ComposerXE2019/debugger_2019/python/intel64/",
+        "MKL_INCDIR": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/include",
+        "LD_LIBRARY_PATH_modshare": "/mnt/opt/likwid-5.1.0/lib:1:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64:1:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/lib:1:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64:1:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin:1:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin:1:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin:1:/apps/intel/ComposerXE2019/debugger_2019/libipt/intel64/lib:1:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4:1:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7:1:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi/intel64/lib:1:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi/intel64/lib/release:1",
+        "CLASSPATH": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/daal/lib/daal.jar:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi/intel64/lib/mpi.jar",
+        "XDG_SESSION_ID": "3708",
+        "LIBRARY_PATH_modshare": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin:1:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4:1:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64:1:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin:1:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7:1:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin:1",
+        "SLURM_NNODES": "1",
+        "USER": "unrz254",
+        "SLURM_LAUNCH_NODE_IPADDR": "192.168.80.238",
+        "MPIINCDIR": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi/intel64/include",
+        "I_MPI_HARD_FINALIZE": "1",
+        "NLSPATH_modshare": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin/locale/%l_%t/%N:1:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64/locale/%l_%t/%N:1:/apps/intel/ComposerXE2019/debugger_2019/gdb/intel64/share/locale/%l_%t/%N:1",
+        "SLURM_STEP_TASKS_PER_NODE": "1",
+        "_fzf_orig_completion_less": "complete -F %s less #_longopt",
+        "GROUP": "unrz",
+        "_fzf_orig_completion_telnet": "complete -F %s telnet #_known_hosts",
+        "LIKWID_DEFINES": "-DLIKWID_PERFMON",
+        "PWD": "/home/hpc/unrz/unrz254/dev/prg/TheBandwidthBenchmark",
+        "SLURM_JOB_NODELIST": "phinally",
+        "HOME": "/home/hpc/unrz/unrz254",
+        "LIKWID_LIB": "-L/mnt/opt/likwid-5.1.0/lib",
+        "SLURM_CLUSTER_NAME": "hpctestcluster",
+        "LC_CTYPE": "UTF-8",
+        "LC_TERMINAL": "iTerm2",
+        "SLURM_NODELIST": "phinally",
+        "SSH_CLIENT": "131.188.3.39 50002 22",
+        "_fzf_orig_completion_head": "complete -F %s head #_longopt",
+        "CLASSPATH_modshare": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/daal/lib/daal.jar:1:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi/intel64/lib/mpi.jar:1",
+        "CPATH": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/ipp/include:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/pstl/include:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/tbb/include:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/daal/include:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/include",
+        "SLURM_NTASKS": "1",
+        "LIKWID_INCDIR": "/mnt/opt/likwid-5.1.0/include",
+        "WORK": "/home/woody/unrz/unrz254",
+        "SLURM_UMASK": "0022",
+        "LC_TERMINAL_VERSION": "3.4.2",
+        "SLURM_JOB_CPUS_PER_NODE": "32",
+        "SLURM_TOPOLOGY_ADDR": "phinally",
+        "_LMFILES__modshare": "/apps/modules/modulefiles/development/intelmpi/2019up05-intel:1:/opt/modules/modulefiles/testcluster/likwid/5.1.0:1:/apps/modules/modulefiles/development/intel64/19.0up05:1:/apps/modules/modulefiles/libraries/mkl/2019up05:1",
+        "NLSPATH": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64/locale/%l_%t/%N:/apps/intel/ComposerXE2019/debugger_2019/gdb/intel64/share/locale/%l_%t/%N:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin/locale/%l_%t/%N",
+        "SLURM_WORKING_CLUSTER": "hpctestcluster:192.168.80.182:6817:8960:102",
+        "MKL_LIBDIR": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin",
+        "_fzf_orig_completion_awk": "complete -F %s awk #_longopt",
+        "MPIINC": "-I/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi/intel64/include",
+        "SLURM_STEP_NODELIST": "phinally",
+        "MKL_LIB_THREADED": "-Wl,--start-group  /apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin/libmkl_intel_lp64.a /apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin/libmkl_intel_thread.a /apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin/libmkl_core.a -Wl,--end-group -lpthread -lm -qopenmp",
+        "PERL_MM_OPT": "INSTALL_BASE=/home/hpc/unrz/unrz254/perl5",
+        "SLURM_JOB_NAME": "bash",
+        "_fzf_orig_completion_diff": "complete -F %s diff #_longopt",
+        "SLURM_SRUN_COMM_PORT": "40445",
+        "TMPDIR": "/tmp",
+        "_fzf_orig_completion_mv": "complete -F %s mv #_longopt",
+        "LIBRARY_PATH": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin",
+        "_fzf_orig_completion_ftp": "complete -F %s ftp #_known_hosts",
+        "SLURM_JOBID": "21736",
+        "LIKWID_INC": "-I/mnt/opt/likwid-5.1.0/include",
+        "SLURM_CONF": "/var/tmp/slurmd_spool/conf-cache/slurm.conf",
+        "LOADEDMODULES": "intelmpi/2019up05-intel:mkl/2019up05:intel64/19.0up05:likwid/5.1.0",
+        "DAALROOT": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/daal",
+        "PERL_LOCAL_LIB_ROOT": "/home/hpc/unrz/unrz254/perl5",
+        "MPILIB": "-L/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi/intel64/lib",
+        "_fzf_orig_completion_tee": "complete -F %s tee #_longopt",
+        "INTEL_LICENSE_FILE": "1713@license4",
+        "I_MPI_FABRICS": "shm",
+        "SLURM_JOB_QOS": "normal",
+        "SLURM_TOPOLOGY_ADDR_PATTERN": "node",
+        "SSH_TTY": "/dev/pts/7",
+        "MAIL": "/var/mail/unrz254",
+        "MKL_CDFT": "-Wl,--start-group  /apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin/libmkl_cdft_core.a /apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin/libmkl_intel_lp64.a /apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin/libmkl_intel_thread.a /apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin/libmkl_core.a /apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin/libmkl_blacs_intelmpi_lp64.a -Wl,--end-group -lpthread -lm -qopenmp",
+        "SLURM_CPUS_ON_NODE": "32",
+        "SLURM_JOB_NUM_NODES": "1",
+        "SHELL": "/bin/bash",
+        "TERM": "xterm-256color",
+        "MKL_BASE": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl",
+        "SLURM_JOB_UID": "48997",
+        "MANPATH_modshare": ":1:/mnt/opt/likwid-5.1.0/man:1:/apps/intel/ComposerXE2019/documentation_2019/en/debugger/gdb-ia/man/:1:/apps/intel/ComposerXE2019/man/common:2:/apps/intel/mpi/man:1:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi/man:2",
+        "SLURM_JOB_PARTITION": "work",
+        "MKL_SLIB_THREADED": "-Wl,--start-group -lmkl_intel_lp64 -lmkl_intel_thread -lmkl_core -Wl,--end-group -lpthread -lm -qopenmp",
+        "MKLPATH": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin",
+        "SLURM_PTY_WIN_ROW": "52",
+        "PERL5LIB": "/home/hpc/unrz/unrz254/perl5/lib/perl5",
+        "SLURM_CPU_BIND_LIST": "0xFFFFFFFF",
+        "_fzf_orig_completion_tail": "complete -F %s tail #_longopt",
+        "TMOUT": "3660",
+        "SLURM_JOB_USER": "unrz254",
+        "SLURM_PTY_WIN_COL": "191",
+        "SLURM_NPROCS": "1",
+        "SHLVL": "2",
+        "LANGUAGE": "en_US:",
+        "SLURM_SUBMIT_HOST": "testfront1",
+        "SLURM_JOB_ACCOUNT": "unrz",
+        "INTEL_C_HOME": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/compiler",
+        "MANPATH": "/mnt/opt/likwid-5.1.0/man:/apps/intel/ComposerXE2019/documentation_2019/en/debugger/gdb-ia/man/:/apps/intel/ComposerXE2019/man/common::/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi/man:/apps/intel/mpi/man",
+        "_fzf_orig_completion_du": "complete -F %s du #_longopt",
+        "MKL_LIB": "-Wl,--start-group /apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin/libmkl_intel_lp64.a /apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin/libmkl_sequential.a /apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin/libmkl_core.a -Wl,--end-group -lpthread -lm",
+        "SLURM_STEP_LAUNCHER_PORT": "40445",
+        "MODULEPATH": "/opt/modules/modulefiles/testcluster:/apps/modules/modulefiles/applications:/apps/modules/modulefiles/development:/apps/modules/modulefiles/libraries:/apps/modules/modulefiles/tools:/apps/modules/modulefiles/deprecated:/apps/modules/modulefiles/testing",
+        "MPIROOTDIR": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi/intel64",
+        "SLURM_PTY_PORT": "35193",
+        "SLURM_GTIDS": "0",
+        "LOGNAME": "unrz254",
+        "XDG_RUNTIME_DIR": "/run/user/48997",
+        "MKLROOT": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl",
+        "MODULEPATH_modshare": "/apps/modules/modulefiles/testing:3:/apps/modules/modulefiles/development:3:/apps/modules/modulefiles/applications:3:/apps/modules/modulefiles/deprecated:3:/apps/modules/modulefiles/tools:3:/apps/modules/modulefiles/libraries:3:/opt/modules/modulefiles/testcluster:3",
+        "PSTLROOT": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/pstl",
+        "_fzf_orig_completion_pushd": "complete -o nospace -F %s pushd #_cd",
+        "PATH": "/mnt/opt/likwid-5.1.0/sbin:/mnt/opt/likwid-5.1.0/bin:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/bin/intel64:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi/rrze-bin-intel:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi/intel64/bin:/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/bin:/home/hpc/unrz/unrz254/perl5/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/hpc/unrz/unrz254/local/bin:/home/hpc/unrz/unrz254/.local/bin:/home/hpc/unrz/unrz254/local/go/bin:/home/hpc/unrz/unrz254/.fzf/bin:/home/hpc/unrz/unrz254/local/bin:/home/hpc/unrz/unrz254/.local/bin:/home/hpc/unrz/unrz254/local/go/bin",
+        "SLURM_JOB_ID": "21736",
+        "TBBROOT": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/tbb",
+        "_LMFILES_": "/apps/modules/modulefiles/development/intelmpi/2019up05-intel:/apps/modules/modulefiles/libraries/mkl/2019up05:/apps/modules/modulefiles/development/intel64/19.0up05:/opt/modules/modulefiles/testcluster/likwid/5.1.0",
+        "_fzf_orig_completion_ls": "complete -F %s ls #_longopt",
+        "SLURM_CPU_BIND_TYPE": "mask_cpu:",
+        "SLURM_STEP_NUM_TASKS": "1",
+        "_fzf_orig_completion_ld": "complete -F %s ld #_longopt",
+        "MODULESHOME": "/opt/modules",
+        "INFOPATH_modshare": "/apps/intel/ComposerXE2019/documentation_2019/en/debugger/gdb-ia/info/:1",
+        "INFOPATH": "/apps/intel/ComposerXE2019/documentation_2019/en/debugger/gdb-ia/info/",
+        "I_MPI_ROOT": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mpi",
+        "_fzf_orig_completion_sed": "complete -F %s sed #_longopt",
+        "_fzf_orig_completion_ln": "complete -F %s ln #_longopt",
+        "_fzf_orig_completion_rmdir": "complete -F %s rmdir #_longopt",
+        "_fzf_orig_completion_wc": "complete -F %s wc #_longopt",
+        "SLURM_STEP_NUM_NODES": "1",
+        "_fzf_orig_completion_rm": "complete -F %s rm #_longopt",
+        "INTEL_LICENSE_FILE_modshare": "1713@license4:1",
+        "MKL_SCALAPACK": "/apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin/libmkl_scalapack_lp64.a -Wl,--start-group  /apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin/libmkl_intel_lp64.a /apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin/libmkl_intel_thread.a /apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin/libmkl_core.a /apps/intel/ComposerXE2019/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin/libmkl_blacs_intelmpi_lp64.a -Wl,--end-group -lpthread -lm -qopenmp",
+        "SLURM_LOCALID": "0",
+        "OLDPWD": "/home/hpc/unrz/unrz254",
+        "_": "/home/hpc/unrz/unrz254/.local/bin/machinestate"
+    },
+    "PythonInfo": {
+        "python2": {
+            "Version": "2.7.17",
+            "Path": "/usr/bin/python2"
+        },
+        "python3": {
+            "Version": "3.6.9",
+            "Path": "/usr/bin/python3"
+        },
+        "python": {
+            "Version": "2.7.17",
+            "Path": "/usr/bin/python"
+        }
+    },
+    "ClocksourceInfo": {
+        "Clocksource0": {
+            "Current": "tsc"
+        }
+    },
+    "CoretempInfo": {
+        "Package0": {
+            "Hwmon1": {
+                "Package id 0": {
+                    "Input": 50000
+                },
+                "Core 0": {
+                    "Input": 45000
+                },
+                "Core 1": {
+                    "Input": 47000
+                },
+                "Core 2": {
+                    "Input": 46000
+                },
+                "Core 3": {
+                    "Input": 45000
+                },
+                "Core 4": {
+                    "Input": 49000
+                },
+                "Core 5": {
+                    "Input": 49000
+                },
+                "Core 6": {
+                    "Input": 48000
+                },
+                "Core 7": {
+                    "Input": 51000
+                }
+            }
+        },
+        "Package1": {
+            "Hwmon2": {
+                "Package id 1": {
+                    "Input": 47000
+                },
+                "Core 0": {
+                    "Input": 44000
+                },
+                "Core 1": {
+                    "Input": 43000
+                },
+                "Core 2": {
+                    "Input": 41000
+                },
+                "Core 3": {
+                    "Input": 44000
+                },
+                "Core 4": {
+                    "Input": 46000
+                },
+                "Core 5": {
+                    "Input": 46000
+                },
+                "Core 6": {
+                    "Input": 45000
+                },
+                "Core 7": {
+                    "Input": 46000
+                }
+            }
+        }
+    },
+    "BiosInfo": {
+        "BiosDate": "01/17/2013",
+        "BiosVendor": "American Megatrends Inc.",
+        "BiosVersion": "2.0",
+        "SystemVendor": "Supermicro",
+        "ProductName": "X9DRG-HF"
+    },
+    "ThermalZoneInfo": {
+        "ThermalZone0": {
+            "Temperature": 51000
+        },
+        "ThermalZone1": {
+            "Temperature": 47000
+        }
+    },
+    "VulnerabilitiesInfo": {
+        "SpectreV2": "Mitigation: Full generic retpoline, IBPB: conditional, IBRS_FW, STIBP: conditional, RSB filling",
+        "ItlbMultihit": "KVM: Mitigation: Split huge pages",
+        "Mds": "Mitigation: Clear CPU buffers; SMT vulnerable",
+        "L1Tf": "Mitigation: PTE Inversion; VMX: conditional cache flushes, SMT vulnerable",
+        "SpecStoreBypass": "Mitigation: Speculative Store Bypass disabled via prctl and seccomp",
+        "TsxAsyncAbort": "Not affected",
+        "SpectreV1": "Mitigation: usercopy/swapgs barriers and __user pointer sanitization",
+        "Srbds": "Not affected",
+        "Meltdown": "Mitigation: PTI"
+    },
+    "UsersInfo": {
+        "LoggedIn": 0
+    },
+    "CpuAffinity": {
+        "Affinity": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+        ]
+    },
+    "ModulesInfo": {
+        "Loaded": [
+            "intelmpi/2019up05-intel",
+            "mkl/2019up05",
+            "intel64/19.0up05",
+            "likwid/5.1.0"
+        ]
+    },
+    "NvidiaInfo": {},
+    "NecTsubasaInfo": {},
+    "DmiDecodeFile": {
+        "DmiDecode": "# dmidecode 3.1\nGetting SMBIOS data from sysfs.\nSMBIOS 2.7 present.\n\nHandle 0x0000, DMI type 0, 24 bytes\nBIOS Information\n\tVendor: American Megatrends Inc.\n\tVersion: 2.0 \n\tRelease Date: 01/17/2013\n\tAddress: 0xF0000\n\tRuntime Size: 64 kB\n\tROM Size: 12288 kB\n\tCharacteristics:\n\t\tPCI is supported\n\t\tBIOS is upgradeable\n\t\tBIOS shadowing is allowed\n\t\tBoot from CD is supported\n\t\tSelectable boot is supported\n\t\tBIOS ROM is socketed\n\t\tEDD is supported\n\t\tPrint screen service is supported (int 5h)\n\t\t8042 keyboard services are supported (int 9h)\n\t(Line containing Serial number has been censored)\n\t\tPrinter services are supported (int 17h)\n\t\tACPI is supported\n\t\tUSB legacy is supported\n\t\tBIOS boot specification is supported\n\t\tFunction key-initiated network boot is supported\n\t\tTargeted content distribution is supported\n\t\tUEFI is supported\n\tBIOS Revision: 1.0\n\nHandle 0x0001, DMI type 1, 27 bytes\nSystem Information\n\tManufacturer: Supermicro\n\tProduct Name: X9DRG-HF\n\tVersion: 0123456789\n\t(Line containing Serial number has been censored)\n\t(Line containing UUID has been censored)\n\tWake-up Type: Power Switch\n\tSKU Number: To be filled by O.E.M.\n\tFamily: To be filled by O.E.M.\n\nHandle 0x0002, DMI type 2, 15 bytes\nBase Board Information\n\tManufacturer: Supermicro\n\tProduct Name: X9DRG-HF\n\tVersion: 0123456789\n\t(Line containing Serial number has been censored)\n\tAsset Tag: To be filled by O.E.M.\n\tFeatures:\n\t\tBoard is a hosting board\n\t\tBoard is replaceable\n\tLocation In Chassis: To be filled by O.E.M.\n\tChassis Handle: 0x0003\n\tType: Motherboard\n\tContained Object Handles: 0\n\nHandle 0x0003, DMI type 3, 22 bytes\nChassis Information\n\tManufacturer: Supermicro\n\tType: Desktop\n\tLock: Not Present\n\tVersion: 0123456789\n\t(Line containing Serial number has been censored)\n\tAsset Tag: To Be Filled By O.E.M.\n\tBoot-up State: Safe\n\tPower Supply State: Safe\n\tThermal State: Safe\n\tSecurity Status: None\n\tOEM Information: 0x00000000\n\tHeight: Unspecified\n\tNumber Of Power Cords: 1\n\tContained Elements: 0\n\tSKU Number: To be filled by O.E.M.\n\nHandle 0x0004, DMI type 4, 42 bytes\nProcessor Information\n\tSocket Designation: CPU 1\n\tType: Central Processor\n\tFamily: Xeon\n\tManufacturer: Intel\n\tID: D7 06 02 00 FF FB EB BF\n\tSignature: Type 0, Family 6, Model 45, Stepping 7\n\tFlags:\n\t\tFPU (Floating-point unit on-chip)\n\t\tVME (Virtual mode extension)\n\t\tDE (Debugging extension)\n\t\tPSE (Page size extension)\n\t\tTSC (Time stamp counter)\n\t\tMSR (Model specific registers)\n\t\tPAE (Physical address extension)\n\t\tMCE (Machine check exception)\n\t\tCX8 (CMPXCHG8 instruction supported)\n\t\tAPIC (On-chip APIC hardware supported)\n\t\tSEP (Fast system call)\n\t\tMTRR (Memory type range registers)\n\t\tPGE (Page global enable)\n\t\tMCA (Machine check architecture)\n\t\tCMOV (Conditional move instruction supported)\n\t\tPAT (Page attribute table)\n\t\tPSE-36 (36-bit page size extension)\n\t\tCLFSH (CLFLUSH instruction supported)\n\t\tDS (Debug store)\n\t\tACPI (ACPI supported)\n\t\tMMX (MMX technology supported)\n\t\tFXSR (FXSAVE and FXSTOR instructions supported)\n\t\tSSE (Streaming SIMD extensions)\n\t\tSSE2 (Streaming SIMD extensions 2)\n\t\tSS (Self-snoop)\n\t\tHTT (Multi-threading)\n\t\tTM (Thermal monitor supported)\n\t\tPBE (Pending break enabled)\n\tVersion: Intel(R) Xeon(R) CPU E5-2680 0 @ 2.70GHz\n\tVoltage: 1.1 V\n\tExternal Clock: 100 MHz\n\tMax Speed: 4000 MHz\n\tCurrent Speed: 2700 MHz\n\tStatus: Populated, Enabled\n\tUpgrade: Socket LGA2011\n\tL1 Cache Handle: 0x0005\n\tL2 Cache Handle: 0x0006\n\tL3 Cache Handle: 0x0007\n\t(Line containing Serial number has been censored)\n\tAsset Tag: Not Specified\n\tPart Number: Not Specified\n\tCore Count: 8\n\tCore Enabled: 8\n\tThread Count: 16\n\tCharacteristics:\n\t\t64-bit capable\n\t\tMulti-Core\n\t\tHardware Thread\n\t\tExecute Protection\n\t\tEnhanced Virtualization\n\t\tPower/Performance Control\n\nHandle 0x0005, DMI type 7, 19 bytes\nCache Information\n\tSocket Designation: L1 Cache\n\tConfiguration: Enabled, Not Socketed, Level 1\n\tOperational Mode: Write Back\n\tLocation: Internal\n\tInstalled Size: 512 kB\n\tMaximum Size: 512 kB\n\tSupported SRAM Types:\n\t\tUnknown\n\tInstalled SRAM Type: Unknown\n\tSpeed: Unknown\n\tError Correction Type: Parity\n\tSystem Type: Other\n\tAssociativity: 8-way Set-associative\n\nHandle 0x0006, DMI type 7, 19 bytes\nCache Information\n\tSocket Designation: L2 Cache\n\tConfiguration: Enabled, Not Socketed, Level 2\n\tOperational Mode: Write Back\n\tLocation: Internal\n\tInstalled Size: 2048 kB\n\tMaximum Size: 2048 kB\n\tSupported SRAM Types:\n\t\tUnknown\n\tInstalled SRAM Type: Unknown\n\tSpeed: Unknown\n\tError Correction Type: Single-bit ECC\n\tSystem Type: Unified\n\tAssociativity: 8-way Set-associative\n\nHandle 0x0007, DMI type 7, 19 bytes\nCache Information\n\tSocket Designation: L3 Cache\n\tConfiguration: Enabled, Not Socketed, Level 3\n\tOperational Mode: Write Back\n\tLocation: Internal\n\tInstalled Size: 20480 kB\n\tMaximum Size: 20480 kB\n\tSupported SRAM Types:\n\t\tUnknown\n\tInstalled SRAM Type: Unknown\n\tSpeed: Unknown\n\tError Correction Type: Single-bit ECC\n\tSystem Type: Unified\n\tAssociativity: 20-way Set-associative\n\nHandle 0x0008, DMI type 4, 42 bytes\nProcessor Information\n\tSocket Designation: CPU 2\n\tType: Central Processor\n\tFamily: Xeon\n\tManufacturer: Intel\n\tID: D7 06 02 00 FF FB EB BF\n\tSignature: Type 0, Family 6, Model 45, Stepping 7\n\tFlags:\n\t\tFPU (Floating-point unit on-chip)\n\t\tVME (Virtual mode extension)\n\t\tDE (Debugging extension)\n\t\tPSE (Page size extension)\n\t\tTSC (Time stamp counter)\n\t\tMSR (Model specific registers)\n\t\tPAE (Physical address extension)\n\t\tMCE (Machine check exception)\n\t\tCX8 (CMPXCHG8 instruction supported)\n\t\tAPIC (On-chip APIC hardware supported)\n\t\tSEP (Fast system call)\n\t\tMTRR (Memory type range registers)\n\t\tPGE (Page global enable)\n\t\tMCA (Machine check architecture)\n\t\tCMOV (Conditional move instruction supported)\n\t\tPAT (Page attribute table)\n\t\tPSE-36 (36-bit page size extension)\n\t\tCLFSH (CLFLUSH instruction supported)\n\t\tDS (Debug store)\n\t\tACPI (ACPI supported)\n\t\tMMX (MMX technology supported)\n\t\tFXSR (FXSAVE and FXSTOR instructions supported)\n\t\tSSE (Streaming SIMD extensions)\n\t\tSSE2 (Streaming SIMD extensions 2)\n\t\tSS (Self-snoop)\n\t\tHTT (Multi-threading)\n\t\tTM (Thermal monitor supported)\n\t\tPBE (Pending break enabled)\n\tVersion: Intel(R) Xeon(R) CPU E5-2680 0 @ 2.70GHz\n\tVoltage: 1.1 V\n\tExternal Clock: 100 MHz\n\tMax Speed: 4000 MHz\n\tCurrent Speed: 2700 MHz\n\tStatus: Populated, Enabled\n\tUpgrade: Socket LGA2011\n\tL1 Cache Handle: 0x0009\n\tL2 Cache Handle: 0x000A\n\tL3 Cache Handle: 0x000B\n\t(Line containing Serial number has been censored)\n\tAsset Tag: Not Specified\n\tPart Number: Not Specified\n\tCore Count: 8\n\tCore Enabled: 8\n\tThread Count: 16\n\tCharacteristics:\n\t\t64-bit capable\n\t\tMulti-Core\n\t\tHardware Thread\n\t\tExecute Protection\n\t\tEnhanced Virtualization\n\t\tPower/Performance Control\n\nHandle 0x0009, DMI type 7, 19 bytes\nCache Information\n\tSocket Designation: L1 Cache\n\tConfiguration: Enabled, Not Socketed, Level 1\n\tOperational Mode: Write Back\n\tLocation: Internal\n\tInstalled Size: 512 kB\n\tMaximum Size: 512 kB\n\tSupported SRAM Types:\n\t\tUnknown\n\tInstalled SRAM Type: Unknown\n\tSpeed: Unknown\n\tError Correction Type: Parity\n\tSystem Type: Other\n\tAssociativity: 8-way Set-associative\n\nHandle 0x000A, DMI type 7, 19 bytes\nCache Information\n\tSocket Designation: L2 Cache\n\tConfiguration: Enabled, Not Socketed, Level 2\n\tOperational Mode: Write Back\n\tLocation: Internal\n\tInstalled Size: 2048 kB\n\tMaximum Size: 2048 kB\n\tSupported SRAM Types:\n\t\tUnknown\n\tInstalled SRAM Type: Unknown\n\tSpeed: Unknown\n\tError Correction Type: Single-bit ECC\n\tSystem Type: Unified\n\tAssociativity: 8-way Set-associative\n\nHandle 0x000B, DMI type 7, 19 bytes\nCache Information\n\tSocket Designation: L3 Cache\n\tConfiguration: Enabled, Not Socketed, Level 3\n\tOperational Mode: Write Back\n\tLocation: Internal\n\tInstalled Size: 20480 kB\n\tMaximum Size: 20480 kB\n\tSupported SRAM Types:\n\t\tUnknown\n\tInstalled SRAM Type: Unknown\n\tSpeed: Unknown\n\tError Correction Type: Single-bit ECC\n\tSystem Type: Unified\n\tAssociativity: 20-way Set-associative\n\nHandle 0x000C, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: JCOM1\n\tInternal Connector Type: None\n\tExternal Reference Designator: COM A\n\tExternal Connector Type: DB-9 male\n\t(Line containing Serial number has been censored)\n\nHandle 0x000D, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: JUSBRJ45\n\tInternal Connector Type: None\n\tExternal Reference Designator: USB01\n\tExternal Connector Type: Access Bus (USB)\n\tPort Type: USB\n\nHandle 0x000E, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: JUSBKM\n\tInternal Connector Type: None\n\tExternal Reference Designator: USB23\n\tExternal Connector Type: Access Bus (USB)\n\tPort Type: USB\n\nHandle 0x000F, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: JLAN1\n\tInternal Connector Type: None\n\tExternal Reference Designator: LAN1/3\n\tExternal Connector Type: RJ-45\n\tPort Type: Network Port\n\nHandle 0x0010, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: JLAN2\n\tInternal Connector Type: None\n\tExternal Reference Designator: LAN2/4\n\tExternal Connector Type: RJ-45\n\tPort Type: Network Port\n\nHandle 0x0011, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: JVGA\n\tInternal Connector Type: None\n\tExternal Reference Designator: VGA\n\tExternal Connector Type: DB-15 female\n\tPort Type: Video Port\n\nHandle 0x0012, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: JUSB4/5\n\tInternal Connector Type: Access Bus (USB)\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: USB\n\nHandle 0x0013, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: JUSB6/7\n\tInternal Connector Type: Access Bus (USB)\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: USB\n\nHandle 0x0014, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: JFAN1\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x0015, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: JFAN2\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x0016, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: JFAN3\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x0017, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: JFAN4\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x0018, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: JFAN5\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x0019, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: JFAN6\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x001A, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: JFANA\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x001B, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: JFANB\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x001C, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: JTPM\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x001D, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: JCOM2\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x001E, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: JSAS1\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x001F, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: JSAS2\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x0020, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: JSATA1\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x0021, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: JSATA2\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x0022, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: JSATA3\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x0023, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: JSATA4\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x0024, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: JSATA5\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x0025, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: JSATA6\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x0026, DMI type 9, 17 bytes\nSystem Slot Information\n\tDesignation: CPU1 Slot1\n\tType: x16 PCI Express 3 x16\n\tCurrent Usage: Available\n\tLength: Long\n\tID: 1\n\tCharacteristics:\n\t\t3.3 V is provided\n\t\tPME signal is supported\n\tBus Address: 0000:03:00.0\n\nHandle 0x0027, DMI type 9, 17 bytes\nSystem Slot Information\n\tDesignation: CPU1 Slot2\n\tType: x4 PCI Express 3 x4\n\tCurrent Usage: In Use\n\tLength: Short\n\tID: 2\n\tCharacteristics:\n\t\t3.3 V is provided\n\t\tPME signal is supported\n\tBus Address: 0000:02:00.1\n\nHandle 0x0028, DMI type 9, 17 bytes\nSystem Slot Information\n\tDesignation: CPU1 Slot3\n\tType: x16 PCI Express 3 x16\n\tCurrent Usage: Available\n\tLength: Long\n\tID: 3\n\tCharacteristics:\n\t\t3.3 V is provided\n\t\tPME signal is supported\n\tBus Address: 0000:83:00.0\n\nHandle 0x0029, DMI type 9, 17 bytes\nSystem Slot Information\n\tDesignation: CPU2 Slot4\n\tType: x16 PCI Express 3 x16\n\tCurrent Usage: In Use\n\tLength: Long\n\tID: 4\n\tCharacteristics:\n\t\t3.3 V is provided\n\t\tPME signal is supported\n\tBus Address: 0080:84:00.0\n\nHandle 0x002A, DMI type 9, 17 bytes\nSystem Slot Information\n\tDesignation: CPU2 Slot5\n\tType: x16 PCI Express 3 x16\n\tCurrent Usage: Available\n\tLength: Long\n\tID: 5\n\tCharacteristics:\n\t\t3.3 V is provided\n\t\tPME signal is supported\n\tBus Address: 0080:01:00.0\n\nHandle 0x002B, DMI type 9, 17 bytes\nSystem Slot Information\n\tDesignation: CPU2 Slot6\n\tType: x8 PCI Express 3 x8\n\tCurrent Usage: Available\n\tLength: Short\n\tID: 6\n\tCharacteristics:\n\t\t3.3 V is provided\n\t\tPME signal is supported\n\tBus Address: 0080:ff:00.0\n\nHandle 0x002C, DMI type 10, 18 bytes\nOn Board Device 1 Information\n\tType: Video\n\tStatus: Enabled\n\tDescription:  Onboard Matrox VGA\nOn Board Device 2 Information\n\tType: SATA Controller\n\tStatus: Enabled\n\tDescription:  Onboard Intel SATA Controller\nOn Board Device 3 Information\n\tType: SAS Controller\n\tStatus: Enabled\n\tDescription:  Onboard Intel SCU Controller\nOn Board Device 4 Information\n\tType: Ethernet\n\tStatus: Enabled\n\tDescription:  Onboard Intel Ethernet 1\nOn Board Device 5 Information\n\tType: Ethernet\n\tStatus: Enabled\n\tDescription:  Onboard Intel Ethernet 2\nOn Board Device 6 Information\n\tType: Ethernet\n\tStatus: Enabled\n\tDescription:  Onboard Intel Ethernet 3\nOn Board Device 7 Information\n\tType: Ethernet\n\tStatus: Enabled\n\tDescription:  Onboard Intel Ethernet 4\n\nHandle 0x002E, DMI type 12, 5 bytes\nSystem Configuration Options\n\tOption 1: To Be Filled By O.E.M.\n\nHandle 0x002F, DMI type 16, 23 bytes\nPhysical Memory Array\n\tLocation: System Board Or Motherboard\n\tUse: System Memory\n\tError Correction Type: Multi-bit ECC\n\tMaximum Capacity: 64 GB\n\tError Information Handle: Not Provided\n\tNumber Of Devices: 4\n\nHandle 0x0031, DMI type 17, 34 bytes\nMemory Device\n\tArray Handle: 0x002F\n\tError Information Handle: Not Provided\n\tTotal Width: 72 bits\n\tData Width: 64 bits\n\tSize: 8192 MB\n\tForm Factor: DIMM\n\tSet: None\n\tLocator: P1-DimmA1\n\tBank Locator: P1-CH-A\n\tType: DDR3\n\tType Detail: Registered (Buffered)\n\tSpeed: 1600 MT/s\n\tManufacturer: Samsung            \n\t(Line containing Serial number has been censored)\n\tAsset Tag: DimmA1_AssetTag\n\tPart Number: M393B1K70DH0-CK0 \n\tRank: 1\n\tConfigured Clock Speed: 1600 MT/s\n\nHandle 0x0033, DMI type 17, 34 bytes\nMemory Device\n\tArray Handle: 0x002F\n\tError Information Handle: Not Provided\n\tTotal Width: 72 bits\n\tData Width: 64 bits\n\tSize: 8192 MB\n\tForm Factor: DIMM\n\tSet: None\n\tLocator: P1-DimmB1\n\tBank Locator: P1-CH-B\n\tType: DDR3\n\tType Detail: Registered (Buffered)\n\tSpeed: 1600 MT/s\n\tManufacturer: Samsung            \n\t(Line containing Serial number has been censored)\n\tAsset Tag: DimmB1_AssetTag\n\tPart Number: M393B1K70DH0-CK0 \n\tRank: 1\n\tConfigured Clock Speed: 1600 MT/s\n\nHandle 0x0035, DMI type 17, 34 bytes\nMemory Device\n\tArray Handle: 0x002F\n\tError Information Handle: Not Provided\n\tTotal Width: 72 bits\n\tData Width: 64 bits\n\tSize: 8192 MB\n\tForm Factor: DIMM\n\tSet: None\n\tLocator: P1-DimmC1\n\tBank Locator: P1-CH-C\n\tType: DDR3\n\tType Detail: Registered (Buffered)\n\tSpeed: 1600 MT/s\n\tManufacturer: Samsung            \n\t(Line containing Serial number has been censored)\n\tAsset Tag: DimmC1_AssetTag\n\tPart Number: M393B1K70DH0-CK0 \n\tRank: 1\n\tConfigured Clock Speed: 1600 MT/s\n\nHandle 0x0037, DMI type 17, 34 bytes\nMemory Device\n\tArray Handle: 0x002F\n\tError Information Handle: Not Provided\n\tTotal Width: 72 bits\n\tData Width: 64 bits\n\tSize: 8192 MB\n\tForm Factor: DIMM\n\tSet: None\n\tLocator: P1-DimmD1\n\tBank Locator: P1-CH-D\n\tType: DDR3\n\tType Detail: Registered (Buffered)\n\tSpeed: 1600 MT/s\n\tManufacturer: Samsung            \n\t(Line containing Serial number has been censored)\n\tAsset Tag: DimmD1_AssetTag\n\tPart Number: M393B1K70DH0-CK0 \n\tRank: 1\n\tConfigured Clock Speed: 1600 MT/s\n\nHandle 0x0039, DMI type 16, 23 bytes\nPhysical Memory Array\n\tLocation: System Board Or Motherboard\n\tUse: System Memory\n\tError Correction Type: Multi-bit ECC\n\tMaximum Capacity: 64 GB\n\tError Information Handle: Not Provided\n\tNumber Of Devices: 4\n\nHandle 0x003B, DMI type 17, 34 bytes\nMemory Device\n\tArray Handle: 0x0039\n\tError Information Handle: Not Provided\n\tTotal Width: 72 bits\n\tData Width: 64 bits\n\tSize: 8192 MB\n\tForm Factor: DIMM\n\tSet: None\n\tLocator: P2-DimmE1\n\tBank Locator: P2-CH-E\n\tType: DDR3\n\tType Detail: Registered (Buffered)\n\tSpeed: 1600 MT/s\n\tManufacturer: Samsung            \n\t(Line containing Serial number has been censored)\n\tAsset Tag: DimmE1_AssetTag\n\tPart Number: M393B1K70DH0-CK0 \n\tRank: 1\n\tConfigured Clock Speed: 1600 MT/s\n\nHandle 0x003D, DMI type 17, 34 bytes\nMemory Device\n\tArray Handle: 0x0039\n\tError Information Handle: Not Provided\n\tTotal Width: 72 bits\n\tData Width: 64 bits\n\tSize: 8192 MB\n\tForm Factor: DIMM\n\tSet: None\n\tLocator: P2-DimmF1\n\tBank Locator: P2-CH-F\n\tType: DDR3\n\tType Detail: Registered (Buffered)\n\tSpeed: 1600 MT/s\n\tManufacturer: Samsung            \n\t(Line containing Serial number has been censored)\n\tAsset Tag: DimmF1_AssetTag\n\tPart Number: M393B1K70DH0-CK0 \n\tRank: 1\n\tConfigured Clock Speed: 1600 MT/s\n\nHandle 0x003F, DMI type 17, 34 bytes\nMemory Device\n\tArray Handle: 0x0039\n\tError Information Handle: Not Provided\n\tTotal Width: 72 bits\n\tData Width: 64 bits\n\tSize: 8192 MB\n\tForm Factor: DIMM\n\tSet: None\n\tLocator: P2-DimmG1\n\tBank Locator: P2-CH-G\n\tType: DDR3\n\tType Detail: Registered (Buffered)\n\tSpeed: 1600 MT/s\n\tManufacturer: Samsung            \n\t(Line containing Serial number has been censored)\n\tAsset Tag: DimmG1_AssetTag\n\tPart Number: M393B1K70DH0-CK0 \n\tRank: 1\n\tConfigured Clock Speed: 1600 MT/s\n\nHandle 0x0041, DMI type 17, 34 bytes\nMemory Device\n\tArray Handle: 0x0039\n\tError Information Handle: Not Provided\n\tTotal Width: 72 bits\n\tData Width: 64 bits\n\tSize: 8192 MB\n\tForm Factor: DIMM\n\tSet: None\n\tLocator: P2-DimmH1\n\tBank Locator: P2-CH-H\n\tType: DDR3\n\tType Detail: Registered (Buffered)\n\tSpeed: 1600 MT/s\n\tManufacturer: Samsung            \n\t(Line containing Serial number has been censored)\n\tAsset Tag: DimmH1_AssetTag\n\tPart Number: M393B1K70DH0-CK0 \n\tRank: 1\n\tConfigured Clock Speed: 1600 MT/s\n\nHandle 0x0043, DMI type 16, 23 bytes\nPhysical Memory Array\n\tLocation: System Board Or Motherboard\n\tUse: Flash Memory\n\tError Correction Type: None\n\tMaximum Capacity: 16 MB\n\tError Information Handle: Not Provided\n\tNumber Of Devices: 1\n\nHandle 0x0045, DMI type 17, 34 bytes\nMemory Device\n\tArray Handle: 0x0043\n\tError Information Handle: Not Provided\n\tTotal Width: 8 bits\n\tData Width: 8 bits\n\tSize: 16 MB\n\tForm Factor: Other\n\tSet: None\n\tLocator:  \n\tBank Locator:  \n\tType: Flash\n\tType Detail: Non-Volatile\n\tSpeed: 33 MT/s\n\tManufacturer: Micron/Numonyx\n\t(Line containing Serial number has been censored)\n\tAsset Tag:  \n\tPart Number: 25Q Series\n\tRank: Unknown\n\tConfigured Clock Speed: Unknown\n\nHandle 0x0047, DMI type 32, 20 bytes\nSystem Boot Information\n\tStatus: No errors detected\n\nHandle 0x0076, DMI type 41, 11 bytes\nOnboard Device\n\tReference Designation:  Onboard Matrox VGA\n\tType: Video\n\tStatus: Enabled\n\tType Instance: 1\n\tBus Address: 0000:00:00.0\n\nHandle 0x0077, DMI type 41, 11 bytes\nOnboard Device\n\tReference Designation:  Onboard Intel SATA Controller\n\tType: SATA Controller\n\tStatus: Enabled\n\tType Instance: 1\n\tBus Address: 0000:00:00.0\n\nHandle 0x0078, DMI type 41, 11 bytes\nOnboard Device\n\tReference Designation:  Onboard Intel SCU controller\n\tType: SAS Controller\n\tStatus: Enabled\n\tType Instance: 1\n\tBus Address: 0000:00:00.0\n\nHandle 0x0079, DMI type 41, 11 bytes\nOnboard Device\n\tReference Designation:  Onboard Intel Ethernet 1\n\tType: Ethernet\n\tStatus: Enabled\n\tType Instance: 1\n\tBus Address: 0000:00:00.0\n\nHandle 0x007A, DMI type 41, 11 bytes\nOnboard Device\n\tReference Designation:  Onboard Intel Ethernet 2\n\tType: Ethernet\n\tStatus: Enabled\n\tType Instance: 1\n\tBus Address: 0000:00:00.0\n\nHandle 0x007B, DMI type 41, 11 bytes\nOnboard Device\n\tReference Designation:  Onboard Intel Ethernet 3\n\tType: Ethernet\n\tStatus: Enabled\n\tType Instance: 1\n\tBus Address: 0000:00:00.0\n\nHandle 0x007C, DMI type 41, 11 bytes\nOnboard Device\n\tReference Designation:  Onboard Intel Ethernet 4\n\tType: Ethernet\n\tStatus: Enabled\n\tType Instance: 1\n\tBus Address: 0000:00:00.0\n\nHandle 0x0086, DMI type 15, 73 bytes\nSystem Event Log\n\tArea Length: 0 bytes\n\tHeader Start Offset: 0x0000\n\tHeader Length: 16 bytes\n\tData Start Offset: 0x0010\n\tAccess Method: Memory-mapped physical 32-bit address\n\tAccess Address: 0xFF450000\n\tStatus: Valid, Not Full\n\tChange Token: 0x00000001\n\tHeader Format: Type 1\n\tSupported Log Type Descriptors: 25\n\tDescriptor 1: Single-bit ECC memory error\n\tData Format 1: Handle\n\tDescriptor 2: Multi-bit ECC memory error\n\tData Format 2: Handle\n\tDescriptor 3: Parity memory error\n\tData Format 3: None\n\tDescriptor 4: Bus timeout\n\tData Format 4: None\n\tDescriptor 5: I/O channel block\n\tData Format 5: None\n\tDescriptor 6: Software NMI\n\tData Format 6: None\n\tDescriptor 7: POST memory resize\n\tData Format 7: None\n\tDescriptor 8: POST error\n\tData Format 8: POST results bitmap\n\tDescriptor 9: PCI parity error\n\tData Format 9: Multiple-event handle\n\tDescriptor 10: PCI system error\n\tData Format 10: Multiple-event handle\n\tDescriptor 11: CPU failure\n\tData Format 11: None\n\tDescriptor 12: EISA failsafe timer timeout\n\tData Format 12: None\n\tDescriptor 13: Correctable memory log disabled\n\tData Format 13: None\n\tDescriptor 14: Logging disabled\n\tData Format 14: None\n\tDescriptor 15: System limit exceeded\n\tData Format 15: None\n\tDescriptor 16: Asynchronous hardware timer expired\n\tData Format 16: None\n\tDescriptor 17: System configuration information\n\tData Format 17: None\n\tDescriptor 18: Hard disk information\n\tData Format 18: None\n\tDescriptor 19: System reconfigured\n\tData Format 19: None\n\tDescriptor 20: Uncorrectable CPU-complex error\n\tData Format 20: None\n\tDescriptor 21: Log area reset/cleared\n\tData Format 21: None\n\tDescriptor 22: System boot\n\tData Format 22: None\n\tDescriptor 23: End of log\n\tData Format 23: None\n\tDescriptor 24: OEM-specific\n\tData Format 24: OEM-specific\n\tDescriptor 25: OEM-specific\n\tData Format 25: OEM-specific\n\nHandle 0x008B, DMI type 13, 22 bytes\nBIOS Language Information\n\tLanguage Description Format: Long\n\tInstallable Languages: 1\n\t\ten|US|iso8859-1\n\tCurrently Installed Language: en|US|iso8859-1"
+    },
+    "ExecutableInfo": {
+        "ExecutableInfo": {},
+        "LinkedLibraries": {}
+    },
+    "PrefetcherInfo": {},
+    "TurboInfo": {
+        "BaseClock": 2700000000,
+        "MinClock": 1200000000,
+        "MinUncoreClock": null,
+        "MaxUncoreClock": null,
+        "PerfEnergyBias": 7,
+        "TurboFrequencies": [
+            3500000000,
+            3500000000,
+            3400000000,
+            3200000000,
+            3200000000,
+            3200000000,
+            3100000000,
+            3100000000
+        ]
+    }
+}
