@@ -1,16 +1,12 @@
 # System
 
-A detailed overview about the system state (generated with the
-[MachineState](https://github.com/RRZE-HPC/MachineState) tool) is available
-[here (without turbo)](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/ivybridge-2S10C-noturbo.json)
-and [here (with turbo)](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/ivybridge-2S10C-turbo.json).
-
 * **Processor:** Intel(R) Xeon(R) CPU E5-2660 v2
 * **Base frequency:** 2.2 GHz
 * **Number of sockets:** 2
 * **Number of memory domains per socket:** 1
 * **Number of cores per socket:** 10
 * **Number of HWThreads per core:** 2
+* **Machinestate output:** [noturbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/ivybridge-2S10C-noturbo.json)/[turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/ivybridge-2S10C-turbo.json).
 
 # Tool chain
 
@@ -27,6 +23,26 @@ Optimizing flags: ```-Ofast -xHost -qopt-streaming-stores=always -std=c99 -ffree
 # Results
 
 All results are in ```GB/s```. The table contains the scaling inside a memory domain (nt 1-10) and then one measurement for the complete system (nt 20).
+
+Summary results without Turbo:
+```
++-------------------------------+
+| Single core   |  11.91  (Sum) |
+| Memory domain |  47.01  (Sum) |
+| Socket        |  47.01  (Sum) |
+| Node          |  93.04  (Sum) |
++-------------------------------+
+```
+
+Summary results with Turbo:
+```
++-------------------------------+
+| Single core   |  15.45  (Sum) |
+| Memory domain |  47.41  (Sum) |
+| Socket        |  47.41  (Sum) |
+| Node          |  94.20  (Sum) |
++-------------------------------+
+```
 
 Without turbo mode and fixed base frequency (2.2 GHz):
 ```

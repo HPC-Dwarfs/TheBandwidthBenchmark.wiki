@@ -1,15 +1,13 @@
 # System
 
-A detailed overview about the system state (generated with the [MachineState](https://github.com/RRZE-HPC/MachineState) tool)
-is available [here (without turbo)](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/sandybridge-2S8C-noturbo.json)
-and [here (with turbo)](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/sandybridge-2S8C-turbo.json).
-
 * **Processor:** Intel(R) Xeon(R) CPU E5-2680
 * **Base frequency:** 2.7 GHz
 * **Number of sockets:** 2
 * **Number of memory domains per socket:** 1
 * **Number of cores per socket:** 8
 * **Number of HWThreads per core:** 2
+* **Machinestate output:** [noturbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/sandybridge-2S8C-noturbo.json)/[turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/sandybridge-2S8C-turbo.json).
+
 
 # Tool chain
 
