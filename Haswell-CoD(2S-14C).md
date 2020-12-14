@@ -27,17 +27,28 @@ Optimizing flags: ```-fast -xHost -qopt-streaming-stores=always -std=c99 -ffrees
 
 All results are in ```GB/s```.
 
-Summary Max Values with Turbo:
+Summary results without Turbo:
 ```
-+-----------------------------------+
-| Memory domain |  32.35 GB/s (Sum) |
-| Socket        |  64.40 GB/s (Sum) |
-| Node          | 126.64 GB/s (Sum) |
-+-----------------------------------+
++--------------------------------+
+| Single core   |  18.76 (Triad) |
+| Memory domain |  32.32 (Sum)   |
+| Socket        |  64.43 (Sum)   |
+| Node          | 126.81 (Sum)   |
++--------------------------------+
+```
+
+Summary results with Turbo:
+```
++--------------------------------+
+| Single core   |  21.05  (Sum)  |
+| Memory domain |  32.35  (Sum)  |
+| Socket        |  64.40  (Sum)  |
+| Node          | 126.64  (Sum)  |
++--------------------------------+
 ```
 Without turbo mode and fixed base frequency (2.3 GHz):
 ```
-#nt	Init	Sum	Copy	Update	Triad	Daxpy	STriad	SDaxpy
+#nt	Init	Sum	    Copy	Update	Triad	Daxpy	STriad	SDaxpy
 1	13.36	13.88	18.06	15.69	18.76	17.50	18.19	17.42
 2	21.94	24.27	25.40	24.81	26.01	25.62	25.04	25.15
 3	22.35	29.92	26.21	25.69	27.78	27.36	28.63	28.04
@@ -52,7 +63,7 @@ Without turbo mode and fixed base frequency (2.3 GHz):
 
 With turbo mode enabled:
 ```
-#nt	Init	Sum	Copy	Update	Triad	Daxpy	STriad	SDaxpy
+#nt	Init	Sum	    Copy	Update	Triad	Daxpy	STriad	SDaxpy
 1	19.10	15.10	21.02	17.22	21.05	19.09	20.61	19.93
 2	22.04	24.88	24.75	26.04	22.24	24.81	21.10	24.85
 3	22.48	31.35	27.48	27.56	28.64	28.43	28.85	28.54

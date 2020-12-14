@@ -1,5 +1,9 @@
 # System
 
+A detailed overview about the system state (generated with the [MachineState](https://github.com/RRZE-HPC/MachineState) tool)
+is available [here (without turbo)](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/sandybridge-2S8C-noturbo.json)
+and [here (with turbo)](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/sandybridge-2S8C-turbo.json).
+
 * **Processor:** Intel(R) Xeon(R) CPU E5-2680
 * **Base frequency:** 2.7 GHz
 * **Number of sockets:** 2
@@ -17,11 +21,32 @@
 +----------+-----------+
 ```
 
-Optimizing flags: ```-Ofast -xHost -qopt-streaming-stores=always -std=c99 -ffreestanding -qopenmp```
+Optimizing flags: ```-fast -xHost -qopt-streaming-stores=always -std=c99 -ffreestanding -qopenmp```
 
 # Results
 
 All results are in ```GB/s```.
+
+Summary results without Turbo:
+```
++---------------------------------+
+| Single core   |  13.86 (SDaxpy) |
+| Memory domain |  44.32 (Sum)    |
+| Socket        |  44.43 (Sum)    |
+| Node          |  89.41 (Sum)    |
++---------------------------------+
+```
+
+Summary results with Turbo:
+```
++----------------------------------+
+| Single core   |  21.05  (SDaxpy) |
+| Memory domain |  45.93  (Sum)    |
+| Socket        |  45.93  (Sum)    |
+| Node          |  92.22  (Sum)    |
++----------------------------------+
+```
+
 Without turbo mode and fixed base frequency (2.7 GHz):
 ```
 #nt	Init	Sum 	Copy	Update	Triad	Daxpy	STriad	SDaxpy
