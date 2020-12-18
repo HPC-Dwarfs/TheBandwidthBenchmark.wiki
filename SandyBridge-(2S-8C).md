@@ -80,7 +80,7 @@ From 1-8 threads is scaling within one memory domain and with nt=16 is the node 
 Memory bandwidth scaling within memory domain.
 
 Without turbo mode and fixed base frequency (2.7 GHz):
-![Main memory bandwidth scaling SandyBRidge without turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/sandybridge_2S8C-noturbo.png)
+![Main memory bandwidth scaling SandyBRidge without turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/sandybridge-2S8C-noturbo.png)
 
 With turbo mode enabled:
-![Main memory bandwidth scaling SandyBRidge with turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/sandybridge_2S8C-turbo.png)
+![Main memory bandwidth scaling SandyBRidge with turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/sandybridge-2S8C-turbo.png)
