@@ -9,5 +9,7 @@ Intel processors:
 * [[Haswell CoD 2S 14C|Haswell-CoD(2S-14C)]]
 * [[Broadwell 2S 18C|Broadwell-(2S-18C)]]
 * [[Broadwell CoD 2S 18C|Broadwell-CoD(2S-18C)]]
+* [[SkyLake 2S 20C|SkyLake-(2S-20C)]]
+* [[SkyLake CoD 2S 20C|SkyLake-SNC(2S-20C)]]
 * [[CascadeLake 2S 20C|CascadeLake-(2S-20C)]]
 
