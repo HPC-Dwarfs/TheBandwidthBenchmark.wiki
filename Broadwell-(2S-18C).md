@@ -1,8 +1,5 @@
 # System
 
-A detailed overview about the system state (generated with the [MachineState](https://github.com/RRZE-HPC/MachineState) tool)
-is available [here (without turbo)](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/haswell-2S14C-noturbo.json)
-and [here (with turbo)](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/haswell-2S14C-turbo.json).
 
 * **Processor:** Intel(R) Xeon(R) CPU E5-2695 v3
 * **Base frequency:** 2.3 GHz
@@ -10,6 +7,7 @@ and [here (with turbo)](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/m
 * **Number of memory domains per socket:** 2
 * **Number of cores per socket:** 14
 * **Number of HWThreads per core:** 2
+* **[MachineState](https://github.com/RRZE-HPC/MachineState) output:** [noturbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/haswell-2S14C-cod-noturbo.json)/[turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/haswell-2S14C-cod-turbo.json).
 
 # Tool chain
 
@@ -46,7 +44,8 @@ Summary results with Turbo:
 | Node          | 126.64  (Sum)  |
 +--------------------------------+
 ```
-Without turbo mode and fixed base frequency (2.3 GHz):
+Without turbo mode and fixed base frequency (2.3 GHz).
+From 1-7 threads is scaling within one memory domain and with nt=14,21,28 across memory domains.
 ```
 #nt	Init	Sum	    Copy	Update	Triad	Daxpy	STriad	SDaxpy
 1	13.36	13.88	18.06	15.69	18.76	17.50	18.19	17.42
@@ -61,7 +60,8 @@ Without turbo mode and fixed base frequency (2.3 GHz):
 28	79.25	126.81	98.92	96.62	108.87	108.65	111.39	111.22
 ```
 
-With turbo mode enabled:
+With turbo mode enabled.
+From 1-7 threads is scaling within one memory domain and with nt=14,21,28 across memory domains.
 ```
 #nt	Init	Sum	    Copy	Update	Triad	Daxpy	STriad	SDaxpy
 1	19.10	15.10	21.02	17.22	21.05	19.09	20.61	19.93

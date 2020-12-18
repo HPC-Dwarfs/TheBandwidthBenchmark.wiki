@@ -43,7 +43,8 @@ Summary results with Turbo:
 | Node          | 125.21  (Sum)  |
 +--------------------------------+
 ```
-Without turbo mode and fixed base frequency (2.3 GHz). From 1-14 threads is scaling within one memory domain and with nt=28 is the node result:
+Without turbo mode and fixed base frequency (2.3 GHz).
+From 1-14 threads is scaling within one memory domain and with nt=28 is the node result:
 ```
 #nt	Init	Sum	    Copy	Update	Triad	Daxpy	STriad	SDaxpy
 1	13.35	9.76	15.63	12.96	16.19	14.55	15.84	15.09

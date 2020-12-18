@@ -6,7 +6,7 @@
 * **Number of memory domains per socket:** 1
 * **Number of cores per socket:** 8
 * **Number of HWThreads per core:** 2
-* **Machinestate output:** [noturbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/sandybridge-2S8C-noturbo.json)/[turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/sandybridge-2S8C-turbo.json).
+* **[MachineState](https://github.com/RRZE-HPC/MachineState) output:** [noturbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/sandybridge-2S8C-noturbo.json)/[turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/sandybridge-2S8C-turbo.json).
 
 
 # Tool chain
@@ -45,7 +45,8 @@ Summary results with Turbo:
 +----------------------------------+
 ```
 
-Without turbo mode and fixed base frequency (2.7 GHz):
+Without turbo mode and fixed base frequency (2.7 GHz).
+From 1-8 threads is scaling within one memory domain and with nt=16 is the node result:
 ```
 #nt	Init	Sum 	Copy	Update	Triad	Daxpy	STriad	SDaxpy
 1	5.47	13.10	7.36	9.44	10.17	11.78	12.32	13.86
@@ -59,7 +60,8 @@ Without turbo mode and fixed base frequency (2.7 GHz):
 16	79.42	89.41	74.12	78.61	73.76	77.08	74.19	76.81
 ```
 
-With turbo mode enabled:
+With turbo mode enabled.
+From 1-8 threads is scaling within one memory domain and with nt=16 is the node result:
 ```
 #nt	Init	Sum 	Copy	Update	Triad	Daxpy	STriad	SDaxpy
 1	7.18	17.15	9.22	11.68	11.95	14.52	14.58	17.17

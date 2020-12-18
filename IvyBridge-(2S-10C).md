@@ -6,7 +6,7 @@
 * **Number of memory domains per socket:** 1
 * **Number of cores per socket:** 10
 * **Number of HWThreads per core:** 2
-* **Machinestate output:** [noturbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/ivybridge-2S10C-noturbo.json)/[turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/ivybridge-2S10C-turbo.json).
+* **[MachineState](https://github.com/RRZE-HPC/MachineState)  output:** [noturbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/ivybridge-2S10C-noturbo.json)/[turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/ivybridge-2S10C-turbo.json).
 
 # Tool chain
 
@@ -44,7 +44,8 @@ Summary results with Turbo:
 +-------------------------------+
 ```
 
-Without turbo mode and fixed base frequency (2.2 GHz):
+Without turbo mode and fixed base frequency (2.2 GHz).
+From 1-10 threads is scaling within one memory domain and with nt=20 is the node result:
 ```
 #nt	Init	Sum 	Copy	Update	Triad	Daxpy	STriad	SDaxpy
 1	4.11	11.91	5.64	8.02	7.42	9.88	8.98	11.29
@@ -60,7 +61,8 @@ Without turbo mode and fixed base frequency (2.2 GHz):
 20	68.11	93.04	77.79	81.06	81.10	81.92	82.02	83.43
 ```
 
-With turbo mode enabled:
+With turbo mode enabled.
+From 1-10 threads is scaling within one memory domain and with nt=20 is the node result:
 ```
 #nt	Init	Sum 	Copy	Update	Triad	Daxpy	STriad	SDaxpy
 1	4.94	15.45	6.75	10.46	9.01	12.89	11.00	14.64
