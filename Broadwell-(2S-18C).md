@@ -1,7 +1,7 @@
 # System
 
 
-* **Processor:** Intel(R) Xeon(R) CPU E5-2695 v3
+* **Processor:** Intel(R) Xeon(R) CPU E5-2697 v4
 * **Base frequency:** 2.3 GHz
 * **Number of sockets:** 2
 * **Number of memory domains per socket:** 1
