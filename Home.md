@@ -6,6 +6,8 @@ Intel processors:
 * [[SandyBridge 2S 8C|SandyBridge-(2S-8C)]]
 * [[IvyBridge 2S 10C|IvyBridge-(2S-10C)]]
 * [[Haswell 2S 14C|Haswell-(2S-14C)]]
-* [[Haswell CoD 2S 14C|Haswell-CoD-(2S-14C)]]
+* [[Haswell CoD 2S 14C|Haswell-CoD(2S-14C)]]
+* [[Broadwell 2S 18C|Broadwell-(2S-18C)]]
+* [[Broadwell CoD 2S 18C|Broadwell-CoD(2S-18C)]]
 * [[CascadeLake 2S 20C|CascadeLake-(2S-20C)]]
 
