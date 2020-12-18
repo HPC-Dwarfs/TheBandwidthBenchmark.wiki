@@ -5,5 +5,7 @@ The following results are created to the best of our knowledge. This is not a co
 Intel processors:
 * [[SandyBridge 2S 8C|SandyBridge-(2S-8C)]]
 * [[IvyBridge 2S 10C|IvyBridge-(2S-10C)]]
+* [[Haswell 2S 10C|Haswell-(2S-10C)]]
+* [[Haswell CoD 2S 10C|Haswell-CoD-(2S-10C)]]
 * [[CascadeLake 2S 20C|CascadeLake-(2S-20C)]]
 
