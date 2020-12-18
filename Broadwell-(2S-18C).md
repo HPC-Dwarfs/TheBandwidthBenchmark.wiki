@@ -99,7 +99,7 @@ From 1-18 threads is scaling within one memory domain and with nt=36 on the node
 Memory bandwidth scaling within memory domain.
 
 Without turbo mode and fixed base frequency (2.3 GHz):
-![Main memory bandwidth scaling Broadwell without turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/broadwell-2S14C-noturbo.png)
+![Main memory bandwidth scaling Broadwell without turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/broadwell-2S18C-noturbo.png)
 
 With turbo mode enabled:
-![Main memory bandwidth scaling Broadwell with turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/broadwell-2S14C-turbo.png)
+![Main memory bandwidth scaling Broadwell with turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/broadwell-2S18C-turbo.png)
