@@ -3,7 +3,7 @@
 * **Processor:** Intel(R) Xeon(R) Gold 6148
 * **Base frequency:** 2.4 GHz
 * **Number of sockets:** 2
-* **Number of memory domains per socket:** 1
+* **Number of memory domains per socket:** 2
 * **Number of cores per socket:** 20
 * **Number of HWThreads per core:** 2
 * **[MachineState](https://github.com/RRZE-HPC/MachineState) output:** [noturbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/skylake-2S20C-snc-noturbo.json)/[turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/skylake-2S20C-snc-turbo.json).
