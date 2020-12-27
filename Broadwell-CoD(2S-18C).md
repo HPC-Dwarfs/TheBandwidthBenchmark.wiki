@@ -39,9 +39,9 @@ Summary results with Turbo:
 ```
 +--------------------------------+
 | Single core   |  20.23  (Copy) |
-| Memory domain |  35.93  (Sum)  |
-| Socket        |  71.25  (Sum)  |
-| Node          | 140.98  (Sum)  |
+| Memory domain |  35.89  (Sum)  |
+| Socket        |  71.18  (Sum)  |
+| Node          | 140.34  (Sum)  |
 +--------------------------------+
 ```
 Without turbo mode and fixed base frequency (2.3 GHz).
