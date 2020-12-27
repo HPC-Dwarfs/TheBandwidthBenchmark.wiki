@@ -6,7 +6,7 @@
 * **Number of memory domains per socket:** 1
 * **Number of cores per socket:** 8
 * **Number of HWThreads per core:** 2
-* **[MachineState](https://github.com/RRZE-HPC/MachineState) output:** [noturbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/sandybridge-2S8C-noturbo.json)/[turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/sandybridge-2S8C-turbo.json).
+* **[MachineState](https://github.com/RRZE-HPC/MachineState) output:** [noturbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/sandyBridge-2S8C-noturbo.json)/[turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/sandyBridge-2S8C-turbo.json).
 
 
 # Tool chain
@@ -29,8 +29,8 @@ Summary results without Turbo:
 ```
 +---------------------------------+
 | Single core   |  13.86 (SDaxpy) |
-| Memory domain |  44.32 (Sum)    |
-| Socket        |  44.43 (Sum)    |
+| Memory domain |  44.56 (Sum)    |
+| Socket        |  44.56 (Sum)    |
 | Node          |  89.41 (Sum)    |
 +---------------------------------+
 ```
@@ -38,7 +38,7 @@ Summary results without Turbo:
 Summary results with Turbo:
 ```
 +----------------------------------+
-| Single core   |  21.05  (SDaxpy) |
+| Single core   |  17.17  (SDaxpy) |
 | Memory domain |  45.93  (Sum)    |
 | Socket        |  45.93  (Sum)    |
 | Node          |  92.22  (Sum)    |
@@ -80,7 +80,7 @@ From 1-8 threads is scaling within one memory domain and with nt=16 is the node 
 Memory bandwidth scaling within memory domain.
 
 Without turbo mode and fixed base frequency (2.7 GHz):
-![Main memory bandwidth scaling SandyBRidge without turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/sandybridge_2S8C-noturbo.png)
+![Main memory bandwidth scaling SandyBRidge without turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/sandybridge-2S8C-noturbo.png)
 
 With turbo mode enabled:
-![Main memory bandwidth scaling SandyBRidge with turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/sandybridge_2S8C-turbo.png)
+![Main memory bandwidth scaling SandyBRidge with turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/sandybridge-2S8C-turbo.png)

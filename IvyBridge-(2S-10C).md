@@ -22,7 +22,7 @@ Optimizing flags: ```-Ofast -xHost -qopt-streaming-stores=always -std=c99 -ffree
 
 # Results
 
-All results are in ```GB/s```. The table contains the scaling inside a memory domain (nt 1-10) and then one measurement for the complete system (nt 20).
+All results are in ```GB/s```.
 
 Summary results without Turbo:
 ```
@@ -83,7 +83,7 @@ From 1-10 threads is scaling within one memory domain and with nt=20 is the node
 Memory bandwidth scaling within memory domain.
 
 Without turbo mode and fixed base frequency (2.2 GHz):
-![Main memory bandwidth scaling IvyBridge without turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/emmy-noturbo.png)
+![Main memory bandwidth scaling IvyBridge without turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/ivybridge-2S10C-noturbo.png)
 
 With turbo mode enabled:
-![Main memory bandwidth scaling IvyBridge with turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/emmy-turbo.png)
+![Main memory bandwidth scaling IvyBridge with turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/ivybridge-2S10C-turbo.png)

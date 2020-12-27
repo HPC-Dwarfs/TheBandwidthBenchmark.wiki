@@ -47,7 +47,7 @@ Summary results with Turbo:
 The table contains the scaling inside a memory domain (nt 1-20) and then one measurement for the complete system (nt 40).
 Without turbo mode and fixed base frequency (2.4 GHz):
 ```
-#nt	Init	Sum	    Copy	Update	Triad	Daxpy	STriad	SDaxpy
+#nt	Init	Sum	Copy	Update	Triad	Daxpy	STriad	SDaxpy
 1	7.01	12.80	9.95	14.92	12.84	16.97	14.48	17.64
 2	14.00	25.50	19.78	29.54	25.32	33.13	28.53	34.48
 3	21.06	38.00	29.41	43.81	37.69	49.24	42.33	50.96
@@ -102,7 +102,7 @@ With turbo mode:
 Memory bandwidth scaling within memory domain.
 
 Without turbo mode and fixed base frequency (2.4 GHz):
-![Main memory bandwidth scaling SkyLake without turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/skylake_2S20C-noturbo.png)
+![Main memory bandwidth scaling SkyLake without turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/skylake-2S20C-noturbo.png)
 
 With turbo mode:
-![Main memory bandwidth scaling SkyLake with turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/skylake_2S20C-turbo.png)
+![Main memory bandwidth scaling SkyLake with turbo](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/skylake-2S20C-turbo.png)
