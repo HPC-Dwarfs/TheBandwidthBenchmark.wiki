@@ -29,8 +29,8 @@ Summary results without Turbo:
 ```
 +---------------------------------+
 | Single core   |  13.86 (SDaxpy) |
-| Memory domain |  44.32 (Sum)    |
-| Socket        |  44.43 (Sum)    |
+| Memory domain |  44.56 (Sum)    |
+| Socket        |  44.56 (Sum)    |
 | Node          |  89.41 (Sum)    |
 +---------------------------------+
 ```
@@ -38,7 +38,7 @@ Summary results without Turbo:
 Summary results with Turbo:
 ```
 +----------------------------------+
-| Single core   |  21.05  (SDaxpy) |
+| Single core   |  17.17  (SDaxpy) |
 | Memory domain |  45.93  (Sum)    |
 | Socket        |  45.93  (Sum)    |
 | Node          |  92.22  (Sum)    |
