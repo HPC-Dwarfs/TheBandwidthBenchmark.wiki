@@ -46,7 +46,7 @@ Summary results with Turbo:
 Without turbo mode and fixed base frequency (2.3 GHz).
 From 1-6 threads is scaling within one memory domain and with nt=12,18,24,30,36,42,48 across memory domains:
 ```
-#nt	Init	Sum	    Copy	Update	Triad	Daxpy	STriad	SDaxpy
+#nt	Init	Sum	Copy	Update	Triad	Daxpy	STriad	SDaxpy
 1	36.75	20.32	24.57	26.24	28.12	24.84	27.63	26.73
 2	38.49	34.39	33.43	33.88	31.18	29.73	30.25	29.76
 3	38.43	35.55	34.46	34.32	29.52	29.50	28.80	28.65
