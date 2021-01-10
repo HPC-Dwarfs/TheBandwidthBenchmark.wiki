@@ -30,14 +30,14 @@ Summary results:
 +--------------------------------+
 | Single core   |  36.99 (Triad) |
 | Memory domain |  69.53 (Copy)  |
-| Socket        | 140.93 (Update)  |
-| Node          | 292.92 (Update)  |
+| Socket        | 140.93 (Update)|
+| Node          | 292.92 (Update)|
 +--------------------------------+
 ```
 Wit fixed base frequency (2.5 GHz).
 From 1-16 threads is scaling within one memory domain and with nt=32,48,64 across memory domains:
 ```
-#nt	Init	Sum	    Copy	Update	Triad	Daxpy	STriad	SDaxpy
+#nt	Init	Sum	Copy	Update	Triad	Daxpy	STriad	SDaxpy
 1	23.40	8.30	33.02	32.37	36.99	36.17	36.92	35.87
 2	23.43	16.50	42.94	43.88	47.07	44.83	45.86	43.10
 3	23.27	24.59	43.32	43.46	47.01	44.20	44.98	42.70
@@ -64,4 +64,4 @@ From 1-16 threads is scaling within one memory domain and with nt=32,48,64 acros
 Memory bandwidth scaling within memory domain.
 
 With fixed base frequency (2.5 GHz):
-![Main memory bandwidth scaling Rome](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/rome-NPS2-2S32C.png)
+![Main memory bandwidth scaling Rome](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/rome-NPS2-2S32C-noturbo.png)
