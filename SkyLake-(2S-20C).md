@@ -102,7 +102,7 @@ With turbo mode:
 Memory bandwidth scaling within memory domain.
 
 Without turbo mode and fixed base frequency (2.4 GHz):
-![Main memory bandwidth scaling SkyLake without turbo](/figures/skylake-2S20C-noturbo.png)
+![Main memory bandwidth scaling SkyLake without turbo](figures/skylake-2S20C-noturbo.png)
 
 With turbo mode:
-![Main memory bandwidth scaling SkyLake with turbo](/figures/skylake-2S20C-turbo.png)
+![Main memory bandwidth scaling SkyLake with turbo](figures/skylake-2S20C-turbo.png)
