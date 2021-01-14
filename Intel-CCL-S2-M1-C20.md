@@ -27,10 +27,10 @@ All results are in ```GB/s```.
 Summary results:
 ```
 +----------------------------------------------+
-| Single core   |  	17.26 (SDaxpy)             |
-| Memory domain |  	119.27 (Sum with 14 cores) |
-| Socket        |  	119.27 (Sum with 14 cores) |
-| Node          |  	237.31 (Sum with 14 cores) |
+| Single core   |  17.26 (SDaxpy)              |
+| Memory domain |  119.27 (Sum with 14 cores)  |
+| Socket        |  119.27 (Sum with 14 cores)  |
+| Node          |  237.31 (Sum with 14 cores)  |
 +----------------------------------------------+
 ```
 
