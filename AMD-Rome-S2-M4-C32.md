@@ -26,12 +26,12 @@ All results are in ```GB/s```.
 
 Summary results:
 ```
-+--------------------------------------------------------+
-| Single core   |  36.34818 (Triad)                      |
-| Memory domain |  41.73792 (Update, 2 cores per domain) |
-| Socket        |  163.07204 (Triad, 2 cores per domain) |
-| Node          |  324.81626 (Triad, 2 cores per domain) |
-+--------------------------------------------------------+
++-----------------------------------------------------+
+| Single core   |  36.34 (Triad)                      |
+| Memory domain |  41.73 (Update, 2 cores per domain) |
+| Socket        |  163.07 (Triad, 2 cores per domain) |
+| Node          |  324.81 (Triad, 2 cores per domain) |
++-----------------------------------------------------+
 ```
 
 Results for scaling inside a memory domain:
