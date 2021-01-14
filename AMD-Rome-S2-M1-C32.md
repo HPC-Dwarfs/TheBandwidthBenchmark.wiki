@@ -27,10 +27,10 @@ All results are in ```GB/s```.
 Summary results:
 ```
 +------------------------------------------------+
-| Single core   |  	37.19 (Triad)                |
-| Memory domain |  	131.07 (Triad with 32 cores) |
-| Socket        |  	131.07 (Triad with 32 cores) |
-| Node          |  	268.63 (Update with 32 cores)|
+| Single core   |  37.19 (Triad)                 |
+| Memory domain |  131.07 (Triad with 32 cores)  |
+| Socket        |  131.07 (Triad with 32 cores)  |
+| Node          |  268.63 (Update with 32 cores) |
 +------------------------------------------------+
 ```
 
