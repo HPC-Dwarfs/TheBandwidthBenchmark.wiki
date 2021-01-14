@@ -21,4 +21,4 @@ Intel processors:
 * [[Broadwell CoD 2S 18C|Broadwell-CoD(2S-18C)]] (2016)
 * [[SkyLake 2S 20C|SkyLake-(2S-20C)]] (2017)
 * [[SkyLake SNC 2S 20C|SkyLake-SNC(2S-20C)]] (2017)
-* [[CascadeLake 2S 20C|CascadeLake-(2S-20C)]] (2019)
+* [[CascadeLake 2S 20C|Intel-CCL-S2-M1-C20]] (2019)
