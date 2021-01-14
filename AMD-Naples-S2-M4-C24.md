@@ -27,10 +27,10 @@ All results are in ```GB/s```.
 Summary results:
 ```
 +---------------------------------------------+
-| Single core   |  	38.65 (Init)              |
-| Memory domain |  	40.45 (Init with 6 cores) |
-| Socket        |  	160.63 (Init with 6 cores)|
-| Node          |  	317.49 (Init with 6 cores)|
+| Single core   |  38.65 (Init)               |
+| Memory domain |  40.45 (Init with 6 cores)  |
+| Socket        |  160.63 (Init with 6 cores) |
+| Node          |  317.49 (Init with 6 cores) |
 +---------------------------------------------+
 ```
 
