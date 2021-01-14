@@ -48,7 +48,8 @@ Results for scaling inside a memory domain:
 
 ```
 
-Results for scaling across  memory domains:
+Results for scaling across  memory domains. Shown are the results for the number of memory domains used (nm) with columns number of cores used per memory domain.
+
 Init:
 ```
 #nm	1	2	3	4	5	6	7	8
