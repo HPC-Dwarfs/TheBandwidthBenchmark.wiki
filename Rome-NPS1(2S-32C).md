@@ -78,4 +78,4 @@ From 1-32 threads is scaling within one memory domain and with nt=64 on the seco
 Memory bandwidth scaling within memory domain.
 
 With fixed base frequency (2.5 GHz):
-![Main memory bandwidth scaling Rome](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/rome-NPS1-2S32C.png)
+![Main memory bandwidth scaling Rome](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/figures/rome-NPS1-2S32C-noturbo.png)
