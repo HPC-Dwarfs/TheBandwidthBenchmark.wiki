@@ -11,11 +11,11 @@
 # Tool chain
 
 ```
-+----------+-----------+
-| Compiler | AMD clang |
-|----------|-----------|
-| Version  |  AMD clang version 10.0.0 (CLANG: AOCC_2.2.0-Build#93 2020_06_25) (based on LLVM Mirror.Version.10.0.0)  |
-+----------+-----------+
++----------+-------------------------------------------------------------------+
+| Compiler |  AMD clang                                                        |
+|----------|-------------------------------------------------------------------|
+| Version  |  AMD clang version 10.0.0 (CLANG: AOCC_2.2.0-Build#93 2020_06_25) |
++----------+-------------------------------------------------------------------+
 ```
 
 Optimizing flags: ```-Ofast -fnt-store=aggressive -std=c99 -fopenmp```
@@ -26,12 +26,12 @@ All results are in ```GB/s```.
 
 Summary results:
 ```
-+---------------------------------+
-| Single core   |  36.34818 (Triad, 1 cores per domain)   |
++--------------------------------------------------------+
+| Single core   |  36.34818 (Triad)                      |
 | Memory domain |  41.73792 (Update, 2 cores per domain) |
 | Socket        |  163.07204 (Triad, 2 cores per domain) |
-| Node          |  324.81626 (Triad, 2 cores per domain)   |
-+---------------------------------+
+| Node          |  324.81626 (Triad, 2 cores per domain) |
++--------------------------------------------------------+
 ```
 
 Results for scaling inside a memory domain:
