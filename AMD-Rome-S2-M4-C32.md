@@ -124,14 +124,15 @@ Triad
 Memory bandwidth scaling within one memory domain:
 ![Main memory bandwidth scaling plot](figures/AMD-Rome-S2-M4-C32-scaling.png)
 
+The following plots illustrate the the performance scaling over multiple memory domains using different number of cores per memory domain.
 Memory bandwidth scaling across memory domains for init:
 ![Memory domain scaling plot](figures/AMD-Rome-S2-M4-C32-domainsInit.png)
 
-Memory bandwidth scaling across memory domains for sum
+Memory bandwidth scaling across memory domains for sum:
 ![Memory domain scaling plot](figures/AMD-Rome-S2-M4-C32-domainsSum.png)
 
-Memory bandwidth scaling across memory domains for copy
+Memory bandwidth scaling across memory domains for copy:
 ![Memory domain scaling plot](figures/AMD-Rome-S2-M4-C32-domainsCopy.png)
 
-Memory bandwidth scaling across memory domains for Triad
+Memory bandwidth scaling across memory domains for Triad:
 ![Memory domain scaling plot](figures/AMD-Rome-S2-M4-C32-domainsTriad.png)
