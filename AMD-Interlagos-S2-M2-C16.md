@@ -27,10 +27,10 @@ All results are in ```GB/s```.
 Summary results:
 ```
 +--------------------------------------------+
-| Single core   |  	9.54 (Copy)              |
-| Memory domain |  	16.92 (Sum with 6 cores) |
-| Socket        |  	33.78 (Sum with 8 cores) |
-| Node          |  	67.63 (Sum with 7 cores) |
+| Single core   |  9.54 (Copy)               |
+| Memory domain |  16.92 (Sum with 6 cores)  |
+| Socket        |  33.78 (Sum with 8 cores)  |
+| Node          |  67.63 (Sum with 7 cores)  |
 +--------------------------------------------+
 ```
 
