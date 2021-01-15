@@ -1,6 +1,6 @@
 # Result dungeon
 
-The following results are created to the best of our knowledge. This is not a competitive list of what absolute best bandwidth a system can achieve, but should give an overview about what memory bandwidth you can expect from a certain architecture.
+The following results are created to the best of our knowledge.
 
 AMD processors:
 * [[Interlagos 2S 2M 16C|AMD-Interlagos-S2-M2-C16]] (2011)
