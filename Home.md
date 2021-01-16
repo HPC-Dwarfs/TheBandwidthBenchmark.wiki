@@ -2,6 +2,10 @@
 
 The following results are created to the best of our knowledge.
 
+![Overview single core memory bandwidth](figures/single.png)
+![Overview single socket memory bandwidth](figures/socket.png)
+
+
 AMD processors:
 * [[Interlagos 2S 2M 16C|AMD-Interlagos-S2-M2-C16]] (2011)
 * [[Naples 2S 4M 24C|AMD-Naples-S2-M4-C24]] (2017)
