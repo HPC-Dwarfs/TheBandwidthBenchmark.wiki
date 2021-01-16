@@ -1,6 +1,6 @@
 # Result dungeon
 
-The following results are created to the best of our knowledge. The results are created with this script and afterwards reviewed for correctness.
+The following results are created to the best of our knowledge. The results are created with [[this script|https://github.com/RRZE-HPC/TheBandwidthBenchmark/blob/master/util/benchmarkSystem.pl]] and afterwards reviewed for correctness.
 
 ![Overview single core memory bandwidth](figures/single.png)
 ![Overview single socket memory bandwidth](figures/socket.png)
