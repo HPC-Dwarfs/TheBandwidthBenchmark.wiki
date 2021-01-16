@@ -22,6 +22,8 @@ Optimizing flags: ```-Ofast -fnt-store=aggressive -std=c99 -fopenmp```
 
 # Results
 
+**Remark:** On the this Rome system a larger than default data set (20GB instead of 4GB) was used to rule out caching effects.
+
 All results are in ```GB/s```.
 
 Summary results:
