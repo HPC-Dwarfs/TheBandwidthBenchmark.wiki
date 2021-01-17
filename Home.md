@@ -2,7 +2,7 @@
 
 The following results are created to the best of our knowledge. The results are created using [[this script|https://github.com/RRZE-HPC/TheBandwidthBenchmark/blob/master/util/benchmarkSystem.pl]] and afterwards reviewed for correctness.
 
-The single core results do not only depend on the architecture, but among other things also on the toolchain, as well as system and frequency settings. For details have look on the specific processor result pages below.
+The single core results do not only depend on the architecture, but among other things also on the toolchain, as well as system and frequency settings. For details have a look on the specific processor result pages below.
 
 ![Overview single core memory bandwidth](figures/single.png)
 ![Overview single socket memory bandwidth](figures/socket.png)
