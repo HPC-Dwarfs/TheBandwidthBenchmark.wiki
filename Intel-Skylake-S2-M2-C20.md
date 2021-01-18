@@ -4,6 +4,7 @@
 * **Base frequency:** 2.4 GHz
 * **Number of sockets:** 2
 * **Number of memory domains per socket:** 2
+* **Memory domain specs:** 3-channel DDR4-2666
 * **Number of cores per socket:** 20
 * **Number of HWThreads per core:** 2
 * **[MachineState](https://github.com/RRZE-HPC/MachineState) output:**  [json](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/skylake-2S20C-snc-turbo.json)
