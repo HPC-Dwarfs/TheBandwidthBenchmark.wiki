@@ -4,6 +4,7 @@
 * **Base frequency:** 2.7 GHz
 * **Number of sockets:** 2
 * **Number of memory domains per socket:** 1
+* **Memory domain specs:** 4-channel DDR3-1600
 * **Number of cores per socket:** 8
 * **Number of HWThreads per core:** 2
 * **[MachineState](https://github.com/RRZE-HPC/MachineState) output:**  [json](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/sandyBridge-2S8C-turbo.json)
