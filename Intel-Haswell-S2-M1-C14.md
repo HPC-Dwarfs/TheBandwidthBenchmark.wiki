@@ -4,7 +4,7 @@
 * **Base frequency:** 2.3 GHz
 * **Number of sockets:** 2
 * **Number of memory domains per socket:** 1
-* **Memory domain specs:** ??
+* **Memory domain specs:** 4-channel DDR4-2133
 * **Number of cores per socket:** 14
 * **Number of HWThreads per core:** 2
 * **[MachineState](https://github.com/RRZE-HPC/MachineState) output:**  [json](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/haswell-2S14C-turbo.json)
