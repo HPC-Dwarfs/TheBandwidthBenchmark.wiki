@@ -6,7 +6,7 @@
 * **Number of memory domains per socket:** 2
 * **Number of cores per socket:** 20
 * **Number of HWThreads per core:** 2
-* **[MachineState](https://github.com/RRZE-HPC/MachineState) output:**  NA
+* **[MachineState](https://github.com/RRZE-HPC/MachineState) output:**  [json](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/skylake-2S20C-snc-turbo.json)
 
 # Tool chain
 
