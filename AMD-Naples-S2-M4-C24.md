@@ -4,6 +4,7 @@
 * **Base frequency:** 2.3 GHz
 * **Number of sockets:** 2
 * **Number of memory domains per socket:** 4
+* **Memory domain specs:** 2-channel DDR4-2666
 * **Number of cores per socket:** 24
 * **Number of HWThreads per core:** 2
 * **[MachineState](https://github.com/RRZE-HPC/MachineState) output:**  NA
