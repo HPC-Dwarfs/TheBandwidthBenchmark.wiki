@@ -6,7 +6,7 @@
 * **Number of memory domains per socket:** 2
 * **Number of cores per socket:** 14
 * **Number of HWThreads per core:** 2
-* **[MachineState](https://github.com/RRZE-HPC/MachineState) output:**  NA
+* **[MachineState](https://github.com/RRZE-HPC/MachineState) output:**  [json](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/haswell-2S14C-cod-turbo.json)
 
 # Tool chain
 
