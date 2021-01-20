@@ -11,13 +11,13 @@ that most application codes where classical numerical codes which are in most
 cases limited by main memory bandwidth. The impression was that engineers
 built processors no one (well at least no one in the HPC community) could fully
 exploit. Today the HPC application landscape is more diverse and multiple
-applications making full use of the instruction throughput capabilities of
-processors, e.g., from in the molecular dynamics domain.
+applications are making full use of the instruction throughput capabilities of
+processors, e.g., in the molecular dynamics domain.
 
 Lets look at real data to investigate how the memory wall developed over
 time. The following graph shows peak memory bandwidth (black line) and peak
-double precision flop rates (red line) for one socket of Intel server chips in
-the last 35 years. The y-axis (MB/s for the bandwidth and MFlops/s for peak
+double precision flop rates (red line) for one socket of Intel server chips over
+ 35 years. The y-axis (MB/s for the bandwidth and MFlops/s for peak
 performance) is in logarithmic scale! The dashed vertical line separates
 processors of the single-core and multi-core eras. The number behind the
 processor micro-architecture is the frequency. We choose top bin variants for
@@ -40,13 +40,15 @@ frequency, and superscalar execution.
 
 No gap opens anymore! The peak performance and the memory
 bandwidth develop in parallel over the years.  What about all the cores added?
-And there we are at a new wall processor architecture are facing: The power
+And there we are at a new wall processor architecture is facing: The power
 wall. Processors are sophisticated heating plates, the performance limit is
 governed by the total heat you can dissipate across the tiny die surface. Due
 to this limitation hardware architects trade cores for frequency, from 3.6 GHz
-in Pentium D to 2 GHz nowadays. To give the impression of a performance
+in Pentium D to 2 GHz nowadays. To achieve a performance
 increase the engineers silently increased the TDP (Thermal design power) from
-96W in Nehalem to 205W in Cascadelake. With standard DRAM technology you
+96W in Nehalem to 205W in Cascadelake. Despite these efforts the performance levels off lately compared to
+the single core era where performance was mainly driven by huge frequency increases. 
+The memory bandwidth was also significantly increased over the years by adding more memory channels, but also by increasing the memory clock. With standard DRAM technology you
 achieve more than 150GB/s on one socket. And with High Bandwidth Memory
 (HBM) used in some HPC chips (e.g., NEC Aurora and Fujitsu A64FX) 1 TB/s and
 more is possible. The next years will show what engineers have to offer to
