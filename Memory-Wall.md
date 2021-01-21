@@ -43,9 +43,10 @@ bandwidth develop in parallel over the years.  What about all the cores added?
 And there we are at a new wall processor architecture is facing: The power
 wall. Processors are sophisticated heating plates, the performance limit is
 governed by the total heat you can dissipate across the tiny die surface. Due
-to this limitation hardware architects trade cores for frequency, from 3.6 GHz
-in Pentium D to 2 GHz nowadays. To achieve a performance
-increase the engineers silently increased the TDP (Thermal design power) from
+to this limitation hardware architects trade used cores for frequency, from 3.6 GHz
+in Pentium D to 2 GHz nowadays. You have to give engineers credit for dynamically giving you a higher frequency if not using all cores.
+A feature called Turbo mode.
+To achieve a performance increase the engineers silently increased the TDP (Thermal design power) from
 96W in Nehalem to 205W in Cascadelake. Despite these efforts the performance levels off lately compared to
 the single core era where performance was mainly driven by huge frequency increases. 
 The memory bandwidth was also significantly increased over the years by adding more memory channels, but also by increasing the memory clock. With standard DRAM technology you
