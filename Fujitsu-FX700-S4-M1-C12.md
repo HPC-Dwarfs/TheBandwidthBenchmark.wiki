@@ -18,7 +18,7 @@
 +----------+----------------------------------------------+
 ```
 
-Optimizing flags: ```-Ofast -ffreestanding -std=c99 -fopenmp```
+Optimizing flags: ```-msve-vector-bits=512 -march=armv8.2-a+sve -Ofast -ffreestanding -std=c99 -fopenmp```
 
 Please note that on this test system only gcc was available.
 This compiler cannot yet make use of the SVE instructions as well as cacheline zero.
