@@ -2,9 +2,9 @@
 
 * **Processor:** Fujitsu A64FX FX700
 * **Base frequency:** 1.8 GHz
-* **Number of sockets:** 4
-* **Number of memory domains per socket:** 1
-* **Number of cores per socket:** 12
+* **Number of sockets:** 1
+* **Number of memory domains per socket:** 4
+* **Number of cores per socket:** 48
 * **Number of HWThreads per core:** 1
 * **[MachineState](https://github.com/RRZE-HPC/MachineState) output:**  NA
 
@@ -18,7 +18,7 @@
 +----------+----------------------------------------------+
 ```
 
-Optimizing flags: ```-Ofast -ffreestanding -std=c99 -fopenmp```
+Optimizing flags: ```-msve-vector-bits=512 -march=armv8.2-a+sve -Ofast -ffreestanding -std=c99 -fopenmp```
 
 Please note that on this test system only gcc was available.
 This compiler cannot yet make use of the SVE instructions as well as cacheline zero.
@@ -32,7 +32,7 @@ Summary results:
 +------------------------------------------------+
 | Single core   |  55.59 (Daxpy)                 |
 | Memory domain |  207.84 (Update with 12 cores) |
-| Socket        |  207.84 (Update with 12 cores) |
+| Socket        |  833.48 (Update with 12 cores) |
 | Node          |  833.48 (Update with 12 cores) |
 +------------------------------------------------+
 ```

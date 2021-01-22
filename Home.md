@@ -31,4 +31,4 @@ Intel processors:
 * [[CascadeLake SNC 2S 2M 20C|Intel-CascadeLake-S2-M2-C20]] (2019)
 
 ARM processors:
-* [[Fujitsu FX700 4S 1M 12C|Fujitsu-FX700-S4-M1-C12]] (2020)
+* [[Fujitsu FX700 4S 1M 12C|Fujitsu-FX700-S1-M4-C48]] (2020)
