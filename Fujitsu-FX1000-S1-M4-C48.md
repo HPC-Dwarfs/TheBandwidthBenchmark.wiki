@@ -1,7 +1,7 @@
 # System
 
 * **Processor:** Fujitsu A64FX FX1000
-* **Base frequency:** ??
+* **Base frequency:** 2.2 GHz
 * **Number of sockets:** 1
 * **Number of memory domains per socket:** 4
 * **Number of cores per socket:** 48
