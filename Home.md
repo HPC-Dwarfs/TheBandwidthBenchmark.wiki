@@ -32,3 +32,4 @@ Intel processors:
 
 ARM processors:
 * [[Fujitsu FX700 4S 1M 12C|Fujitsu-FX700-S1-M4-C48]] (2020)
+* [[Fujitsu FX1000 1S 4M 12C|Fujitsu-FX1000-S1-M4-C48]] (2020)
