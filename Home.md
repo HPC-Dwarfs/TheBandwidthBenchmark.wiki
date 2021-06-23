@@ -29,6 +29,7 @@ Intel processors:
 * [[SkyLake SNC 2S 2M 20C|Intel-SkyLake-S2-M2-C20]] (2017)
 * [[CascadeLake 2S 1M 20C|Intel-CascadeLake-S2-M1-C20]] (2019)
 * [[CascadeLake SNC 2S 2M 20C|Intel-CascadeLake-S2-M2-C20]] (2019)
+* [[Icelake 2S 1M 36C|ICX_8360Y-S2-M1-C36]] (2021)
 
 ARM processors:
 * [[Fujitsu FX700 1S 4M 48C|Fujitsu-FX700-S1-M4-C48]] (2020)
