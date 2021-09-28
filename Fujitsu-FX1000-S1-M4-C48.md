@@ -20,6 +20,8 @@
 
 Optimizing flags: ```-Kfast -Kocl -Koptmsg=2 -Nlst=t -Kzfill -Kprefetch_line=6 -Kopenmp```
 
+Please note that runs were performed with huge pages (2MB).
+
 # Results
 
 All results are in ```GB/s```.
