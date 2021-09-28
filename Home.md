@@ -1,6 +1,6 @@
 # Result dungeon
 
-The following results are created to the best of our knowledge. The results are created using [[this script|https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/util/benchmarkSystem.pl]] and afterwards reviewed for correctness. In [[this article|Memory-Wall]] we share our take on the memory wall.
+The following results are created to the best of our knowledge. The results are created using [[this script|https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/util/benchmarkSystem.pl]] and afterwards reviewed for correctness. [[Here|Benchmarking-Manual]] is documentation how to use this script. In [[this article|Memory-Wall]] we share our take on the memory wall.
 
 The results do not only depend on the architecture, but among other things also on the toolchain, the test case, the number of cores used (if applicable) as well as system and frequency settings. The following bar graphs show the best result for single core and single socket. For details have a look on the specific processor result pages below.
 
