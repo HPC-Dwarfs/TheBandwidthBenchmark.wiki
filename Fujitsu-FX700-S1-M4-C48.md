@@ -26,12 +26,12 @@ All results are in ```GB/s```.
 
 Summary results:
 ```
-+---------------------------------+
-| Single core   |  	75.86 (SDaxpy)   |
++----------------------------------------------------+
+| Single core   |  	75.86 (SDaxpy)               |
 | Memory domain |  	208.18 (Update with 8 cores) |
-| Socket        |  	851.90 (Sum with 8 cores) |
-| Node          |  	851.90 (Sum with 8 cores)   |
-+---------------------------------+
+| Socket        |  	851.90 (Sum with 8 cores)    |
+| Node          |  	851.90 (Sum with 8 cores)    |
++----------------------------------------------------+
 ```
 
 Results for scaling within a memory domain:
