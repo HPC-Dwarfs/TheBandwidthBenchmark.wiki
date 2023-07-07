@@ -11,11 +11,11 @@
 # Tool chain
 
 ```
-+----------+-----------+
-| Compiler | icc (ICC) |
-|----------|-----------|
-| Version  |  icc (ICC) 2021.6.0 20220226  |
-+----------+-----------+
++----------+-------------------+
+| Compiler | icc (ICC)         |
+|----------|-------------------|
+| Version  | 2021.6.0 20220226 |
++----------+-------------------+
 ```
 
 Optimizing flags: ```-fast -xHost -qopt-streaming-stores=always -qopt-zmm-usage=high -std=c99 -ffreestanding -qopenmp```
@@ -26,12 +26,12 @@ All results are in ```GB/s```.
 
 Summary results:
 ```
-+---------------------------------+
-| Single core   |  	32.54 (Init)   |
-| Memory domain |  	68.30 (Sum with 8 cores) |
-| Socket        |  	270.97 (Sum with 9 cores) |
-| Node          |  	597.93 (Update with 13 cores)   |
-+---------------------------------+
++-----------------------------------------------+
+| Single core   | 32.54 (Init)                  |
+| Memory domain | 68.30 (Sum with 8 cores)      |
+| Socket        | 270.97 (Sum with 9 cores)     |
+| Node          | 597.93 (Update with 13 cores) |
++-----------------------------------------------+
 ```
 
 Results for scaling within a memory domain:
