@@ -17,6 +17,7 @@ AMD processors:
 * [[Rome NPS1 2S 64C|AMD-Rome-S2-M1-C64]] (2019)
 * [[Rome NPS2 2S 64C|AMD-Rome-S2-M2-C64]] (2019)
 * [[Rome NPS4 2S 64C|AMD-Rome-S2-M4-C64]] (2019)
+* [[Genoa NPS4 2S 92C|AMD-Genoa-S2-M4-C96]] (2022)
 
 Intel processors:
 * [[SandyBridge 2S 1M 8C|Intel-SandyBridge-S2-M1-C8]] (2012)
