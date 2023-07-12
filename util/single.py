@@ -18,9 +18,9 @@ x=[9.54,
         36.35,
         36.46,
         37.19,
-        37.64,
         37.90,
         38.65,
+        48.89,
         75.86,
         92.72]
 
@@ -42,9 +42,9 @@ y=["AMD Interlagos(C16/M2)",
         "AMD Rome(C32/M4)",
         "AMD Rome(C64/M2)",
         "AMD Rome(C32/M1)",
-        "AMD Genoa(C92/M4)",
         "AMD Rome(C32/M2)",
         "AMD Naples(C24/M4)",
+        "AMD Genoa(C92/M4)",
         "Fujitsu FX700(C48/M4)",
         "Fujitsu FX1000(C48/M4)"]
 
