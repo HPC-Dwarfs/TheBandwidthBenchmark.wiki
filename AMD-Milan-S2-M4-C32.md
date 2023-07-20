@@ -6,7 +6,7 @@
 * **Number of memory domains per socket:** 4
 * **Number of cores per socket:** 32
 * **Number of HWThreads per core:** 1
-* **[MachineState](https://github.com/RRZE-HPC/MachineState) output:**  [json](/TheBandwidthBenchmark/wiki/mstate/AMD-Milan-S2-M4-C32.json)
+* **[MachineState](https://github.com/RRZE-HPC/MachineState) output:**  [json](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/AMD-Milan-S2-M4-C32.json)
 
 # Tool chain
 
