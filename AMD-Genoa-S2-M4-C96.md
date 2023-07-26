@@ -6,7 +6,7 @@
 * **Number of memory domains per socket:** 4
 * **Number of cores per socket:** 96
 * **Number of HWThreads per core:** 2
-* **[MachineState](https://github.com/RRZE-HPC/MachineState) output:**  [html](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/AMD-Genoa-S2-M4-C96.html) [json](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/AMD-Genoa-S2-M4-C96.json)
+* **[MachineState](https://github.com/RRZE-HPC/MachineState) output:**  [\[html\]](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/RRZE-HPC/TheBandwidthBenchmark/mstate/AMD-Genoa-S2-M4-C96.html) [\[json\]](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/AMD-Genoa-S2-M4-C96.json)
 
 # Tool chain
 
