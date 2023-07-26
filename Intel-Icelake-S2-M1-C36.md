@@ -7,6 +7,7 @@
 * **Number of cores per socket:** 36
 * **Number of HWThreads per core:** 2
 * **[MachineState](https://github.com/RRZE-HPC/MachineState) output:**  [json](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/intel_platinum_8360Y.json)
+* **Memory Info:** 16x 16GB DDR4 3200MHz with ECC
 
 # Tool chain
 
