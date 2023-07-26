@@ -7,6 +7,7 @@
 * **Number of cores per socket:** 52
 * **Number of HWThreads per core:** 1
 * **[MachineState](https://github.com/RRZE-HPC/MachineState) output:**  NA
+* **Memory Info:** 16x 64GB DDR5 4800MHz with ECC, Dual-Rank
 
 # Tool chain
 
