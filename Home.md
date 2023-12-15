@@ -37,3 +37,4 @@ Intel processors:
 ARM processors:
 * [[Fujitsu FX700 1S 4M 48C|Fujitsu-FX700-S1-M4-C48]] (2020)
 * [[Fujitsu FX1000 1S 4M 48C|Fujitsu-FX1000-S1-M4-C48]] (2020)
+* [[Nvidia Grace|NVIDIA-Grace-S1-M1-C72]] (2023)

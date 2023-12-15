@@ -1,0 +1,2875 @@
+{
+    "BiosInfo": {
+        "BiosDate": "10/05/2023",
+        "BiosVendor": "American Megatrends International, LLC.",
+        "BiosVersion": "3A06",
+        "ProductName": "QuantaGrid S74G-2U 1S7GZ9Z0000",
+        "SystemVendor": "Quanta Cloud Technology Inc.",
+        "_meta": "BiosInfo(anonymous=True)"
+    },
+    "CacheTopology": {
+        "L1D": {
+            "CpuList": [
+                [
+                    0
+                ],
+                [
+                    1
+                ],
+                [
+                    2
+                ],
+                [
+                    3
+                ],
+                [
+                    4
+                ],
+                [
+                    5
+                ],
+                [
+                    6
+                ],
+                [
+                    7
+                ],
+                [
+                    8
+                ],
+                [
+                    9
+                ],
+                [
+                    10
+                ],
+                [
+                    11
+                ],
+                [
+                    12
+                ],
+                [
+                    13
+                ],
+                [
+                    14
+                ],
+                [
+                    15
+                ],
+                [
+                    16
+                ],
+                [
+                    17
+                ],
+                [
+                    18
+                ],
+                [
+                    19
+                ],
+                [
+                    20
+                ],
+                [
+                    21
+                ],
+                [
+                    22
+                ],
+                [
+                    23
+                ],
+                [
+                    24
+                ],
+                [
+                    25
+                ],
+                [
+                    26
+                ],
+                [
+                    27
+                ],
+                [
+                    28
+                ],
+                [
+                    29
+                ],
+                [
+                    30
+                ],
+                [
+                    31
+                ],
+                [
+                    32
+                ],
+                [
+                    33
+                ],
+                [
+                    34
+                ],
+                [
+                    35
+                ],
+                [
+                    36
+                ],
+                [
+                    37
+                ],
+                [
+                    38
+                ],
+                [
+                    39
+                ],
+                [
+                    40
+                ],
+                [
+                    41
+                ],
+                [
+                    42
+                ],
+                [
+                    43
+                ],
+                [
+                    44
+                ],
+                [
+                    45
+                ],
+                [
+                    46
+                ],
+                [
+                    47
+                ],
+                [
+                    48
+                ],
+                [
+                    49
+                ],
+                [
+                    50
+                ],
+                [
+                    51
+                ],
+                [
+                    52
+                ],
+                [
+                    53
+                ],
+                [
+                    54
+                ],
+                [
+                    55
+                ],
+                [
+                    56
+                ],
+                [
+                    57
+                ],
+                [
+                    58
+                ],
+                [
+                    59
+                ],
+                [
+                    60
+                ],
+                [
+                    61
+                ],
+                [
+                    62
+                ],
+                [
+                    63
+                ],
+                [
+                    64
+                ],
+                [
+                    65
+                ],
+                [
+                    66
+                ],
+                [
+                    67
+                ],
+                [
+                    68
+                ],
+                [
+                    69
+                ],
+                [
+                    70
+                ],
+                [
+                    71
+                ]
+            ],
+            "Level": 1,
+            "Size": 65536,
+            "Type": "Data",
+            "_meta": "CacheTopologyClass(ident=0, anonymous=True)"
+        },
+        "L1I": {
+            "CpuList": [
+                [
+                    0
+                ],
+                [
+                    1
+                ],
+                [
+                    2
+                ],
+                [
+                    3
+                ],
+                [
+                    4
+                ],
+                [
+                    5
+                ],
+                [
+                    6
+                ],
+                [
+                    7
+                ],
+                [
+                    8
+                ],
+                [
+                    9
+                ],
+                [
+                    10
+                ],
+                [
+                    11
+                ],
+                [
+                    12
+                ],
+                [
+                    13
+                ],
+                [
+                    14
+                ],
+                [
+                    15
+                ],
+                [
+                    16
+                ],
+                [
+                    17
+                ],
+                [
+                    18
+                ],
+                [
+                    19
+                ],
+                [
+                    20
+                ],
+                [
+                    21
+                ],
+                [
+                    22
+                ],
+                [
+                    23
+                ],
+                [
+                    24
+                ],
+                [
+                    25
+                ],
+                [
+                    26
+                ],
+                [
+                    27
+                ],
+                [
+                    28
+                ],
+                [
+                    29
+                ],
+                [
+                    30
+                ],
+                [
+                    31
+                ],
+                [
+                    32
+                ],
+                [
+                    33
+                ],
+                [
+                    34
+                ],
+                [
+                    35
+                ],
+                [
+                    36
+                ],
+                [
+                    37
+                ],
+                [
+                    38
+                ],
+                [
+                    39
+                ],
+                [
+                    40
+                ],
+                [
+                    41
+                ],
+                [
+                    42
+                ],
+                [
+                    43
+                ],
+                [
+                    44
+                ],
+                [
+                    45
+                ],
+                [
+                    46
+                ],
+                [
+                    47
+                ],
+                [
+                    48
+                ],
+                [
+                    49
+                ],
+                [
+                    50
+                ],
+                [
+                    51
+                ],
+                [
+                    52
+                ],
+                [
+                    53
+                ],
+                [
+                    54
+                ],
+                [
+                    55
+                ],
+                [
+                    56
+                ],
+                [
+                    57
+                ],
+                [
+                    58
+                ],
+                [
+                    59
+                ],
+                [
+                    60
+                ],
+                [
+                    61
+                ],
+                [
+                    62
+                ],
+                [
+                    63
+                ],
+                [
+                    64
+                ],
+                [
+                    65
+                ],
+                [
+                    66
+                ],
+                [
+                    67
+                ],
+                [
+                    68
+                ],
+                [
+                    69
+                ],
+                [
+                    70
+                ],
+                [
+                    71
+                ]
+            ],
+            "Level": 1,
+            "Size": 65536,
+            "Type": "Instruction",
+            "_meta": "CacheTopologyClass(ident=1, anonymous=True)"
+        },
+        "L2": {
+            "CpuList": [
+                [
+                    0
+                ],
+                [
+                    1
+                ],
+                [
+                    2
+                ],
+                [
+                    3
+                ],
+                [
+                    4
+                ],
+                [
+                    5
+                ],
+                [
+                    6
+                ],
+                [
+                    7
+                ],
+                [
+                    8
+                ],
+                [
+                    9
+                ],
+                [
+                    10
+                ],
+                [
+                    11
+                ],
+                [
+                    12
+                ],
+                [
+                    13
+                ],
+                [
+                    14
+                ],
+                [
+                    15
+                ],
+                [
+                    16
+                ],
+                [
+                    17
+                ],
+                [
+                    18
+                ],
+                [
+                    19
+                ],
+                [
+                    20
+                ],
+                [
+                    21
+                ],
+                [
+                    22
+                ],
+                [
+                    23
+                ],
+                [
+                    24
+                ],
+                [
+                    25
+                ],
+                [
+                    26
+                ],
+                [
+                    27
+                ],
+                [
+                    28
+                ],
+                [
+                    29
+                ],
+                [
+                    30
+                ],
+                [
+                    31
+                ],
+                [
+                    32
+                ],
+                [
+                    33
+                ],
+                [
+                    34
+                ],
+                [
+                    35
+                ],
+                [
+                    36
+                ],
+                [
+                    37
+                ],
+                [
+                    38
+                ],
+                [
+                    39
+                ],
+                [
+                    40
+                ],
+                [
+                    41
+                ],
+                [
+                    42
+                ],
+                [
+                    43
+                ],
+                [
+                    44
+                ],
+                [
+                    45
+                ],
+                [
+                    46
+                ],
+                [
+                    47
+                ],
+                [
+                    48
+                ],
+                [
+                    49
+                ],
+                [
+                    50
+                ],
+                [
+                    51
+                ],
+                [
+                    52
+                ],
+                [
+                    53
+                ],
+                [
+                    54
+                ],
+                [
+                    55
+                ],
+                [
+                    56
+                ],
+                [
+                    57
+                ],
+                [
+                    58
+                ],
+                [
+                    59
+                ],
+                [
+                    60
+                ],
+                [
+                    61
+                ],
+                [
+                    62
+                ],
+                [
+                    63
+                ],
+                [
+                    64
+                ],
+                [
+                    65
+                ],
+                [
+                    66
+                ],
+                [
+                    67
+                ],
+                [
+                    68
+                ],
+                [
+                    69
+                ],
+                [
+                    70
+                ],
+                [
+                    71
+                ]
+            ],
+            "Level": 2,
+            "Size": 1048576,
+            "Type": "Unified",
+            "_meta": "CacheTopologyClass(ident=2, anonymous=True)"
+        },
+        "L3": {
+            "CpuList": [
+                [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20,
+                    21,
+                    22,
+                    23,
+                    24,
+                    25,
+                    26,
+                    27,
+                    28,
+                    29,
+                    30,
+                    31,
+                    32,
+                    33,
+                    34,
+                    35,
+                    36,
+                    37,
+                    38,
+                    39,
+                    40,
+                    41,
+                    42,
+                    43,
+                    44,
+                    45,
+                    46,
+                    47,
+                    48,
+                    49,
+                    50,
+                    51,
+                    52,
+                    53,
+                    54,
+                    55,
+                    56,
+                    57,
+                    58,
+                    59,
+                    60,
+                    61,
+                    62,
+                    63,
+                    64,
+                    65,
+                    66,
+                    67,
+                    68,
+                    69,
+                    70,
+                    71
+                ]
+            ],
+            "Level": 3,
+            "Size": 119537664,
+            "Type": "Unified",
+            "_meta": "CacheTopologyClass(ident=3, anonymous=True)"
+        },
+        "_meta": "CacheTopology(anonymous=True)"
+    },
+    "Cgroups": {
+        "CPUs": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71
+        ],
+        "Mems": [
+            0,
+            1
+        ],
+        "_meta": "CgroupInfo(anonymous=True)"
+    },
+    "ClocksourceInfo": {
+        "Clocksource0": {
+            "Current": "arch_sys_counter",
+            "_meta": "ClocksourceInfoClass(ident=0, anonymous=True)"
+        },
+        "_meta": "ClocksourceInfo(anonymous=True)"
+    },
+    "CompilerInfo": {
+        "Accelerator": {
+            "_meta": "AcceleratorCompilerInfo(anonymous=True)",
+            "nvcc": {
+                "Path": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/cuda-12.2.1-nzuokvhlzt4umkzq54v2any24qlrjrzi/bin/nvcc",
+                "Version": "12.2.128",
+                "_meta": "CompilerInfoClass(executable='nvcc', anonymous=True)"
+            }
+        },
+        "C": {
+            "_meta": "CCompilerInfo(anonymous=True)",
+            "armclang": {
+                "Path": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/arm-linux-compiler-23.10_Ubuntu-22.04/llvm-bin/armclang",
+                "Version": "0.21.0",
+                "_meta": "CompilerInfoClass(executable='armclang', anonymous=True)"
+            },
+            "clang": {
+                "Path": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/arm-linux-compiler-23.10_Ubuntu-22.04/llvm-bin/clang",
+                "Version": "0.21.0",
+                "_meta": "CompilerInfoClass(executable='clang', anonymous=True)"
+            },
+            "gcc": {
+                "Path": "/apps/gcc-12.2.0_Ubuntu-20.04/bin/gcc",
+                "Version": "12.2.0",
+                "_meta": "CompilerInfoClass(executable='gcc', anonymous=True)"
+            }
+        },
+        "C++": {
+            "_meta": "CPlusCompilerInfo(anonymous=True)",
+            "armclang++": {
+                "Path": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/arm-linux-compiler-23.10_Ubuntu-22.04/llvm-bin/armclang++",
+                "Version": "0.21.0",
+                "_meta": "CompilerInfoClass(executable='armclang++', anonymous=True)"
+            },
+            "clang++": {
+                "Path": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/arm-linux-compiler-23.10_Ubuntu-22.04/llvm-bin/clang++",
+                "Version": "0.21.0",
+                "_meta": "CompilerInfoClass(executable='clang++', anonymous=True)"
+            },
+            "g++": {
+                "Path": "/apps/gcc-12.2.0_Ubuntu-20.04/bin/g++",
+                "Version": "12.2.0",
+                "_meta": "CompilerInfoClass(executable='g++', anonymous=True)"
+            }
+        },
+        "Fortran": {
+            "_meta": "FortranCompilerInfo(anonymous=True)",
+            "armflang": {
+                "Path": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/arm-linux-compiler-23.10_Ubuntu-22.04/llvm-bin/armflang",
+                "Version": "0.21.0",
+                "_meta": "CompilerInfoClass(executable='armflang', anonymous=True)"
+            },
+            "flang": {
+                "Path": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/arm-linux-compiler-23.10_Ubuntu-22.04/llvm-bin/flang",
+                "Version": "0.21.0",
+                "_meta": "CompilerInfoClass(executable='flang', anonymous=True)"
+            },
+            "gfortran": {
+                "Path": "/apps/gcc-12.2.0_Ubuntu-20.04/bin/gfortran",
+                "Version": "12.2.0",
+                "_meta": "CompilerInfoClass(executable='gfortran', anonymous=True)"
+            }
+        },
+        "_meta": "CompilerInfo(anonymous=True)"
+    },
+    "CoretempInfo": {
+        "_meta": "CoretempInfo(anonymous=True)"
+    },
+    "CpuAffinity": {
+        "Affinity": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71
+        ],
+        "_meta": "CpuAffinity(anonymous=True)"
+    },
+    "CpuFrequency": {
+        "Cpu0": {
+            "Governor": "performance",
+            "MaxFreq": 3357000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=0, anonymous=True)"
+        },
+        "Cpu1": {
+            "Governor": "performance",
+            "MaxFreq": 3366000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=1, anonymous=True)"
+        },
+        "Cpu10": {
+            "Governor": "performance",
+            "MaxFreq": 3375000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=10, anonymous=True)"
+        },
+        "Cpu11": {
+            "Governor": "performance",
+            "MaxFreq": 3348000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=11, anonymous=True)"
+        },
+        "Cpu12": {
+            "Governor": "performance",
+            "MaxFreq": 3357000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=12, anonymous=True)"
+        },
+        "Cpu13": {
+            "Governor": "performance",
+            "MaxFreq": 3375000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=13, anonymous=True)"
+        },
+        "Cpu14": {
+            "Governor": "performance",
+            "MaxFreq": 3384000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=14, anonymous=True)"
+        },
+        "Cpu15": {
+            "Governor": "performance",
+            "MaxFreq": 3393000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=15, anonymous=True)"
+        },
+        "Cpu16": {
+            "Governor": "performance",
+            "MaxFreq": 3393000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=16, anonymous=True)"
+        },
+        "Cpu17": {
+            "Governor": "performance",
+            "MaxFreq": 3411000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=17, anonymous=True)"
+        },
+        "Cpu18": {
+            "Governor": "performance",
+            "MaxFreq": 3420000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=18, anonymous=True)"
+        },
+        "Cpu19": {
+            "Governor": "performance",
+            "MaxFreq": 3384000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=19, anonymous=True)"
+        },
+        "Cpu2": {
+            "Governor": "performance",
+            "MaxFreq": 3375000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=2, anonymous=True)"
+        },
+        "Cpu20": {
+            "Governor": "performance",
+            "MaxFreq": 3375000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=20, anonymous=True)"
+        },
+        "Cpu21": {
+            "Governor": "performance",
+            "MaxFreq": 3357000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=21, anonymous=True)"
+        },
+        "Cpu22": {
+            "Governor": "performance",
+            "MaxFreq": 3366000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=22, anonymous=True)"
+        },
+        "Cpu23": {
+            "Governor": "performance",
+            "MaxFreq": 3357000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=23, anonymous=True)"
+        },
+        "Cpu24": {
+            "Governor": "performance",
+            "MaxFreq": 3384000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=24, anonymous=True)"
+        },
+        "Cpu25": {
+            "Governor": "performance",
+            "MaxFreq": 3366000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=25, anonymous=True)"
+        },
+        "Cpu26": {
+            "Governor": "performance",
+            "MaxFreq": 3384000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=26, anonymous=True)"
+        },
+        "Cpu27": {
+            "Governor": "performance",
+            "MaxFreq": 3393000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=27, anonymous=True)"
+        },
+        "Cpu28": {
+            "Governor": "performance",
+            "MaxFreq": 3384000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=28, anonymous=True)"
+        },
+        "Cpu29": {
+            "Governor": "performance",
+            "MaxFreq": 3384000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=29, anonymous=True)"
+        },
+        "Cpu3": {
+            "Governor": "performance",
+            "MaxFreq": 3393000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=3, anonymous=True)"
+        },
+        "Cpu30": {
+            "Governor": "performance",
+            "MaxFreq": 3402000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=30, anonymous=True)"
+        },
+        "Cpu31": {
+            "Governor": "performance",
+            "MaxFreq": 3393000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=31, anonymous=True)"
+        },
+        "Cpu32": {
+            "Governor": "performance",
+            "MaxFreq": 3411000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=32, anonymous=True)"
+        },
+        "Cpu33": {
+            "Governor": "performance",
+            "MaxFreq": 3420000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=33, anonymous=True)"
+        },
+        "Cpu34": {
+            "Governor": "performance",
+            "MaxFreq": 3366000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=34, anonymous=True)"
+        },
+        "Cpu35": {
+            "Governor": "performance",
+            "MaxFreq": 3375000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=35, anonymous=True)"
+        },
+        "Cpu36": {
+            "Governor": "performance",
+            "MaxFreq": 3366000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=36, anonymous=True)"
+        },
+        "Cpu37": {
+            "Governor": "performance",
+            "MaxFreq": 3393000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=37, anonymous=True)"
+        },
+        "Cpu38": {
+            "Governor": "performance",
+            "MaxFreq": 3384000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=38, anonymous=True)"
+        },
+        "Cpu39": {
+            "Governor": "performance",
+            "MaxFreq": 3393000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=39, anonymous=True)"
+        },
+        "Cpu4": {
+            "Governor": "performance",
+            "MaxFreq": 3375000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=4, anonymous=True)"
+        },
+        "Cpu40": {
+            "Governor": "performance",
+            "MaxFreq": 3393000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=40, anonymous=True)"
+        },
+        "Cpu41": {
+            "Governor": "performance",
+            "MaxFreq": 3393000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=41, anonymous=True)"
+        },
+        "Cpu42": {
+            "Governor": "performance",
+            "MaxFreq": 3393000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=42, anonymous=True)"
+        },
+        "Cpu43": {
+            "Governor": "performance",
+            "MaxFreq": 3411000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=43, anonymous=True)"
+        },
+        "Cpu44": {
+            "Governor": "performance",
+            "MaxFreq": 3402000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=44, anonymous=True)"
+        },
+        "Cpu45": {
+            "Governor": "performance",
+            "MaxFreq": 3411000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=45, anonymous=True)"
+        },
+        "Cpu46": {
+            "Governor": "performance",
+            "MaxFreq": 3429000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=46, anonymous=True)"
+        },
+        "Cpu47": {
+            "Governor": "performance",
+            "MaxFreq": 3429000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=47, anonymous=True)"
+        },
+        "Cpu48": {
+            "Governor": "performance",
+            "MaxFreq": 3366000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=48, anonymous=True)"
+        },
+        "Cpu49": {
+            "Governor": "performance",
+            "MaxFreq": 3366000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=49, anonymous=True)"
+        },
+        "Cpu5": {
+            "Governor": "performance",
+            "MaxFreq": 3393000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=5, anonymous=True)"
+        },
+        "Cpu50": {
+            "Governor": "performance",
+            "MaxFreq": 3357000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=50, anonymous=True)"
+        },
+        "Cpu51": {
+            "Governor": "performance",
+            "MaxFreq": 3375000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=51, anonymous=True)"
+        },
+        "Cpu52": {
+            "Governor": "performance",
+            "MaxFreq": 3393000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=52, anonymous=True)"
+        },
+        "Cpu53": {
+            "Governor": "performance",
+            "MaxFreq": 3402000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=53, anonymous=True)"
+        },
+        "Cpu54": {
+            "Governor": "performance",
+            "MaxFreq": 3402000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=54, anonymous=True)"
+        },
+        "Cpu55": {
+            "Governor": "performance",
+            "MaxFreq": 3393000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=55, anonymous=True)"
+        },
+        "Cpu56": {
+            "Governor": "performance",
+            "MaxFreq": 3411000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=56, anonymous=True)"
+        },
+        "Cpu57": {
+            "Governor": "performance",
+            "MaxFreq": 3420000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=57, anonymous=True)"
+        },
+        "Cpu58": {
+            "Governor": "performance",
+            "MaxFreq": 3420000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=58, anonymous=True)"
+        },
+        "Cpu59": {
+            "Governor": "performance",
+            "MaxFreq": 3429000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=59, anonymous=True)"
+        },
+        "Cpu6": {
+            "Governor": "performance",
+            "MaxFreq": 3375000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=6, anonymous=True)"
+        },
+        "Cpu60": {
+            "Governor": "performance",
+            "MaxFreq": 3357000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=60, anonymous=True)"
+        },
+        "Cpu61": {
+            "Governor": "performance",
+            "MaxFreq": 3384000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=61, anonymous=True)"
+        },
+        "Cpu62": {
+            "Governor": "performance",
+            "MaxFreq": 3375000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=62, anonymous=True)"
+        },
+        "Cpu63": {
+            "Governor": "performance",
+            "MaxFreq": 3393000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=63, anonymous=True)"
+        },
+        "Cpu64": {
+            "Governor": "performance",
+            "MaxFreq": 3375000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=64, anonymous=True)"
+        },
+        "Cpu65": {
+            "Governor": "performance",
+            "MaxFreq": 3411000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=65, anonymous=True)"
+        },
+        "Cpu66": {
+            "Governor": "performance",
+            "MaxFreq": 3402000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=66, anonymous=True)"
+        },
+        "Cpu67": {
+            "Governor": "performance",
+            "MaxFreq": 3411000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=67, anonymous=True)"
+        },
+        "Cpu68": {
+            "Governor": "performance",
+            "MaxFreq": 3420000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=68, anonymous=True)"
+        },
+        "Cpu69": {
+            "Governor": "performance",
+            "MaxFreq": 3429000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=69, anonymous=True)"
+        },
+        "Cpu7": {
+            "Governor": "performance",
+            "MaxFreq": 3402000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=7, anonymous=True)"
+        },
+        "Cpu70": {
+            "Governor": "performance",
+            "MaxFreq": 3411000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=70, anonymous=True)"
+        },
+        "Cpu71": {
+            "Governor": "performance",
+            "MaxFreq": 3438000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=71, anonymous=True)"
+        },
+        "Cpu8": {
+            "Governor": "performance",
+            "MaxFreq": 3393000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=8, anonymous=True)"
+        },
+        "Cpu9": {
+            "Governor": "performance",
+            "MaxFreq": 3348000000,
+            "MinFreq": 81000000,
+            "_meta": "CpuFrequencyClass(ident=9, anonymous=True)"
+        },
+        "Driver": "cppc_cpufreq",
+        "_meta": "CpuFrequency(anonymous=True)"
+    },
+    "CpuInfo": {
+        "Family": 8,
+        "MachineType": "aarch64",
+        "Model": 0,
+        "SMT": false,
+        "Stepping": 0,
+        "Variant": 3407,
+        "Vendor": "0x41",
+        "_meta": "CpuInfo(anonymous=True)"
+    },
+    "CpuTopology": {
+        "Cpu0": {
+            "CoreId": 2,
+            "DieId": 36,
+            "HWThread": 0,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=0, anonymous=True)"
+        },
+        "Cpu1": {
+            "CoreId": 4,
+            "DieId": 36,
+            "HWThread": 1,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=1, anonymous=True)"
+        },
+        "Cpu10": {
+            "CoreId": 16,
+            "DieId": 36,
+            "HWThread": 10,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=10, anonymous=True)"
+        },
+        "Cpu11": {
+            "CoreId": 17,
+            "DieId": 36,
+            "HWThread": 11,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=11, anonymous=True)"
+        },
+        "Cpu12": {
+            "CoreId": 18,
+            "DieId": 36,
+            "HWThread": 12,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=12, anonymous=True)"
+        },
+        "Cpu13": {
+            "CoreId": 19,
+            "DieId": 36,
+            "HWThread": 13,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=13, anonymous=True)"
+        },
+        "Cpu14": {
+            "CoreId": 20,
+            "DieId": 36,
+            "HWThread": 14,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=14, anonymous=True)"
+        },
+        "Cpu15": {
+            "CoreId": 21,
+            "DieId": 36,
+            "HWThread": 15,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=15, anonymous=True)"
+        },
+        "Cpu16": {
+            "CoreId": 22,
+            "DieId": 36,
+            "HWThread": 16,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=16, anonymous=True)"
+        },
+        "Cpu17": {
+            "CoreId": 23,
+            "DieId": 36,
+            "HWThread": 17,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=17, anonymous=True)"
+        },
+        "Cpu18": {
+            "CoreId": 24,
+            "DieId": 36,
+            "HWThread": 18,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=18, anonymous=True)"
+        },
+        "Cpu19": {
+            "CoreId": 26,
+            "DieId": 36,
+            "HWThread": 19,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=19, anonymous=True)"
+        },
+        "Cpu2": {
+            "CoreId": 5,
+            "DieId": 36,
+            "HWThread": 2,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=2, anonymous=True)"
+        },
+        "Cpu20": {
+            "CoreId": 28,
+            "DieId": 36,
+            "HWThread": 20,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=20, anonymous=True)"
+        },
+        "Cpu21": {
+            "CoreId": 29,
+            "DieId": 36,
+            "HWThread": 21,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=21, anonymous=True)"
+        },
+        "Cpu22": {
+            "CoreId": 30,
+            "DieId": 36,
+            "HWThread": 22,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=22, anonymous=True)"
+        },
+        "Cpu23": {
+            "CoreId": 31,
+            "DieId": 36,
+            "HWThread": 23,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=23, anonymous=True)"
+        },
+        "Cpu24": {
+            "CoreId": 32,
+            "DieId": 36,
+            "HWThread": 24,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=24, anonymous=True)"
+        },
+        "Cpu25": {
+            "CoreId": 33,
+            "DieId": 36,
+            "HWThread": 25,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=25, anonymous=True)"
+        },
+        "Cpu26": {
+            "CoreId": 34,
+            "DieId": 36,
+            "HWThread": 26,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=26, anonymous=True)"
+        },
+        "Cpu27": {
+            "CoreId": 35,
+            "DieId": 36,
+            "HWThread": 27,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=27, anonymous=True)"
+        },
+        "Cpu28": {
+            "CoreId": 36,
+            "DieId": 36,
+            "HWThread": 28,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=28, anonymous=True)"
+        },
+        "Cpu29": {
+            "CoreId": 37,
+            "DieId": 36,
+            "HWThread": 29,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=29, anonymous=True)"
+        },
+        "Cpu3": {
+            "CoreId": 6,
+            "DieId": 36,
+            "HWThread": 3,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=3, anonymous=True)"
+        },
+        "Cpu30": {
+            "CoreId": 38,
+            "DieId": 36,
+            "HWThread": 30,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=30, anonymous=True)"
+        },
+        "Cpu31": {
+            "CoreId": 39,
+            "DieId": 36,
+            "HWThread": 31,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=31, anonymous=True)"
+        },
+        "Cpu32": {
+            "CoreId": 40,
+            "DieId": 36,
+            "HWThread": 32,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=32, anonymous=True)"
+        },
+        "Cpu33": {
+            "CoreId": 41,
+            "DieId": 36,
+            "HWThread": 33,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=33, anonymous=True)"
+        },
+        "Cpu34": {
+            "CoreId": 42,
+            "DieId": 36,
+            "HWThread": 34,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=34, anonymous=True)"
+        },
+        "Cpu35": {
+            "CoreId": 43,
+            "DieId": 36,
+            "HWThread": 35,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=35, anonymous=True)"
+        },
+        "Cpu36": {
+            "CoreId": 44,
+            "DieId": 36,
+            "HWThread": 36,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=36, anonymous=True)"
+        },
+        "Cpu37": {
+            "CoreId": 45,
+            "DieId": 36,
+            "HWThread": 37,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=37, anonymous=True)"
+        },
+        "Cpu38": {
+            "CoreId": 46,
+            "DieId": 36,
+            "HWThread": 38,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=38, anonymous=True)"
+        },
+        "Cpu39": {
+            "CoreId": 47,
+            "DieId": 36,
+            "HWThread": 39,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=39, anonymous=True)"
+        },
+        "Cpu4": {
+            "CoreId": 7,
+            "DieId": 36,
+            "HWThread": 4,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=4, anonymous=True)"
+        },
+        "Cpu40": {
+            "CoreId": 48,
+            "DieId": 36,
+            "HWThread": 40,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=40, anonymous=True)"
+        },
+        "Cpu41": {
+            "CoreId": 49,
+            "DieId": 36,
+            "HWThread": 41,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=41, anonymous=True)"
+        },
+        "Cpu42": {
+            "CoreId": 50,
+            "DieId": 36,
+            "HWThread": 42,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=42, anonymous=True)"
+        },
+        "Cpu43": {
+            "CoreId": 51,
+            "DieId": 36,
+            "HWThread": 43,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=43, anonymous=True)"
+        },
+        "Cpu44": {
+            "CoreId": 52,
+            "DieId": 36,
+            "HWThread": 44,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=44, anonymous=True)"
+        },
+        "Cpu45": {
+            "CoreId": 53,
+            "DieId": 36,
+            "HWThread": 45,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=45, anonymous=True)"
+        },
+        "Cpu46": {
+            "CoreId": 54,
+            "DieId": 36,
+            "HWThread": 46,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=46, anonymous=True)"
+        },
+        "Cpu47": {
+            "CoreId": 55,
+            "DieId": 36,
+            "HWThread": 47,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=47, anonymous=True)"
+        },
+        "Cpu48": {
+            "CoreId": 56,
+            "DieId": 36,
+            "HWThread": 48,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=48, anonymous=True)"
+        },
+        "Cpu49": {
+            "CoreId": 58,
+            "DieId": 36,
+            "HWThread": 49,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=49, anonymous=True)"
+        },
+        "Cpu5": {
+            "CoreId": 8,
+            "DieId": 36,
+            "HWThread": 5,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=5, anonymous=True)"
+        },
+        "Cpu50": {
+            "CoreId": 59,
+            "DieId": 36,
+            "HWThread": 50,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=50, anonymous=True)"
+        },
+        "Cpu51": {
+            "CoreId": 60,
+            "DieId": 36,
+            "HWThread": 51,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=51, anonymous=True)"
+        },
+        "Cpu52": {
+            "CoreId": 61,
+            "DieId": 36,
+            "HWThread": 52,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=52, anonymous=True)"
+        },
+        "Cpu53": {
+            "CoreId": 62,
+            "DieId": 36,
+            "HWThread": 53,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=53, anonymous=True)"
+        },
+        "Cpu54": {
+            "CoreId": 63,
+            "DieId": 36,
+            "HWThread": 54,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=54, anonymous=True)"
+        },
+        "Cpu55": {
+            "CoreId": 64,
+            "DieId": 36,
+            "HWThread": 55,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=55, anonymous=True)"
+        },
+        "Cpu56": {
+            "CoreId": 65,
+            "DieId": 36,
+            "HWThread": 56,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=56, anonymous=True)"
+        },
+        "Cpu57": {
+            "CoreId": 66,
+            "DieId": 36,
+            "HWThread": 57,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=57, anonymous=True)"
+        },
+        "Cpu58": {
+            "CoreId": 67,
+            "DieId": 36,
+            "HWThread": 58,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=58, anonymous=True)"
+        },
+        "Cpu59": {
+            "CoreId": 68,
+            "DieId": 36,
+            "HWThread": 59,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=59, anonymous=True)"
+        },
+        "Cpu6": {
+            "CoreId": 9,
+            "DieId": 36,
+            "HWThread": 6,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=6, anonymous=True)"
+        },
+        "Cpu60": {
+            "CoreId": 70,
+            "DieId": 36,
+            "HWThread": 60,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=60, anonymous=True)"
+        },
+        "Cpu61": {
+            "CoreId": 72,
+            "DieId": 36,
+            "HWThread": 61,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=61, anonymous=True)"
+        },
+        "Cpu62": {
+            "CoreId": 73,
+            "DieId": 36,
+            "HWThread": 62,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=62, anonymous=True)"
+        },
+        "Cpu63": {
+            "CoreId": 74,
+            "DieId": 36,
+            "HWThread": 63,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=63, anonymous=True)"
+        },
+        "Cpu64": {
+            "CoreId": 75,
+            "DieId": 36,
+            "HWThread": 64,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=64, anonymous=True)"
+        },
+        "Cpu65": {
+            "CoreId": 76,
+            "DieId": 36,
+            "HWThread": 65,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=65, anonymous=True)"
+        },
+        "Cpu66": {
+            "CoreId": 77,
+            "DieId": 36,
+            "HWThread": 66,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=66, anonymous=True)"
+        },
+        "Cpu67": {
+            "CoreId": 78,
+            "DieId": 36,
+            "HWThread": 67,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=67, anonymous=True)"
+        },
+        "Cpu68": {
+            "CoreId": 79,
+            "DieId": 36,
+            "HWThread": 68,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=68, anonymous=True)"
+        },
+        "Cpu69": {
+            "CoreId": 80,
+            "DieId": 36,
+            "HWThread": 69,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=69, anonymous=True)"
+        },
+        "Cpu7": {
+            "CoreId": 10,
+            "DieId": 36,
+            "HWThread": 7,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=7, anonymous=True)"
+        },
+        "Cpu70": {
+            "CoreId": 81,
+            "DieId": 36,
+            "HWThread": 70,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=70, anonymous=True)"
+        },
+        "Cpu71": {
+            "CoreId": 82,
+            "DieId": 36,
+            "HWThread": 71,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=71, anonymous=True)"
+        },
+        "Cpu8": {
+            "CoreId": 11,
+            "DieId": 36,
+            "HWThread": 8,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=8, anonymous=True)"
+        },
+        "Cpu9": {
+            "CoreId": 14,
+            "DieId": 36,
+            "HWThread": 9,
+            "PackageId": 36,
+            "ThreadId": 0,
+            "_meta": "CpuTopologyClass(ident=9, anonymous=True)"
+        },
+        "NumCores": 72,
+        "NumHWThreads": 72,
+        "NumNUMANodes": 9,
+        "NumSockets": 1,
+        "SMTWidth": 1,
+        "_meta": "CpuTopology(anonymous=True)"
+    },
+    "DmiDecodeFile": {
+        "DmiDecode": "# dmidecode 3.3\nGetting SMBIOS data from sysfs.\nSMBIOS 3.6.0 present.\n# SMBIOS implementations newer than version 3.5.0 are not\n# fully supported by this version of dmidecode.\n\nHandle 0x0000, DMI type 0, 26 bytes\nBIOS Information\n\tVendor: American Megatrends International, LLC.\n\tVersion: 3A06\n\tRelease Date: 10/05/2023\n\tROM Size: 64 MB\n\tCharacteristics:\n\t\tPCI is supported\n\t\tPNP is supported\n\t\tBIOS is upgradeable\n\t\tBIOS shadowing is allowed\n\t\tBoot from CD is supported\n\t\tSelectable boot is supported\n\t\tBIOS ROM is socketed\n\t\tACPI is supported\n\t\tBIOS boot specification is supported\n\t\tTargeted content distribution is supported\n\t\tUEFI is supported\n\tBIOS Revision: 5.31\n\tFirmware Revision: 3.9\n\nHandle 0x0001, DMI type 1, 27 bytes\nSystem Information\n\tManufacturer: Quanta Cloud Technology Inc.\n\tProduct Name: QuantaGrid S74G-2U 1S7GZ9Z0000\n\tVersion: ---\n\t(Line containing Serial number has been censored)\n\t(Line containing UUID has been censored)\n\tWake-up Type: Power Switch\n\tSKU Number: Default string\n\tFamily: Default string\n\nHandle 0x0002, DMI type 2, 15 bytes\nBase Board Information\n\tManufacturer: Quanta Cloud Technology Inc.\n\tProduct Name: S7G MB (CG1)\n\tVersion: 31S7GMB0000\n\t(Line containing Serial number has been censored)\n\tAsset Tag: ---\n\tFeatures:\n\t\tBoard is a hosting board\n\t\tBoard is replaceable\n\tLocation In Chassis: PartComponent\n\tChassis Handle: 0x0003\n\tType: Motherboard\n\tContained Object Handles: 0\n\nHandle 0x0003, DMI type 3, 22 bytes\nChassis Information\n\tManufacturer: Quanta Cloud Technology Inc.\n\tType: Rack Mount Chassis\n\tLock: Not Present\n\tVersion: 1S7GZ9Z0000\n\t(Line containing Serial number has been censored)\n\tAsset Tag: ---\n\tBoot-up State: Safe\n\tPower Supply State: Safe\n\tThermal State: Safe\n\tSecurity Status: None\n\tOEM Information: 0x00000000\n\tHeight: Unspecified\n\tNumber Of Power Cords: Unspecified\n\tContained Elements: 0\n\tSKU Number: Default string\n\nHandle 0x0010, DMI type 13, 22 bytes\nBIOS Language Information\n\tLanguage Description Format: Long\n\tInstallable Languages: 1\n\t\ten|US|iso8859-1\n\tCurrently Installed Language: en|US|iso8859-1\n\nHandle 0x0011, DMI type 32, 11 bytes\nSystem Boot Information\n\tStatus: No errors detected\n\nHandle 0x0025, DMI type 7, 27 bytes\nCache Information\n\tSocket Designation: L1 Instruction Cache\n\tConfiguration: Enabled, Not Socketed, Level 1\n\tOperational Mode: Unknown\n\tLocation: Unknown\n\tInstalled Size: 4608 kB\n\tMaximum Size: 4608 kB\n\tSupported SRAM Types:\n\t\tUnknown\n\tInstalled SRAM Type: Unknown\n\tSpeed: Unknown\n\tError Correction Type: Unknown\n\tSystem Type: Instruction\n\tAssociativity: 4-way Set-associative\n\nHandle 0x0026, DMI type 7, 27 bytes\nCache Information\n\tSocket Designation: L1 Data Cache\n\tConfiguration: Enabled, Not Socketed, Level 1\n\tOperational Mode: Unknown\n\tLocation: Unknown\n\tInstalled Size: 4608 kB\n\tMaximum Size: 4608 kB\n\tSupported SRAM Types:\n\t\tUnknown\n\tInstalled SRAM Type: Unknown\n\tSpeed: Unknown\n\tError Correction Type: Unknown\n\tSystem Type: Data\n\tAssociativity: 4-way Set-associative\n\nHandle 0x0027, DMI type 7, 27 bytes\nCache Information\n\tSocket Designation: L2 Cache\n\tConfiguration: Enabled, Not Socketed, Level 2\n\tOperational Mode: Unknown\n\tLocation: Unknown\n\tInstalled Size: 72 MB\n\tMaximum Size: 72 MB\n\tSupported SRAM Types:\n\t\tUnknown\n\tInstalled SRAM Type: Unknown\n\tSpeed: Unknown\n\tError Correction Type: Unknown\n\tSystem Type: Unified\n\tAssociativity: 8-way Set-associative\n\nHandle 0x0028, DMI type 7, 27 bytes\nCache Information\n\tSocket Designation: L3 Cache\n\tConfiguration: Enabled, Not Socketed, Level 3\n\tOperational Mode: Unknown\n\tLocation: Unknown\n\tInstalled Size: 114 MB\n\tMaximum Size: 114 MB\n\tSupported SRAM Types:\n\t\tUnknown\n\tInstalled SRAM Type: Unknown\n\tSpeed: Unknown\n\tError Correction Type: Unknown\n\tSystem Type: Unified\n\tAssociativity: 12-way Set-associative\n\nHandle 0x0029, DMI type 4, 50 bytes\nProcessor Information\n\tSocket Designation: G1:0.0\n\tType: Central Processor\n\tFamily: ARMv8\n\tManufacturer: NVIDIA\n\tID: 41 02 6B 03 02 01 00 00\n\tSignature: JEP-106 Bank 0x03 Manufacturer 0x6b, SoC ID 0x0241, SoC Revision 0x00000102\n\tVersion: Grace A02\n\tVoltage: Unknown\n\tExternal Clock: 1000 MHz\n\tMax Speed: Unknown\n\tCurrent Speed: 3357 MHz\n\tStatus: Populated, Enabled\n\tUpgrade: Unknown\n\tL1 Cache Handle: 0x0026\n\tL2 Cache Handle: 0x0027\n\tL3 Cache Handle: 0x0028\n\t(Line containing Serial number has been censored)\n\tAsset Tag: <BAD INDEX>\n\tPart Number: <BAD INDEX>\n\tCore Count: 72\n\tCore Enabled: 72\n\tThread Count: 72\n\tCharacteristics:\n\t\t64-bit capable\n\t\tExecute Protection\n\t\tArm64 SoC ID\n\nHandle 0x0032, DMI type 16, 23 bytes\nPhysical Memory Array\n\tLocation: System Board Or Motherboard\n\tUse: System Memory\n\tError Correction Type: Single-bit ECC\n\tMaximum Capacity: 480 GB\n\tError Information Handle: No Error\n\tNumber Of Devices: 1\n\nHandle 0x0033, DMI type 17, 92 bytes\nMemory Device\n\tArray Handle: 0x0032\n\tError Information Handle: 0x0000\n\tTotal Width: 540 bits\n\tData Width: 480 bits\n\tSize: 480 GB\n\tForm Factor: Die\n\tSet: None\n\tLocator: LP5x_0\n\tBank Locator: LP5x_0\n\tType: LPDDR5\n\tType Detail: None\n\tSpeed: 6400 MT/s\n\tManufacturer: Not Specified\n\t(Line containing Serial number has been censored)\n\tAsset Tag: Not Specified\n\tPart Number: Not Specified\n\tRank: 3\n\tConfigured Memory Speed: Unknown\n\tMinimum Voltage: Unknown\n\tMaximum Voltage: Unknown\n\tConfigured Voltage: Unknown\n\tMemory Technology: DRAM\n\tMemory Operating Mode Capability: None\n\tFirmware Version: Not Specified\n\tModule Manufacturer ID: Unknown\n\tModule Product ID: Unknown\n\tMemory Subsystem Controller Manufacturer ID: Unknown\n\tMemory Subsystem Controller Product ID: Unknown\n\tNon-Volatile Size: None\n\tVolatile Size: None\n\tCache Size: None\n\tLogical Size: None\n\nHandle 0x0037, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: J40 - TPM\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x0038, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: J190 - USB_CONN_0(DEBUG)\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x0039, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: J68 - JTAG_CPLD_PROG(FPGA)\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x003A, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: J3 - JTAG_CPLD_PROG(FAN)\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x003B, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: J74 - JTAG_CPU\n\tInternal Connector Type: Access Bus (USB)\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: USB\n\nHandle 0x003C, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: J125 - DEBUG_CONN\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x003D, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: J31 - SCM\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x003E, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: J36 - RTC_BAT\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x003F, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: J134 - FP_CONN\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x0040, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: J114 - PMBUS_CONN\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x0041, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: J69 - HDD_SMBUS_CONN\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x0042, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: J76 - FAN_SMBUS_CONN\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x0043, DMI type 8, 9 bytes\nPort Connector Information\n\tInternal Reference Designator: J138 - NVLINK_CHASSIS_ID_CONN\n\tInternal Connector Type: Other\n\tExternal Reference Designator: Not Specified\n\tExternal Connector Type: None\n\tPort Type: Other\n\nHandle 0x0044, DMI type 9, 29 bytes\nSystem Slot Information\n\tDesignation: RISER1(PCIe x16)\n\tType: x16 PCI Express 5 x16\n\tCurrent Usage: In Use\n\tLength: Long\n\tID: 1\n\tCharacteristics:\n\t\t3.3 V is provided\n\tBus Address: 0006:01:00.0\n\tData Bus Width: 8\n\tPeer Devices: 0\n\tHeight: Not applicable\n\nHandle 0x0045, DMI type 9, 29 bytes\nSystem Slot Information\n\tDesignation: RISER3(PCIe x16)\n\tType: x16 PCI Express 5 x16\n\tCurrent Usage: In Use\n\tLength: Long\n\tID: 3\n\tCharacteristics:\n\t\t3.3 V is provided\n\tBus Address: 0000:01:00.0\n\tData Bus Width: 8\n\tPeer Devices: 0\n\tHeight: Not applicable\n\nHandle 0x0046, DMI type 9, 29 bytes\nSystem Slot Information\n\tDesignation: RISER2(PCIe x16)\n\tType: x16 PCI Express 5 x16\n\tCurrent Usage: Available\n\tLength: Long\n\tID: 2\n\tCharacteristics:\n\t\t3.3 V is provided\n\tBus Address: 00ff:ff:1f.7\n\tData Bus Width: 0\n\tPeer Devices: 0\n\tHeight: Not applicable\n\nHandle 0x0047, DMI type 9, 29 bytes\nSystem Slot Information\n\tDesignation: M.2_SLOT_0(PCIe x8)\n\tType: x8 PCI Express 5 x8\n\tCurrent Usage: In Use\n\tLength: Long\n\tID: 36\n\tCharacteristics:\n\t\t3.3 V is provided\n\tBus Address: 0004:01:00.0\n\tData Bus Width: 4\n\tPeer Devices: 0\n\tHeight: Not applicable\n\nHandle 0x0048, DMI type 9, 29 bytes\nSystem Slot Information\n\tDesignation: M.2_SLOT_1(PCIe x8)\n\tType: x8 PCI Express 5 x8\n\tCurrent Usage: Available\n\tLength: Long\n\tID: 68\n\tCharacteristics:\n\t\t3.3 V is provided\n\tBus Address: 00ff:ff:1f.7\n\tData Bus Width: 0\n\tPeer Devices: 0\n\tHeight: Not applicable\n\nHandle 0x0049, DMI type 9, 29 bytes\nSystem Slot Information\n\tDesignation: GPU 1(PCIe x2)\n\tType: x2 Proprietary\n\tCurrent Usage: In Use\n\tLength: Short\n\tCharacteristics:\n\t\t3.3 V is provided\n\tBus Address: 0009:01:00.0\n\tData Bus Width: 1\n\tPeer Devices: 0\n\tHeight: Not applicable\n\nHandle 0x004A, DMI type 41, 11 bytes\nOnboard Device\n\tReference Designation: onboard VGA\n\tType: Video\n\tStatus: Enabled\n\tType Instance: 1\n\tBus Address: 0008:04:00.0\n\nHandle 0x004B, DMI type 41, 11 bytes\nOnboard Device\n\tReference Designation: Embedded USB Controller\n\tType: Other\n\tStatus: Enabled\n\tType Instance: 2\n\tBus Address: 0008:05:00.0",
+        "_meta": "DmiDecodeFile(dmifile='/etc/dmidecode.txt', anonymous=True)"
+    },
+    "ExecutableInfo": {
+        "_meta": "ExecutableInfo(executable=None, anonymous=True)"
+    },
+    "HostInfo": {
+        "_meta": "HostInfo(anonymous=True)"
+    },
+    "Hugepages": {
+        "Hugepages-16777216kB": {
+            "Count": 0,
+            "Free": 0,
+            "Reserved": 0,
+            "_meta": "HugepagesClass(size='16777216kB', anonymous=True)"
+        },
+        "Hugepages-2048kB": {
+            "Count": 0,
+            "Free": 0,
+            "Reserved": 0,
+            "_meta": "HugepagesClass(size='2048kB', anonymous=True)"
+        },
+        "Hugepages-524288kB": {
+            "Count": 0,
+            "Free": 0,
+            "Reserved": 0,
+            "_meta": "HugepagesClass(size='524288kB', anonymous=True)"
+        },
+        "_meta": "Hugepages(anonymous=True)"
+    },
+    "KernelInfo": {
+        "ASLR": 2,
+        "CmdLine": "BOOT_IMAGE=/boot/vmlinuz-6.2.0-1013-nvidia-64k root=UUID=7ed83d34-d1dd-4513-9fac-3380b26b62e7 ro systemd.unified_cgroup_hierarchy=0",
+        "HungTaskCheckCount": 4194304,
+        "KernelSchedInfo": {
+            "CacheHotTimeNs": null,
+            "ChildRunsFirst": false,
+            "MinimalPreemptionGranularityNs": null,
+            "RealtimeBandwidthReservationUs": 950000,
+            "RuntimePoolTransferUs": 5000,
+            "TargetedPreemptionLatencyNs": null,
+            "WakeupLatencyNs": null,
+            "_meta": "KernelSchedInfo(anonymous=True)"
+        },
+        "MinFreeBytes": 11811160064,
+        "NMIWatchdog": false,
+        "Swappiness": 60,
+        "ThreadsMax": 979247,
+        "VFSCachePressure": 100,
+        "VMstatPolling": 1,
+        "Version": "6.2.0-1013-nvidia-64k",
+        "Watchdog": true,
+        "WatermarkScaleFactor": 10,
+        "_meta": "KernelInfo(anonymous=True)",
+        "rcu_bh": {
+            "Affinity": null,
+            "_meta": "KernelRcuInfo(command='rcu_bh', anonymous=True)"
+        },
+        "rcu_sched": {
+            "Affinity": null,
+            "_meta": "KernelRcuInfo(command='rcu_sched', anonymous=True)"
+        },
+        "rcu_tasks_kthre": {
+            "Affinity": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30,
+                31,
+                32,
+                33,
+                34,
+                35,
+                36,
+                37,
+                38,
+                39,
+                40,
+                41,
+                42,
+                43,
+                44,
+                45,
+                46,
+                47,
+                48,
+                49,
+                50,
+                51,
+                52,
+                53,
+                54,
+                55,
+                56,
+                57,
+                58,
+                59,
+                60,
+                61,
+                62,
+                63,
+                64,
+                65,
+                66,
+                67,
+                68,
+                69,
+                70,
+                71
+            ],
+            "_meta": "KernelRcuInfo(command='rcu_tasks_kthre', anonymous=True)"
+        }
+    },
+    "LoadAvg": {
+        "LoadAvg15m": 0.56,
+        "LoadAvg1m": 0.0,
+        "LoadAvg5m": 0.21,
+        "_meta": "LoadAvg(anonymous=True)"
+    },
+    "MachineState": {
+        "Anonymous": true,
+        "Extended": false,
+        "SchemaVersion": "v1",
+        "Timestamp": "Fri Dec 15 15:57:01 2023",
+        "Version": "0.5.0",
+        "_meta": "MachineStateInfo(anonymous=True)"
+    },
+    "MemInfo": {
+        "MemAvailable": 592682483712,
+        "MemFree": 612221845504,
+        "MemTotal": 616126349312,
+        "SwapFree": 0,
+        "SwapTotal": 0,
+        "_meta": "MemInfo(anonymous=True)"
+    },
+    "ModulesInfo": {
+        "Loaded": [],
+        "_meta": "ModulesInfo(anonymous=True, modulecmd='tclsh /apps/modules/modulecmd.tcl')"
+    },
+    "MpiInfo": {
+        "_meta": "MpiInfo()"
+    },
+    "NecTsubasaInfo": {
+        "_meta": "NecTsubasaInfo(vecmd_path='/opt/nec/ve/bin', anonymous=True)"
+    },
+    "NumaBalancing": {
+        "Enabled": true,
+        "_meta": "NumaBalance(anonymous=True)"
+    },
+    "NumaInfo": {
+        "NumaNode0": {
+            "CpuList": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30,
+                31,
+                32,
+                33,
+                34,
+                35,
+                36,
+                37,
+                38,
+                39,
+                40,
+                41,
+                42,
+                43,
+                44,
+                45,
+                46,
+                47,
+                48,
+                49,
+                50,
+                51,
+                52,
+                53,
+                54,
+                55,
+                56,
+                57,
+                58,
+                59,
+                60,
+                61,
+                62,
+                63,
+                64,
+                65,
+                66,
+                67,
+                68,
+                69,
+                70,
+                71
+            ],
+            "Distances": [
+                10,
+                80,
+                80,
+                80,
+                80,
+                80,
+                80,
+                80,
+                80
+            ],
+            "Hugepages-16777216kB": {
+                "Count": 0,
+                "Free": 0,
+                "_meta": "NumaInfoHugepagesClass(size='16777216kB', anonymous=True)"
+            },
+            "Hugepages-2048kB": {
+                "Count": 0,
+                "Free": 0,
+                "_meta": "NumaInfoHugepagesClass(size='2048kB', anonymous=True)"
+            },
+            "Hugepages-524288kB": {
+                "Count": 0,
+                "Free": 0,
+                "_meta": "NumaInfoHugepagesClass(size='524288kB', anonymous=True)"
+            },
+            "MemFree": 510221484032,
+            "MemTotal": 514120876032,
+            "MemUsed": 3899392000,
+            "_meta": "NumaInfoClass(node=0, anonymous=True)"
+        },
+        "NumaNode1": {
+            "CpuList": null,
+            "Distances": [
+                80,
+                10,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255
+            ],
+            "Hugepages-16777216kB": {
+                "Count": 0,
+                "Free": 0,
+                "_meta": "NumaInfoHugepagesClass(size='16777216kB', anonymous=True, node=1)"
+            },
+            "Hugepages-2048kB": {
+                "Count": 0,
+                "Free": 0,
+                "_meta": "NumaInfoHugepagesClass(size='2048kB', anonymous=True, node=1)"
+            },
+            "Hugepages-524288kB": {
+                "Count": 0,
+                "Free": 0,
+                "_meta": "NumaInfoHugepagesClass(size='524288kB', anonymous=True, node=1)"
+            },
+            "MemFree": 102000361472,
+            "MemTotal": 102005473280,
+            "MemUsed": 5111808,
+            "_meta": "NumaInfoClass(node=1, anonymous=True)"
+        },
+        "NumaNode2": {
+            "CpuList": null,
+            "Distances": [
+                80,
+                255,
+                10,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255
+            ],
+            "Hugepages-16777216kB": {
+                "Count": 0,
+                "Free": 0,
+                "_meta": "NumaInfoHugepagesClass(size='16777216kB', anonymous=True, node=2)"
+            },
+            "Hugepages-2048kB": {
+                "Count": 0,
+                "Free": 0,
+                "_meta": "NumaInfoHugepagesClass(size='2048kB', anonymous=True, node=2)"
+            },
+            "Hugepages-524288kB": {
+                "Count": 0,
+                "Free": 0,
+                "_meta": "NumaInfoHugepagesClass(size='524288kB', anonymous=True, node=2)"
+            },
+            "MemFree": 0,
+            "MemTotal": 0,
+            "MemUsed": 0,
+            "_meta": "NumaInfoClass(node=2, anonymous=True)"
+        },
+        "NumaNode3": {
+            "CpuList": null,
+            "Distances": [
+                80,
+                255,
+                255,
+                10,
+                255,
+                255,
+                255,
+                255,
+                255
+            ],
+            "Hugepages-16777216kB": {
+                "Count": 0,
+                "Free": 0,
+                "_meta": "NumaInfoHugepagesClass(size='16777216kB', anonymous=True, node=3)"
+            },
+            "Hugepages-2048kB": {
+                "Count": 0,
+                "Free": 0,
+                "_meta": "NumaInfoHugepagesClass(size='2048kB', anonymous=True, node=3)"
+            },
+            "Hugepages-524288kB": {
+                "Count": 0,
+                "Free": 0,
+                "_meta": "NumaInfoHugepagesClass(size='524288kB', anonymous=True, node=3)"
+            },
+            "MemFree": 0,
+            "MemTotal": 0,
+            "MemUsed": 0,
+            "_meta": "NumaInfoClass(node=3, anonymous=True)"
+        },
+        "NumaNode4": {
+            "CpuList": null,
+            "Distances": [
+                80,
+                255,
+                255,
+                255,
+                10,
+                255,
+                255,
+                255,
+                255
+            ],
+            "Hugepages-16777216kB": {
+                "Count": 0,
+                "Free": 0,
+                "_meta": "NumaInfoHugepagesClass(size='16777216kB', anonymous=True, node=4)"
+            },
+            "Hugepages-2048kB": {
+                "Count": 0,
+                "Free": 0,
+                "_meta": "NumaInfoHugepagesClass(size='2048kB', anonymous=True, node=4)"
+            },
+            "Hugepages-524288kB": {
+                "Count": 0,
+                "Free": 0,
+                "_meta": "NumaInfoHugepagesClass(size='524288kB', anonymous=True, node=4)"
+            },
+            "MemFree": 0,
+            "MemTotal": 0,
+            "MemUsed": 0,
+            "_meta": "NumaInfoClass(node=4, anonymous=True)"
+        },
+        "NumaNode5": {
+            "CpuList": null,
+            "Distances": [
+                80,
+                255,
+                255,
+                255,
+                255,
+                10,
+                255,
+                255,
+                255
+            ],
+            "Hugepages-16777216kB": {
+                "Count": 0,
+                "Free": 0,
+                "_meta": "NumaInfoHugepagesClass(size='16777216kB', anonymous=True, node=5)"
+            },
+            "Hugepages-2048kB": {
+                "Count": 0,
+                "Free": 0,
+                "_meta": "NumaInfoHugepagesClass(size='2048kB', anonymous=True, node=5)"
+            },
+            "Hugepages-524288kB": {
+                "Count": 0,
+                "Free": 0,
+                "_meta": "NumaInfoHugepagesClass(size='524288kB', anonymous=True, node=5)"
+            },
+            "MemFree": 0,
+            "MemTotal": 0,
+            "MemUsed": 0,
+            "_meta": "NumaInfoClass(node=5, anonymous=True)"
+        },
+        "NumaNode6": {
+            "CpuList": null,
+            "Distances": [
+                80,
+                255,
+                255,
+                255,
+                255,
+                255,
+                10,
+                255,
+                255
+            ],
+            "Hugepages-16777216kB": {
+                "Count": 0,
+                "Free": 0,
+                "_meta": "NumaInfoHugepagesClass(size='16777216kB', anonymous=True, node=6)"
+            },
+            "Hugepages-2048kB": {
+                "Count": 0,
+                "Free": 0,
+                "_meta": "NumaInfoHugepagesClass(size='2048kB', anonymous=True, node=6)"
+            },
+            "Hugepages-524288kB": {
+                "Count": 0,
+                "Free": 0,
+                "_meta": "NumaInfoHugepagesClass(size='524288kB', anonymous=True, node=6)"
+            },
+            "MemFree": 0,
+            "MemTotal": 0,
+            "MemUsed": 0,
+            "_meta": "NumaInfoClass(node=6, anonymous=True)"
+        },
+        "NumaNode7": {
+            "CpuList": null,
+            "Distances": [
+                80,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                10,
+                255
+            ],
+            "Hugepages-16777216kB": {
+                "Count": 0,
+                "Free": 0,
+                "_meta": "NumaInfoHugepagesClass(size='16777216kB', anonymous=True, node=7)"
+            },
+            "Hugepages-2048kB": {
+                "Count": 0,
+                "Free": 0,
+                "_meta": "NumaInfoHugepagesClass(size='2048kB', anonymous=True, node=7)"
+            },
+            "Hugepages-524288kB": {
+                "Count": 0,
+                "Free": 0,
+                "_meta": "NumaInfoHugepagesClass(size='524288kB', anonymous=True, node=7)"
+            },
+            "MemFree": 0,
+            "MemTotal": 0,
+            "MemUsed": 0,
+            "_meta": "NumaInfoClass(node=7, anonymous=True)"
+        },
+        "NumaNode8": {
+            "CpuList": null,
+            "Distances": [
+                80,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                255,
+                10
+            ],
+            "Hugepages-16777216kB": {
+                "Count": 0,
+                "Free": 0,
+                "_meta": "NumaInfoHugepagesClass(size='16777216kB', anonymous=True, node=8)"
+            },
+            "Hugepages-2048kB": {
+                "Count": 0,
+                "Free": 0,
+                "_meta": "NumaInfoHugepagesClass(size='2048kB', anonymous=True, node=8)"
+            },
+            "Hugepages-524288kB": {
+                "Count": 0,
+                "Free": 0,
+                "_meta": "NumaInfoHugepagesClass(size='524288kB', anonymous=True, node=8)"
+            },
+            "MemFree": 0,
+            "MemTotal": 0,
+            "MemUsed": 0,
+            "_meta": "NumaInfoClass(node=8, anonymous=True)"
+        },
+        "_meta": "NumaInfo(anonymous=True)"
+    },
+    "NvidiaInfo": {
+        "Card0": {
+            "ComputeMode": "Default",
+            "GPUCurrentTemp": "34 C",
+            "MemFree": "0 MiB",
+            "MemTotal": "0 MiB",
+            "ProductName": "GH200 480GB",
+            "VBiosVersion": "96.00.7E.00.02",
+            "_meta": "NvidiaSmiInfoClass(device=0, anonymous=True, nvidia_path='/opt/nvidia/bin')"
+        },
+        "CudaVersion": "12.3",
+        "DriverVersion": "545.23.08",
+        "_meta": "NvidiaSmiInfo(nvidia_path='/opt/nvidia/bin', anonymous=True)"
+    },
+    "OpenCLInfo": {
+        "_meta": "OpenCLInfo(clinfo_path='/usr/bin', anonymous=True)"
+    },
+    "OperatingSystemInfo": {
+        "Name": "jammy",
+        "Type": "Linux",
+        "Version": "22.04.3 LTS (Jammy Jellyfish)",
+        "_meta": "OperatingSystemInfo(anonymous=True)"
+    },
+    "PowercapInfo": {
+        "_meta": "PowercapInfo(anonymous=True)"
+    },
+    "PrefetcherInfo": {
+        "_meta": "PrefetcherInfo(anonymous=True, likwid_base='/mnt/opt/likwid/grace/bin')"
+    },
+    "PythonInfo": {
+        "_meta": "PythonInfo(anonymous=True)",
+        "python2": {
+            "Path": "/usr/bin/python2",
+            "Version": "2.7.18",
+            "_meta": "PythonInfoClass(executable='python2', anonymous=True)"
+        },
+        "python3": {
+            "Path": "/usr/bin/python3",
+            "Version": "3.10.12",
+            "_meta": "PythonInfoClass(executable='python3', anonymous=True)"
+        }
+    },
+    "ShellEnvironment": {
+        "ACFL_ROOT": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt",
+        "ACLOCAL_PATH": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/libxml2-2.10.3-mefhkbi5b7x3r5uausydqh2q7ccq3oow/share/aclocal",
+        "ACLOCAL_PATH_modshare": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/libxml2-2.10.3-mefhkbi5b7x3r5uausydqh2q7ccq3oow/share/aclocal:1",
+        "ARM_LINUX_COMPILER_DIR": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/arm-linux-compiler-23.10_Ubuntu-22.04",
+        "ARM_LINUX_COMPILER_INCLUDES": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/arm-linux-compiler-23.10_Ubuntu-22.04/includes",
+        "ARM_LINUX_COMPILER_LIBRARIES": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/arm-linux-compiler-23.10_Ubuntu-22.04/lib",
+        "ARM_LINUX_COMPILER_LIBRARIES_modshare": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/arm-linux-compiler-23.10_Ubuntu-22.04/lib:1",
+        "CMAKE_PREFIX_PATH": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/cuda-12.2.1-nzuokvhlzt4umkzq54v2any24qlrjrzi/.:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/libxml2-2.10.3-mefhkbi5b7x3r5uausydqh2q7ccq3oow/.:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/zlib-ng-2.1.4-wadyxjtgyb2ivolrt4urylbsbbfxex34/.:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/xz-5.4.1-xxjghmpq63ndwratxng4jmejp6x6qzmg/.:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/libiconv-1.17-wigbodfiervmxdxgurwvfu3ff5v34gkd/.:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/.",
+        "CMAKE_PREFIX_PATH_modshare": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/cuda-12.2.1-nzuokvhlzt4umkzq54v2any24qlrjrzi/.:1:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/libxml2-2.10.3-mefhkbi5b7x3r5uausydqh2q7ccq3oow/.:1:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/libiconv-1.17-wigbodfiervmxdxgurwvfu3ff5v34gkd/.:1:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/zlib-ng-2.1.4-wadyxjtgyb2ivolrt4urylbsbbfxex34/.:1:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/.:1:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/xz-5.4.1-xxjghmpq63ndwratxng4jmejp6x6qzmg/.:1",
+        "COMPILER_PATH": "/apps/gcc-12.2.0_Ubuntu-20.04",
+        "CONDA_DEFAULT_ENV": "base",
+        "CONDA_EXE": "/apps/python/3.8-anaconda/bin/conda",
+        "CONDA_PREFIX": "/apps/python/3.8-anaconda",
+        "CONDA_PROMPT_MODIFIER": "(base) ",
+        "CONDA_PYTHON_EXE": "/apps/python/3.8-anaconda/bin/python",
+        "CONDA_SHLVL": "1",
+        "CPATH": "/apps/gcc-12.2.0_Ubuntu-20.04/include:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/gcc-12.2.0_Ubuntu-22.04/include:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/arm-linux-compiler-23.10_Ubuntu-22.04/include",
+        "CPATH_modshare": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/arm-linux-compiler-23.10_Ubuntu-22.04/include:1:/apps/gcc-12.2.0_Ubuntu-20.04/include:2:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/gcc-12.2.0_Ubuntu-22.04/include:1",
+        "CUDA_HOME": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/cuda-12.2.1-nzuokvhlzt4umkzq54v2any24qlrjrzi",
+        "CUDA_ROOT": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/cuda-12.2.1-nzuokvhlzt4umkzq54v2any24qlrjrzi",
+        "DAREXA_HOME": "/home/hpc/b182dc/b182dc10",
+        "DAREXA_WORK": "/home/atuin/b182dc/b182dc10",
+        "EDITOR": "/usr/bin/vim",
+        "GCC_BUILD": "330",
+        "GCC_DIR": "/apps/gcc-12.2.0_Ubuntu-20.04",
+        "GCC_INCLUDES": "/apps/gcc-12.2.0_Ubuntu-20.04/include",
+        "GCC_LIBRARIES": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/gcc-12.2.0_Ubuntu-22.04/lib:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/gcc-12.2.0_Ubuntu-22.04/lib64:/apps/gcc-12.2.0_Ubuntu-20.04/lib:/apps/gcc-12.2.0_Ubuntu-20.04/lib64",
+        "GCC_LIBRARIES_modshare": "/apps/gcc-12.2.0_Ubuntu-20.04/lib64:2:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/gcc-12.2.0_Ubuntu-22.04/lib64:1:/apps/gcc-12.2.0_Ubuntu-20.04/lib:2:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/gcc-12.2.0_Ubuntu-22.04/lib:1",
+        "GROUP": "group0",
+        "HISTFILESIZE": "9999999999",
+        "HISTSIZE": "9999999999",
+        "HOME": "/home/hpc/group0/anonuser",
+        "HPCVAULT": "/home/vault/group0/anonuser",
+        "LANG": "en_US",
+        "LANGUAGE": "en_US:",
+        "LC_CTYPE": "C.UTF-8",
+        "LD_LIBRARY_PATH": "/apps/gcc-12.2.0_Ubuntu-20.04/lib64:/apps/gcc-12.2.0_Ubuntu-20.04/lib:/mnt/opt/likwid/grace/lib:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/gcc-12.2.0_Ubuntu-22.04/lib64:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/gcc-12.2.0_Ubuntu-22.04/lib:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/arm-linux-compiler-23.10_Ubuntu-22.04/lib:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/armpl-23.10.0_Ubuntu-22.04_arm-linux-compiler/lib",
+        "LD_LIBRARY_PATH_modshare": "/apps/gcc-12.2.0_Ubuntu-20.04/lib64:2:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/gcc-12.2.0_Ubuntu-22.04/lib64:1:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/arm-linux-compiler-23.10_Ubuntu-22.04/lib:1:/apps/gcc-12.2.0_Ubuntu-20.04/lib:2:/mnt/opt/likwid/grace/lib:1:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/gcc-12.2.0_Ubuntu-22.04/lib:1:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/armpl-23.10.0_Ubuntu-22.04_arm-linux-compiler/lib:1",
+        "LIBICONV_ROOT": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/libiconv-1.17-wigbodfiervmxdxgurwvfu3ff5v34gkd",
+        "LIBRARY_PATH": "/apps/gcc-12.2.0_Ubuntu-20.04/lib64:/apps/gcc-12.2.0_Ubuntu-20.04/lib:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/gcc-12.2.0_Ubuntu-22.04/lib64:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/gcc-12.2.0_Ubuntu-22.04/lib:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/arm-linux-compiler-23.10_Ubuntu-22.04/lib",
+        "LIBRARY_PATH_modshare": "/apps/gcc-12.2.0_Ubuntu-20.04/lib64:2:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/gcc-12.2.0_Ubuntu-22.04/lib64:1:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/arm-linux-compiler-23.10_Ubuntu-22.04/lib:1:/apps/gcc-12.2.0_Ubuntu-20.04/lib:2:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/gcc-12.2.0_Ubuntu-22.04/lib:1",
+        "LIBXML2_ROOT": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/libxml2-2.10.3-mefhkbi5b7x3r5uausydqh2q7ccq3oow",
+        "LIKWID_DEFINES": "-DLIKWID_PERFMON",
+        "LIKWID_FORCE": "1",
+        "LIKWID_INC": "-I/mnt/opt/likwid/grace/include",
+        "LIKWID_INCDIR": "/mnt/opt/likwid/grace/include",
+        "LIKWID_LIB": "-L/mnt/opt/likwid/grace/lib",
+        "LIKWID_LIBDIR": "/mnt/opt/likwid/grace/lib",
+        "LOADEDMODULES": "acfl/23.10-gcc12.3.0-raypomh:libiconv/1.17-gcc11.4.0-wigbodf:xz/5.4.1-gcc11.4.0-xxjghmp:zlib-ng/2.1.4-gcc11.4.0-wadyxjt:libxml2/2.10.3-gcc11.4.0-mefhkbi:cuda/12.2.1-gcc11.4.0-nzuokvh:likwid/grace:binutils/12.2.0:gnu/12.2.0",
+        "LOADEDMODULES_modshare": "cuda/12.2.1-gcc11.4.0-nzuokvh:1:likwid/grace:1:zlib-ng/2.1.4-gcc11.4.0-wadyxjt:1:gnu/12.2.0:1:binutils/12.2.0:1:libxml2/2.10.3-gcc11.4.0-mefhkbi:1:xz/5.4.1-gcc11.4.0-xxjghmp:1:acfl/23.10-gcc12.3.0-raypomh:1:libiconv/1.17-gcc11.4.0-wigbodf:1",
+        "LOGNAME": "anonuser",
+        "LS_COLORS": "rs=0:di=07;30;44:ln=07;30;46:ex=07;30;42:*.pdf=07;30;43:*.tar=07;30;41:*.tgz=07;30;41:*.arc=07;30;41:*.arj=07;30;41:*.taz=07;30;41:*.lha=07;30;41:*.lz4=07;30;41:*.lzh=07;30;41:*.lzma=07;30;41:*.tlz=07;30;41:*.txz=07;30;41:*.tzo=07;30;41:*.t7z=07;30;41:*.zip=07;30;41:*.z=07;30;41:*.dz=07;30;41:*.gz=07;30;41:*.lrz=07;30;41:*.lz=07;30;41:*.lzo=07;30;41:*.xz=07;30;41:*.zst=07;30;41:*.tzst=07;30;41:*.bz2=07;30;41:*.bz=07;30;41:*.tbz=07;30;41:*.tbz2=07;30;41:*.tz=07;30;41:*.deb=07;30;41:*.rpm=07;30;41:*.jar=07;30;41:*.war=07;30;41:*.ear=07;30;41:*.sar=07;30;41:*.rar=07;30;41:*.alz=07;30;41:*.ace=07;30;41:*.zoo=07;30;41:*.cpio=07;30;41:*.7z=07;30;41:*.rz=07;30;41:*.cab=07;30;41:*.wim=07;30;41:*.swm=07;30;41:*.dwm=07;30;41:*.esd=07;30;41:*.png=07;30;45:*.svg=07;30;45:*.svgz=07;30;45:*.mng=07;30;45:*.pcx=07;30;45:*.mov=07;30;45:*.mpg=07;30;45:*.mpeg=07;30;45:*.m2v=07;30;45:*.mkv=07;30;45:*.webm=07;30;45:*.ogm=07;30;45:*.mp4=07;30;45:*.m4v=07;30;45:*.mp4v=07;30;45:*.vob=07;30;45:*.qt=07;30;45:*.nuv=07;30;45:*.wmv=07;30;45:*.asf=07;30;45:*.rm=07;30;45:*.rmvb=07;30;45:*.flc=07;30;45:*.avi=07;30;45:*.fli=07;30;45:*.flv=07;30;45:*.gl=07;30;45:*.dl=07;30;45:*.xcf=07;30;45:*.xwd=07;30;45:*.yuv=07;30;45:*.cgm=07;30;45:*.emf=07;30;45:*.ogv=07;30;45:*.ogx=07;30;45:",
+        "MANPATH": "/apps/gcc-12.2.0_Ubuntu-20.04/share/man:/mnt/opt/likwid/grace/man:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/libxml2-2.10.3-mefhkbi5b7x3r5uausydqh2q7ccq3oow/share/man:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/zlib-ng-2.1.4-wadyxjtgyb2ivolrt4urylbsbbfxex34/share/man:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/xz-5.4.1-xxjghmpq63ndwratxng4jmejp6x6qzmg/share/man:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/libiconv-1.17-wigbodfiervmxdxgurwvfu3ff5v34gkd/share/man:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/gcc-12.2.0_Ubuntu-22.04/share/man:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/arm-linux-compiler-23.10_Ubuntu-22.04/share/man",
+        "MANPATH_modshare": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/libxml2-2.10.3-mefhkbi5b7x3r5uausydqh2q7ccq3oow/share/man:1:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/libiconv-1.17-wigbodfiervmxdxgurwvfu3ff5v34gkd/share/man:1:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/arm-linux-compiler-23.10_Ubuntu-22.04/share/man:1:/apps/gcc-12.2.0_Ubuntu-20.04/share/man:2:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/zlib-ng-2.1.4-wadyxjtgyb2ivolrt4urylbsbbfxex34/share/man:1:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/gcc-12.2.0_Ubuntu-22.04/share/man:1:/mnt/opt/likwid/grace/man:1:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/xz-5.4.1-xxjghmpq63ndwratxng4jmejp6x6qzmg/share/man:1",
+        "MODULEPATH": "/apps/modulefiles/gnu/../../moduledeps/gnu/12.2.0:/apps/SPACK/0.21.0/share/spack/modules/linux-ubuntu22.04-neoverse_v2:/opt/local-modules:/home/woody/group0/anonuser/.modules/modulefiles:/apps/modules/data/applications:/apps/modules/data/compiler:/apps/modules/data/development:/apps/modules/data/libraries:/apps/modules/data/tools:/apps/modules/data/general:/apps/modules/data/via-spack:/apps/modules/data/deprecated:/apps/modules/data/testing:/apps/modulefiles:/opt/modules/modulefiles/testcluster",
+        "MODULEPATH_modshare": "/home/woody/group0/anonuser/.modules/modulefiles:2:/apps/modules/data/testing:1:/apps/modules/data/general:1:/apps/modules/data/via-spack:1:/opt/local-modules:1:/apps/modulefiles:1:/apps/modulefiles/gnu/../../moduledeps/gnu/12.2.0:1:/apps/modules/data/tools:1:/apps/modules/data/libraries:1:/apps/modules/data/applications:1:/opt/modules/modulefiles/testcluster:1:/apps/modules/data/deprecated:1:/apps/SPACK/0.21.0/share/spack/modules/linux-ubuntu22.04-neoverse_v2:1:/apps/modules/data/development:1:/apps/modules/data/compiler:1",
+        "MODULESHOME": "/opt/modules",
+        "MODULES_CMD": "/opt/modules/modulecmd.tcl",
+        "MOTD_SHOWN": "pam",
+        "NVHPC_CUDA_HOME": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/cuda-12.2.1-nzuokvhlzt4umkzq54v2any24qlrjrzi",
+        "OLDPWD": "/home/hpc/group0/anonuser/git/bwbench_wiki",
+        "PATH": "/apps/gcc-12.2.0_Ubuntu-20.04/bin:/apps/gcc-12.2.0_Ubuntu-20.04/binutils_bin:/mnt/opt/likwid/grace/bin:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/cuda-12.2.1-nzuokvhlzt4umkzq54v2any24qlrjrzi/bin:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/libxml2-2.10.3-mefhkbi5b7x3r5uausydqh2q7ccq3oow/bin:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/xz-5.4.1-xxjghmpq63ndwratxng4jmejp6x6qzmg/bin:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/libiconv-1.17-wigbodfiervmxdxgurwvfu3ff5v34gkd/bin:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/gcc-12.2.0_Ubuntu-22.04/binutils_bin:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/arm-linux-compiler-23.10_Ubuntu-22.04/llvm-bin:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/arm-linux-compiler-23.10_Ubuntu-22.04/bin:/apps/python/3.8-anaconda/bin:/apps/python/3.8-anaconda/bin:/apps/python/3.8-anaconda/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin",
+        "PATH_modshare": "/apps/gcc-12.2.0_Ubuntu-20.04/bin:1:/usr/bin:1:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/xz-5.4.1-xxjghmpq63ndwratxng4jmejp6x6qzmg/bin:1:/usr/local/bin:1:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/arm-linux-compiler-23.10_Ubuntu-22.04/llvm-bin:1:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/arm-linux-compiler-23.10_Ubuntu-22.04/bin:1:/bin:1:/apps/gcc-12.2.0_Ubuntu-20.04/binutils_bin:1:/snap/bin:1:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/libiconv-1.17-wigbodfiervmxdxgurwvfu3ff5v34gkd/bin:1:/sbin:1:/apps/python/3.8-anaconda/condabin:1:/mnt/opt/likwid/grace/bin:1:/usr/sbin:1:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-12.3.0/acfl-23.10-raypomhs5xfqdf4sy7wai6u2h373umjt/gcc-12.2.0_Ubuntu-22.04/binutils_bin:1:/usr/games:1:/usr/local/sbin:1:/apps/python/3.8-anaconda/bin:1:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/cuda-12.2.1-nzuokvhlzt4umkzq54v2any24qlrjrzi/bin:1:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/libxml2-2.10.3-mefhkbi5b7x3r5uausydqh2q7ccq3oow/bin:1:/usr/local/games:1",
+        "PKG_CONFIG_PATH": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/libxml2-2.10.3-mefhkbi5b7x3r5uausydqh2q7ccq3oow/lib/pkgconfig:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/zlib-ng-2.1.4-wadyxjtgyb2ivolrt4urylbsbbfxex34/lib/pkgconfig:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/xz-5.4.1-xxjghmpq63ndwratxng4jmejp6x6qzmg/lib/pkgconfig",
+        "PKG_CONFIG_PATH_modshare": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/libxml2-2.10.3-mefhkbi5b7x3r5uausydqh2q7ccq3oow/lib/pkgconfig:1:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/zlib-ng-2.1.4-wadyxjtgyb2ivolrt4urylbsbbfxex34/lib/pkgconfig:1:/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/xz-5.4.1-xxjghmpq63ndwratxng4jmejp6x6qzmg/lib/pkgconfig:1",
+        "PWD": "/home/hpc/group0/anonuser/git/bwbench",
+        "RRZECLUSTER": "TESTCLUSTER",
+        "SHELL": "/bin/bash",
+        "SHLVL": "2",
+        "SLURMD_DEBUG": "2",
+        "SLURMD_NODENAME": "gracehop1",
+        "SLURM_CLUSTER_NAME": "hpctestcluster",
+        "SLURM_CONF": "/var/tmp/slurmd_spool/conf-cache/slurm.conf",
+        "SLURM_CPUS_ON_NODE": "72",
+        "SLURM_GTIDS": "0",
+        "SLURM_JOBID": "81567",
+        "SLURM_JOB_ACCOUNT": "group0",
+        "SLURM_JOB_CPUS_PER_NODE": "72",
+        "SLURM_JOB_END_TIME": "1702734775",
+        "SLURM_JOB_GID": "23950",
+        "SLURM_JOB_ID": "81567",
+        "SLURM_JOB_NAME": "interactive",
+        "SLURM_JOB_NODELIST": "gracehop1",
+        "SLURM_JOB_NUM_NODES": "1",
+        "SLURM_JOB_PARTITION": "work",
+        "SLURM_JOB_QOS": "normal",
+        "SLURM_JOB_START_TIME": "1702648375",
+        "SLURM_JOB_UID": "363526",
+        "SLURM_JOB_USER": "anonuser",
+        "SLURM_LAUNCH_NODE_IPADDR": "XXX.XXX.XXX.XXX",
+        "SLURM_LOCALID": "0",
+        "SLURM_MPI_TYPE": "none",
+        "SLURM_NNODES": "1",
+        "SLURM_NODEID": "0",
+        "SLURM_NODELIST": "gracehop1",
+        "SLURM_PRIO_PROCESS": "0",
+        "SLURM_PROCID": "0",
+        "SLURM_PTY_PORT": "45969",
+        "SLURM_PTY_WIN_COL": "136",
+        "SLURM_PTY_WIN_ROW": "49",
+        "SLURM_SRUN_COMM_HOST": "XXX.XXX.XXX.XXX",
+        "SLURM_SRUN_COMM_PORT": "42197",
+        "SLURM_STEPID": "4294967290",
+        "SLURM_STEP_ID": "4294967290",
+        "SLURM_STEP_LAUNCHER_PORT": "42197",
+        "SLURM_STEP_NODELIST": "gracehop1",
+        "SLURM_STEP_NUM_NODES": "1",
+        "SLURM_STEP_NUM_TASKS": "1",
+        "SLURM_STEP_TASKS_PER_NODE": "1",
+        "SLURM_SUBMIT_DIR": "/home/hpc/group0/anonuser/git",
+        "SLURM_SUBMIT_HOST": "testfront1",
+        "SLURM_TASKS_PER_NODE": "72",
+        "SLURM_TASK_PID": "38317",
+        "SLURM_TOPOLOGY_ADDR": "gracehop1",
+        "SLURM_TOPOLOGY_ADDR_PATTERN": "node",
+        "SLURM_WORKING_CLUSTER": "hpctestcluster:XXX.XXX.XXX.XXX:6817:9984:102",
+        "SRUN_DEBUG": "3",
+        "SSH_CLIENT": "XXX.XXX.XXX.XXX 45880 22",
+        "SSH_CONNECTION": "XXX.XXX.XXX.XXX 45880 XXX.XXX.XXX.XXX 22",
+        "SSH_TTY": "/dev/pts/18",
+        "TERM": "screen-256color",
+        "TMOUT": "3660",
+        "TMPDIR": "/tmp",
+        "USER": "anonuser",
+        "WOODYHOME": "/home/woody/group0/anonuser",
+        "WORK": "/home/woody/group0/anonuser",
+        "XZ_ROOT": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/xz-5.4.1-xxjghmpq63ndwratxng4jmejp6x6qzmg",
+        "ZLIB_NG_ROOT": "/apps/SPACK/0.21.0/opt/linux-ubuntu22.04-neoverse_v2/gcc-11.4.0/zlib-ng-2.1.4-wadyxjtgyb2ivolrt4urylbsbbfxex34",
+        "_": "../MachineState/machinestate.py",
+        "_CE_CONDA": "",
+        "_CE_M": "",
+        "_LMFILES_": "/apps/SPACK/0.21.0/share/spack/modules/linux-ubuntu22.04-neoverse_v2/acfl/23.10-gcc12.3.0-raypomh:/apps/SPACK/0.21.0/share/spack/modules/linux-ubuntu22.04-neoverse_v2/libiconv/1.17-gcc11.4.0-wigbodf:/apps/SPACK/0.21.0/share/spack/modules/linux-ubuntu22.04-neoverse_v2/xz/5.4.1-gcc11.4.0-xxjghmp:/apps/SPACK/0.21.0/share/spack/modules/linux-ubuntu22.04-neoverse_v2/zlib-ng/2.1.4-gcc11.4.0-wadyxjt:/apps/SPACK/0.21.0/share/spack/modules/linux-ubuntu22.04-neoverse_v2/libxml2/2.10.3-gcc11.4.0-mefhkbi:/apps/SPACK/0.21.0/share/spack/modules/linux-ubuntu22.04-neoverse_v2/cuda/12.2.1-gcc11.4.0-nzuokvh:/opt/modules/modulefiles/testcluster/likwid/grace:/apps/modulefiles/binutils/12.2.0:/apps/modulefiles/gnu/12.2.0",
+        "_LMFILES__modshare": "/apps/modulefiles/gnu/12.2.0:1:/apps/modulefiles/binutils/12.2.0:1:/apps/SPACK/0.21.0/share/spack/modules/linux-ubuntu22.04-neoverse_v2/cuda/12.2.1-gcc11.4.0-nzuokvh:1:/apps/SPACK/0.21.0/share/spack/modules/linux-ubuntu22.04-neoverse_v2/zlib-ng/2.1.4-gcc11.4.0-wadyxjt:1:/apps/SPACK/0.21.0/share/spack/modules/linux-ubuntu22.04-neoverse_v2/libxml2/2.10.3-gcc11.4.0-mefhkbi:1:/apps/SPACK/0.21.0/share/spack/modules/linux-ubuntu22.04-neoverse_v2/xz/5.4.1-gcc11.4.0-xxjghmp:1:/apps/SPACK/0.21.0/share/spack/modules/linux-ubuntu22.04-neoverse_v2/acfl/23.10-gcc12.3.0-raypomh:1:/opt/modules/modulefiles/testcluster/likwid/grace:1:/apps/SPACK/0.21.0/share/spack/modules/linux-ubuntu22.04-neoverse_v2/libiconv/1.17-gcc11.4.0-wigbodf:1",
+        "_meta": "ShellEnvironment(anonymous=True)"
+    },
+    "ThermalZoneInfo": {
+        "Thermal Zone Skt0 CPU0": {
+            "Temperature": 56200,
+            "_meta": "ThermalZoneInfoClass(zone=0, anonymous=True)"
+        },
+        "Thermal Zone Skt0 CPU1": {
+            "Temperature": 54300,
+            "_meta": "ThermalZoneInfoClass(zone=1, anonymous=True)"
+        },
+        "Thermal Zone Skt0 CPU2": {
+            "Temperature": 55700,
+            "_meta": "ThermalZoneInfoClass(zone=2, anonymous=True)"
+        },
+        "Thermal Zone Skt0 CPU3": {
+            "Temperature": 57000,
+            "_meta": "ThermalZoneInfoClass(zone=3, anonymous=True)"
+        },
+        "Thermal Zone Skt0 SOC0": {
+            "Temperature": 56000,
+            "_meta": "ThermalZoneInfoClass(zone=4, anonymous=True)"
+        },
+        "Thermal Zone Skt0 SOC1": {
+            "Temperature": 54200,
+            "_meta": "ThermalZoneInfoClass(zone=5, anonymous=True)"
+        },
+        "Thermal Zone Skt0 SOC2": {
+            "Temperature": 54700,
+            "_meta": "ThermalZoneInfoClass(zone=6, anonymous=True)"
+        },
+        "Thermal Zone Skt0 SOC3": {
+            "Temperature": 49800,
+            "_meta": "ThermalZoneInfoClass(zone=7, anonymous=True)"
+        },
+        "Thermal Zone Skt0 SOC4": {
+            "Temperature": 46800,
+            "_meta": "ThermalZoneInfoClass(zone=8, anonymous=True)"
+        },
+        "Thermal Zone Skt0 TJAvg": {
+            "Temperature": 46500,
+            "_meta": "ThermalZoneInfoClass(zone=11, anonymous=True)"
+        },
+        "Thermal Zone Skt0 TJMax": {
+            "Temperature": 57000,
+            "_meta": "ThermalZoneInfoClass(zone=9, anonymous=True)"
+        },
+        "Thermal Zone Skt0 TJMin": {
+            "Temperature": 44800,
+            "_meta": "ThermalZoneInfoClass(zone=10, anonymous=True)"
+        },
+        "_meta": "ThermalZoneInfo(anonymous=True)"
+    },
+    "TransparentHugepages": {
+        "Defrag": "madvise",
+        "ShmemEnabled": "never",
+        "State": "madvise",
+        "TransparentHugepagesDaemon": {
+            "AllocSleepMillisecs": 60000,
+            "Defrag": 1,
+            "PagesToScan": 65536,
+            "ScanSleepMillisecs": 10000,
+            "_meta": "TransparentHugepagesDaemon(anonymous=True)"
+        },
+        "UseZeroPage": true,
+        "_meta": "TransparentHugepages(anonymous=True)"
+    },
+    "TurboInfo": {
+        "_meta": "TurboInfo(anonymous=True, likwid_base='/mnt/opt/likwid/grace/bin')"
+    },
+    "Uptime": {
+        "Uptime": 104925.19,
+        "UptimeReadable": "Tue Dec 12 05:48:16 2023",
+        "_meta": "Uptime(anonymous=True)"
+    },
+    "UsersInfo": {
+        "LoggedIn": 0,
+        "_meta": "UsersInfo(anonymous=True)"
+    },
+    "VulnerabilitiesInfo": {
+        "GatherDataSampling": "Not affected",
+        "ItlbMultihit": "Not affected",
+        "L1Tf": "Not affected",
+        "Mds": "Not affected",
+        "Meltdown": "Not affected",
+        "MmioStaleData": "Not affected",
+        "Retbleed": "Not affected",
+        "SpecRstackOverflow": "Not affected",
+        "SpecStoreBypass": "Mitigation: Speculative Store Bypass disabled via prctl",
+        "SpectreV1": "Mitigation: __user pointer sanitization",
+        "SpectreV2": "Not affected",
+        "Srbds": "Not affected",
+        "TsxAsyncAbort": "Not affected",
+        "_meta": "VulnerabilitiesInfo(anonymous=True)"
+    },
+    "WritebackInfo": {
+        "DirtyBackgroundBytes": 0,
+        "DirtyBackgroundRatio": 10,
+        "DirtyBytes": 0,
+        "DirtyExpireCentisecs": 3000,
+        "DirtyRatio": 20,
+        "_meta": "WritebackInfo(anonymous=True)"
+    },
+    "WritebackWorkqueue": {
+        "CPUmask": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "MaxActive": 256,
+        "NUMA": 1,
+        "_meta": "WritebackWorkqueue(anonymous=True)"
+    },
+    "_meta": "MachineState(anonymous=True)"
+}
