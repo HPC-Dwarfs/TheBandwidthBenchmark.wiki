@@ -47,7 +47,7 @@ y=["AMD Interlagos(C16/M2)",
         "AMD Rome(C32/M2)",
         "AMD Naples(C24/M4)",
         "AMD Milan(C32/M4)",
-        "Nvidia Grace(C72/M1)"
+        "Nvidia Grace(C72/M1)",
         "AMD Genoa(C92/M4)",
         "Fujitsu FX700(C48/M4)",
         "Fujitsu FX1000(C48/M4)"]
