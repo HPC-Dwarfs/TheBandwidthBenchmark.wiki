@@ -11,11 +11,11 @@
 # Tool chain
 
 ```
-+----------+-----------+
-| Compiler | Arm C/C++/Fortran |
-|----------|-----------|
++----------+-------------------------------------------------------------------------------------+
+| Compiler | Arm C/C++/Fortran                                                                   |
+|----------|-------------------------------------------------------------------------------------|
 | Version  |  Arm C/C++/Fortran Compiler version 23.10 (build number 32) (based on LLVM 17.0.0)  |
-+----------+-----------+
++----------+-------------------------------------------------------------------------------------+
 ```
 
 Optimizing flags: ```-Ofast -march=armv9-a+sve2 -mprefer-vector-width=128 -mcpu=neoverse-v2 -std=c99 -Xpreprocessor -fopenmp```
@@ -26,12 +26,12 @@ All results are in ```GB/s```.
 
 Summary results:
 ```
-+---------------------------------+
-| Single core   |  	42.63 (Init)   |
-| Memory domain |  	361.57 (Init with 12 cores) |
-| Socket        |  	361.57 (Init with 12 cores) |
-| Node          |  	361.57 (Init with 12 cores)   |
-+---------------------------------+
++----------------------------------------------+
+| Single core   |  42.63 (Init)                |
+| Memory domain |  361.57 (Init with 12 cores) |
+| Socket        |  361.57 (Init with 12 cores) |
+| Node          |  361.57 (Init with 12 cores) |
++----------------------------------------------+
 ```
 
 Results for scaling within a memory domain:
