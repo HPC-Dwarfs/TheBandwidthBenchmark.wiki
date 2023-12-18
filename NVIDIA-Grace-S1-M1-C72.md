@@ -1,6 +1,6 @@
 # System
 
-* **Processor:** Nvidia Grace
+* **Processor:** Nvidia Grace (Grace-Hopper Superchip)
 * **Base frequency:** 2.2 GHz
 * **Number of sockets:** 1
 * **Number of memory domains per socket:** 1
