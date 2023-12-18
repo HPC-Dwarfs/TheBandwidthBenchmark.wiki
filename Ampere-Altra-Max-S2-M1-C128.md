@@ -26,12 +26,12 @@ All results are in ```GB/s```.
 
 Summary results:
 ```
-+----------------------------------------------+
-| Single core   |  	31.70 (Init)               |
-| Memory domain |  	182.86 (Sum with 79 cores) |
-| Socket        |  	182.86 (Sum with 79 cores) |
-| Node          |  	357.97 (Sum with 66 cores) |
-+----------------------------------------------+
++---------------------------------------------+
+| Single core   |  31.70 (Init)               |
+| Memory domain |  182.86 (Sum with 79 cores) |
+| Socket        |  182.86 (Sum with 79 cores) |
+| Node          |  357.97 (Sum with 66 cores) |
++---------------------------------------------+
 ```
 
 Results for scaling within a memory domain:
