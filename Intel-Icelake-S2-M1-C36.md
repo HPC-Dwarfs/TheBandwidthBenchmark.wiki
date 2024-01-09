@@ -1,7 +1,7 @@
 # System
 
 * **Processor:** Intel(R) Xeon(R) Platinum 8360Y CPU @ 2.40GHz
-* **Base frequency:** ??
+* **Base frequency:** 2.40GHz
 * **Number of sockets:** 2
 * **Number of memory domains per socket:** 1
 * **Number of cores per socket:** 36
