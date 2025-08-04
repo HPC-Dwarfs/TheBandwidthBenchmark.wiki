@@ -7,16 +7,16 @@
 * **Number of cores per socket:** 86
 * **Number of HWThreads per core:** 1
 * **[MachineState](https://github.com/RRZE-HPC/MachineState) output:**  [json](https://github.com/RRZE-HPC/TheBandwidthBenchmark/wiki/mstate/intel_xeon_6787P.json)
-**Memory Info:** 16x 32GB DDR5 6400MHz with ECC
+* **Memory Info:** 16x 32GB DDR5 6400MHz with ECC
 
 # Tool chain
 
 ```
-+----------+-----------+
-| Compiler | Intel(R) oneAPI |
-|----------|-----------|
++----------+-------------------------------------------------------------------+
+| Compiler | Intel(R) oneAPI                                                   |
+|----------|-------------------------------------------------------------------|
 | Version  |  Intel(R) oneAPI DPC++/C++ Compiler 2025.0.0 (2025.0.0.20241008)  |
-+----------+-----------+
++----------+-------------------------------------------------------------------+
 ```
 
 Optimizing flags: ```-O3 -static -fp-model=fast -xHost -std=c99 -Wno-unused-command-line-argument -qopt-zmm-usage=high -qopt-streaming-stores=always -qopenmp```
@@ -27,12 +27,12 @@ All results are in ```GB/s```.
 
 Summary results:
 ```
-+---------------------------------+
-| Single core   |  	35.39 (Update)   |
++--------------------------------------------------+
+| Single core   |  	35.39 (Update)             |
 | Memory domain |  	366.20 (Sum with 60 cores) |
 | Socket        |  	366.20 (Sum with 60 cores) |
-| Node          |  	729.84 (Sum with 54 cores)   |
-+---------------------------------+
+| Node          |  	729.84 (Sum with 54 cores) |
++--------------------------------------------------+
 ```
 
 Results for scaling within a memory domain:
