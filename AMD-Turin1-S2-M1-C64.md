@@ -21,6 +21,8 @@
 
 Optimizing flags: ```-O3 -static -fp-model=fast -march=native -std=c99 -Wno-unused-command-line-argument -qopt-zmm-usage=high -qopt-streaming-stores=always -qopenmp```
 
+**Note:** For optimal results, we used intrinsics for streaming-store kernels (see the [`intrinsics`](https://github.com/RRZE-HPC/TheBandwidthBenchmark/commit/0a7df6be1efc361774aa0fff42b906a181439def) in the TheBandwidthBenchmark repository).
+
 # Results
 
 All results are in ```GB/s```.
